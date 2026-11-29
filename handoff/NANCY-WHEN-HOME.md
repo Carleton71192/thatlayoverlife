@@ -147,6 +147,8 @@ Done today: release 16.64.0 live on www 14 Nov 08:16 UTC.
 
 **Bandwidth guard: one rule to approve.** The guard that caps Webflow downloads during automated checks passed its independent checks on 27 Nov, in both its saved-copies mode and its fetch-once mode (tools/WF-GUARD.md). Claude recommends yes. Say yes and a session adds its rule to the lock file: every automated browser run works from saved copies by default, and stops at 200 MB a run or 250 MB a day. About 2 minutes.
 
+**Expat switch: approve the wording (drafted 29 Nov, nothing live).** The switch on Edit profile is renamed "Expat: I live there". /for-expats and /account get a "Turn on your expat listing" link that jumps straight to it, and the line under the switch says whether you are on the expats map or the one thing missing (profile not Public, no country in home base). It also fixes /account showing "DIRECTORY · OFF" to members who are listed, and removes a dead "I'm an expat" editor nobody can see. Every changed sentence is in reports/evidence/expat-optin-2026-11-29/COPY.md. Say "OK on the expat wording" and it goes to the test site first.
+
 **Live on www since 28 Nov 09:16 UTC: /stories lead story fix (core 16.71.0).** On a slow load, picking Asia, Middle East or Oceania now moves the lead slot to the first story that shows.
 
 **Live on www since 27 Nov 13:29 UTC: Asia fix, /submit draft save, Space key on the picks, /edit-profile id.** The /my-pets empty-state wording ("your besties", "Register your pet") is live on www since 14:12 UTC. The taller step bar on /submit still needs your OK. Also: someone published a new form-label script to www at 09:44 UTC on 27 Nov outside our log. Was that you?
