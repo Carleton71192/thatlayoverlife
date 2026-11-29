@@ -5,7 +5,7 @@ photo hero with postmark, polaroid library cards, departure-board guides, rose m
 and makes it simpler: 15 bands down to 7, one button per job, body text 19px, labels 14 to 15px, buttons 56px, no sideways library.
 
 Cut from the live page (each can come back): the "family slide show" band and its "What do you collect?" chips, the five full-width
-photo interludes, "The people who went", "You went. Write it down." with the founding row, the three "Coming soon" expat cards,
+photo interludes, "You went. Write it down." (its founding row came back as "The people who went" on 29 Nov), the three "Coming soon" expat cards,
 and the closing "visa run" band.
 
 Photos are the site's own published images, copied from the local asset cache (no new downloads), resized. The hero is the

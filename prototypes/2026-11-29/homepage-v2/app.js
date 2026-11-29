@@ -66,7 +66,7 @@
     var q = fold(raw), html = '', n;
     if (!q) {
       html = picks().map(function (f, i) { var s = bySlug(f.slug); return s ? card(s, i, f, i >= 3) : ''; }).join('');
-      status.textContent = 'The library · newest picks';
+      status.textContent = 'The library';
       n = FEATURED.length;
     } else {
       var list = ALL.filter(function (s) { return matches(s, q); });
