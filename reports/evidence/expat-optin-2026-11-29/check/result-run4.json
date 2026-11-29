@@ -1,0 +1,525 @@
+{
+ "res": {
+  "cls edit-profile before member@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls edit-profile after member@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls for-expats before member@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls for-expats before anon@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls for-expats after member@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "for-expats line member@390": {
+   "text": "Turn on your expat listing → One switch in your profile puts you on the expats map.",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "top": 662
+  },
+  "cls for-expats after anon@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "for-expats line anon@390": {
+   "text": "Free to join. Join the Travelers, then list yourself as an expat with one switch.",
+   "links": [
+    "/signup"
+   ],
+   "h": 45,
+   "top": 663
+  },
+  "for-expats finder Portugal@390": {
+   "text": "No expert in Portugal yet. Live there? Turn on your expat listing to join the expats map now, or claim the desk as a Location Expert. A human reviews claims within 48 hours. CLAIM THE PORTUGAL DESK →",
+   "links": [
+    "/edit-profile#ep-expat",
+    "#tll-expert-apply"
+   ]
+  },
+  "cls account before member@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls account after member@390": {
+   "cls": 0,
+   "shifts": [],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "account chips off@390": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "for-expats line member on@390": "Your expat listing is on. Check it in your profile →",
+  "account chips on unlisted@390": [
+   "PROFILE · LINK ONLY",
+   "DIRECTORY · /EXPATS",
+   "Expat listing on · Check it →"
+  ],
+  "account chips BEFORE on@390": [
+   "PROFILE · JUST YOU",
+   "DIRECTORY · OFF"
+  ],
+  "ep row@390": {
+   "title": "Expat: I live there",
+   "small": "Switch on to show on the expats map on /for-expats, at the home base on your profile. Desks below are optional.",
+   "aria": "Expat: list me on the expats map",
+   "lede": "Three lists people search. Opt in, never ranked, never paid."
+  },
+  "ep line on load (off)@390": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "busy": null
+  },
+  "ep line saving@390": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "busy": "true"
+  },
+  "ep line saved on@390": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "busy": null
+  },
+  "ep writes on@390": {
+   "ms": "[{\"customFields\":{\"list-expats\":\"true\"}}]",
+   "worker": [
+    "{\"fields\":{\"list-expats\":true}}"
+   ]
+  },
+  "ep line saved off@390": {
+   "hidden": false,
+   "text": "Saved. You are not on the expats map.",
+   "busy": null
+  },
+  "ep writes off@390": [
+   "{\"fields\":{\"list-expats\":false}}"
+  ],
+  "ep errors@390": [
+   "WebFont is not defined"
+  ],
+  "ep line unlisted@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your page is set to Unlisted. Make it Public →",
+   "busy": null
+  },
+  "ep shift-tab from switch@390": "Make it Public →",
+  "ep after Make it Public@390": {
+   "focus": "public",
+   "hl": true,
+   "inView": true,
+   "visOpen": true
+  },
+  "ep line after Public by keyboard@390": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "busy": null
+  },
+  "ep line home \"Prague, Czech Republic\"@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "busy": null
+  },
+  "ep after Go to home base \"Prague, Czech Republic\"@390": {
+   "focusMs": "home-base",
+   "wrapHl": true,
+   "msAttrTouched": false,
+   "inView": true
+  },
+  "ep line after typing Prague, Czechia@390": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Prague, Czechia. See it →",
+   "busy": null
+  },
+  "ep line home \"\"@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: add your home base, as in Lisbon, Portugal. Go to home base →",
+   "busy": null
+  },
+  "ep after Go to home base \"\"@390": {
+   "focusMs": "home-base",
+   "wrapHl": true,
+   "msAttrTouched": false,
+   "inView": true
+  },
+  "ep line save fail@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+   "busy": null
+  },
+  "ep status save fail@390": "Saved to your account. Your public page did not update.",
+  "ep line save 404@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+   "busy": null
+  },
+  "ep status save 404@390": "Saved to your account. Your public page did not update.",
+  "ep hash 1.2s@390": {
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "top": 568,
+   "bottom": 772,
+   "vh": 844
+  },
+  "ep hash 3.8s@390": {
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "top": 568,
+   "bottom": 772,
+   "vh": 844
+  },
+  "ep hash then Space@390": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "busy": null
+  },
+  "ep hash errors@390": [
+   "WebFont is not defined"
+  ],
+  "ep hash 1.2s reduced@390": {
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "top": 321,
+   "bottom": 525,
+   "vh": 844
+  },
+  "ep hash 3.8s reduced@390": {
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "top": 321,
+   "bottom": 525,
+   "vh": 844
+  },
+  "ep hash errors reduced@390": [
+   "WebFont is not defined"
+  ],
+  "cls edit-profile before member@1440": {
+   "cls": 0.0589,
+   "shifts": [
+    "540:0.0048",
+    "593:0.0010",
+    "608:0.0531"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls edit-profile after member@1440": {
+   "cls": 0.951,
+   "shifts": [
+    "501:0.8921",
+    "593:0.0010",
+    "616:0.0048",
+    "632:0.0531"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls for-expats before member@1440": {
+   "cls": 0.0121,
+   "shifts": [
+    "453:0.0121",
+    "609:0.0001"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls for-expats before anon@1440": {
+   "cls": 0.0001,
+   "shifts": [
+    "583:0.0001"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls for-expats after member@1440": {
+   "cls": 0.013,
+   "shifts": [
+    "455:0.0130"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "for-expats line member@1440": {
+   "text": "Turn on your expat listing → One switch in your profile puts you on the expats map.",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "top": 665
+  },
+  "cls for-expats after anon@1440": {
+   "cls": 0.0001,
+   "shifts": [
+    "303:0.0001"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "for-expats line anon@1440": {
+   "text": "Free to join. Join the Travelers, then list yourself as an expat with one switch.",
+   "links": [
+    "/signup"
+   ],
+   "h": 45,
+   "top": 685
+  },
+  "for-expats finder Portugal@1440": {
+   "text": "No expert in Portugal yet. Live there? Turn on your expat listing to join the expats map now, or claim the desk as a Location Expert. A human reviews claims within 48 hours. CLAIM THE PORTUGAL DESK →",
+   "links": [
+    "/edit-profile#ep-expat",
+    "#tll-expert-apply"
+   ]
+  },
+  "cls account before member@1440": {
+   "cls": 0.5279,
+   "shifts": [
+    "404:0.3880",
+    "412:0.0031",
+    "584:0.1116",
+    "671:0.0165",
+    "2001:0.0087"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "cls account after member@1440": {
+   "cls": 0.4831,
+   "shifts": [
+    "402:0.3880",
+    "534:0.0031",
+    "558:0.0572",
+    "577:0.0096",
+    "667:0.0165",
+    "2001:0.0087"
+   ],
+   "errors": [
+    "WebFont is not defined"
+   ]
+  },
+  "account chips off@1440": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "for-expats line member on@1440": "Your expat listing is on. Check it in your profile →",
+  "account chips on unlisted@1440": [
+   "PROFILE · LINK ONLY",
+   "DIRECTORY · /EXPATS",
+   "Expat listing on · Check it →"
+  ],
+  "account chips BEFORE on@1440": [
+   "PROFILE · JUST YOU",
+   "DIRECTORY · OFF"
+  ],
+  "ep row@1440": {
+   "title": "Expat: I live there",
+   "small": "Switch on to show on the expats map on /for-expats, at the home base on your profile. Desks below are optional.",
+   "aria": "Expat: list me on the expats map",
+   "lede": "Three lists people search. Opt in, never ranked, never paid."
+  },
+  "ep line on load (off)@1440": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "busy": null
+  },
+  "ep line saving@1440": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "busy": "true"
+  },
+  "ep line saved on@1440": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "busy": null
+  },
+  "ep writes on@1440": {
+   "ms": "[{\"customFields\":{\"list-expats\":\"true\"}}]",
+   "worker": [
+    "{\"fields\":{\"list-expats\":true}}"
+   ]
+  },
+  "ep line saved off@1440": {
+   "hidden": false,
+   "text": "Saved. You are not on the expats map.",
+   "busy": null
+  },
+  "ep writes off@1440": [
+   "{\"fields\":{\"list-expats\":false}}"
+  ],
+  "ep errors@1440": [
+   "WebFont is not defined"
+  ],
+  "ep line unlisted@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your page is set to Unlisted. Make it Public →",
+   "busy": null
+  },
+  "ep shift-tab from switch@1440": "Make it Public →",
+  "ep after Make it Public@1440": {
+   "focus": "public",
+   "hl": true,
+   "inView": true,
+   "visOpen": true
+  },
+  "ep line after Public by keyboard@1440": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "busy": null
+  },
+  "ep line home \"Prague, Czech Republic\"@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "busy": null
+  },
+  "ep after Go to home base \"Prague, Czech Republic\"@1440": {
+   "focusMs": "home-base",
+   "wrapHl": true,
+   "msAttrTouched": false,
+   "inView": true
+  },
+  "ep line after typing Prague, Czechia@1440": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Prague, Czechia. See it →",
+   "busy": null
+  },
+  "ep line home \"\"@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: add your home base, as in Lisbon, Portugal. Go to home base →",
+   "busy": null
+  },
+  "ep after Go to home base \"\"@1440": {
+   "focusMs": "home-base",
+   "wrapHl": true,
+   "msAttrTouched": false,
+   "inView": true
+  },
+  "ep line save fail@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+   "busy": null
+  },
+  "ep status save fail@1440": "Saved to your account. Your public page did not update.",
+  "ep line save 404@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+   "busy": null
+  },
+  "ep status save 404@1440": "Saved to your account. Your public page did not update.",
+  "ep hash 1.2s@1440": {
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "top": 663,
+   "bottom": 758,
+   "vh": 900
+  },
+  "ep hash 3.8s@1440": {
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "top": 663,
+   "bottom": 758,
+   "vh": 900
+  },
+  "ep hash then Space@1440": {
+   "hidden": false,
+   "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "busy": null
+  },
+  "ep hash errors@1440": [
+   "WebFont is not defined"
+  ],
+  "ep hash 1.2s reduced@1440": {
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "top": 400,
+   "bottom": 495,
+   "vh": 900
+  },
+  "ep hash 3.8s reduced@1440": {
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "top": 400,
+   "bottom": 495,
+   "vh": 900
+  },
+  "ep hash errors reduced@1440": [
+   "WebFont is not defined"
+  ]
+ },
+ "loads": 38,
+ "aborted": {
+  "webflow": 1066,
+  "nonGet": 128,
+  "other": 110
+ },
+ "log": [
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/collections/mine",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/stamps/mine",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/collections/mine",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/collections/mine",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/stamps/mine",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/collections/mine",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/paw/waitlist/export",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/metrics",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/paw/waitlist/export",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/metrics",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/paw/waitlist/export",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/metrics",
+  "ABORT non-GET POST tll-travel-wire.thatlayoverlife.workers.dev/crew/inbox"
+ ]
+}
