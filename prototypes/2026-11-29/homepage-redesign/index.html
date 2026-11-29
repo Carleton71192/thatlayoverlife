@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>That Layover Life · Homepage redesign mock-up</title>
+<meta name="description" content="Mock-up of a new That Layover Life homepage. True trip stories, layover guides, expat advice, pet travel and your own travel map.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 btn btn-ink">Skip to the stories</a>
+
+<!-- 1. Top bar -->
+<header class="border-b-2 border-ink bg-paper">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-4 flex flex-wrap items-center gap-x-8 gap-y-3">
+    <a href="https://www.thatlayover.life/" class="font-serif text-2xl font-extrabold tracking-tight text-ink no-underline mr-auto lg:mr-0">That Layover Life</a>
+    <nav aria-label="Main" class="order-3 w-full lg:order-none lg:w-auto lg:mr-auto">
+      <ul class="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-x-7 sm:gap-y-2 text-lg font-bold">
+        <li><a class="inline-flex min-h-12 items-center underline-offset-4 hover:underline" href="https://www.thatlayover.life/stories">Stories</a></li>
+        <li><a class="inline-flex min-h-12 items-center underline-offset-4 hover:underline" href="https://www.thatlayover.life/layovers">Layover Guides</a></li>
+        <li><a class="inline-flex min-h-12 items-center underline-offset-4 hover:underline" href="https://www.thatlayover.life/the-map">The Map</a></li>
+        <li><a class="inline-flex min-h-12 items-center underline-offset-4 hover:underline" href="https://www.thatlayover.life/the-paw-passport">Paw Passport</a></li>
+      </ul>
+    </nav>
+    <a href="https://www.thatlayover.life/submit" class="btn btn-rose">Share Your Story</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 2. Hero -->
+<section aria-labelledby="hero-h" class="border-b-2 border-ink">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-10 lg:py-16 grid gap-10 lg:grid-cols-2 lg:items-center">
+    <div>
+      <p class="eyebrow">A bit exhausted, endlessly explored</p>
+      <h1 id="hero-h" class="mt-4 text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-[1.02]">Find your next <em class="italic text-rose">somewhere.</em></h1>
+      <p class="mt-6 text-xl sm:text-2xl leading-relaxed max-w-xl">True trip stories from people who actually went. No AI fluff, every hosted trip labeled.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4">
+        <a href="#stories" class="btn btn-ink text-xl px-8">Read the Stories</a>
+        <a href="#map" class="btn btn-paper text-xl px-8">Build Your Free Map</a>
+      </div>
+    </div>
+    <figure class="m-0">
+      <div class="relative overflow-hidden rounded-3xl border-2 border-ink aspect-[4/3]" role="img" aria-label="Placeholder for the hero photo: turquoise water and a small boat off Curaçao">
+        <svg viewBox="0 0 800 600" class="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FD3E6"/><stop offset="1" stop-color="#E9F4F1"/></linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1FA7A3"/><stop offset="1" stop-color="#05605F"/></linearGradient>
+          </defs>
+          <rect width="800" height="600" fill="url(#sky)"/>
+          <circle cx="640" cy="120" r="56" fill="#F6C453"/>
+          <path d="M0 330 Q120 300 240 322 T480 318 T800 312 V360 H0Z" fill="#7FB9A2"/>
+          <rect y="350" width="800" height="250" fill="url(#sea)"/>
+          <path d="M0 420 Q200 400 400 420 T800 420" stroke="#E9F4F1" stroke-opacity=".5" stroke-width="4" fill="none"/>
+          <path d="M0 500 Q200 480 400 500 T800 500" stroke="#E9F4F1" stroke-opacity=".35" stroke-width="4" fill="none"/>
+          <g transform="translate(470 360)"><path d="M0 40 H170 L150 70 H20Z" fill="#FAF8F5"/><path d="M80 40 V-70 L140 30Z" fill="#FAF8F5"/><path d="M76 40 V-60 L30 30Z" fill="#F1EADF"/></g>
+        </svg>
+        <span class="absolute left-4 top-4 rounded-full bg-paper px-4 py-2 text-base font-bold border-2 border-ink">Photo placeholder</span>
+      </div>
+      <figcaption class="mt-3 flex flex-wrap items-baseline gap-x-3 text-lg font-bold">
+        <span>Curaçao</span><span class="font-mono">12.17° N 68.99° W</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 3. Featured stories and country filter -->
+<section id="stories" aria-labelledby="stories-h" class="border-b-2 border-ink scroll-mt-4">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-12 lg:py-16">
+    <p class="eyebrow">Trip stories</p>
+    <h2 id="stories-h" class="mt-3 text-4xl sm:text-5xl font-extrabold">Where do you want to go?</h2>
+
+    <form id="search" class="mt-8 max-w-2xl" role="search" aria-label="Find stories by country">
+      <label for="q" class="block text-xl font-bold">Type a country</label>
+      <div class="mt-3 flex flex-col sm:flex-row gap-3">
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="For example, Portugal" class="min-h-[60px] w-full rounded-2xl border-2 border-ink bg-white px-5 text-xl text-ink placeholder:text-ink-2">
+        <button type="submit" class="btn btn-ink min-h-[60px] px-8">Search</button>
+      </div>
+    </form>
+
+    <div class="mt-5" role="group" aria-label="Quick picks">
+      <p class="text-lg font-bold">Or tap one:</p>
+      <div id="pills" class="mt-3 flex flex-wrap gap-3">
+        <button type="button" class="pill" data-q="" aria-pressed="true">All</button>
+        <button type="button" class="pill" data-q="Denmark" aria-pressed="false">Denmark</button>
+        <button type="button" class="pill" data-q="Brazil" aria-pressed="false">Brazil</button>
+        <button type="button" class="pill" data-q="Antarctica" aria-pressed="false">Antarctica</button>
+        <button type="button" class="pill" data-q="Mexico" aria-pressed="false">Mexico</button>
+        <button type="button" class="pill" data-q="Balkans" aria-pressed="false">Balkans</button>
+      </div>
+    </div>
+
+    <p id="status" class="mt-8 text-xl font-bold" aria-live="polite">Featured stories</p>
+    <ul id="grid" class="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></ul>
+    <div id="empty" class="mt-5 hidden rounded-3xl border-2 border-ink bg-white p-8">
+      <p class="text-xl font-bold">No stories from <span id="empty-q"></span> yet.</p>
+      <p class="mt-2 text-lg">Been there? Your story could be the first.</p>
+      <a href="https://www.thatlayover.life/submit" class="btn btn-rose mt-5">Share Your Story</a>
+    </div>
+
+    <div class="mt-10 flex justify-center">
+      <a href="https://www.thatlayover.life/stories" class="btn btn-ink text-xl px-10 w-full sm:w-auto">See All Stories</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Layover guides -->
+<section aria-labelledby="guides-h" class="border-b-2 border-ink bg-sand">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-12 lg:py-16">
+    <p class="eyebrow">Layover guides</p>
+    <h2 id="guides-h" class="mt-3 text-4xl sm:text-5xl font-extrabold">The hours between flights</h2>
+    <p class="mt-4 text-xl max-w-2xl">Stuck at the airport? Each guide fits a real layover, written by someone who lives there.</p>
+    <div class="mt-8 grid gap-6 lg:grid-cols-2">
+      <article class="grid sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] overflow-hidden rounded-3xl border-2 border-ink bg-white">
+        <div class="bg-ink text-white p-7 flex flex-col justify-center">
+          <p class="font-serif text-6xl font-extrabold leading-none">6h</p>
+          <p class="mt-3 text-xl font-bold">from CPH · Copenhagen</p>
+        </div>
+        <div class="p-7 flex flex-col">
+          <h3 class="text-2xl font-extrabold leading-snug">The 6-Hour Copenhagen Reset</h3>
+          <p class="mt-3 text-lg">The M2 metro, smørrebrød at Schønnemann, the Wednesday cinnamon roll, the sauna swim, and the Round Tower.</p>
+          <a href="https://www.thatlayover.life/layovers/cph-copenhagen-6h" class="btn btn-ink mt-6 self-start">Read Guide<span class="sr-only">: Copenhagen, 6 hours</span></a>
+        </div>
+      </article>
+      <article class="grid sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] overflow-hidden rounded-3xl border-2 border-ink bg-white">
+        <div class="bg-teal text-white p-7 flex flex-col justify-center">
+          <p class="font-serif text-6xl font-extrabold leading-none">3h</p>
+          <p class="mt-3 text-xl font-bold">from SOF · Sofia</p>
+        </div>
+        <div class="p-7 flex flex-col">
+          <h3 class="text-2xl font-extrabold leading-snug">Three Hours in Sofia, If You Must</h3>
+          <p class="mt-3 text-lg">Planned tight. Tarator at Made in Home, the cathedral from across the road, and a candlelit shot of rakia at Hambara.</p>
+          <a href="https://www.thatlayover.life/layovers/sof-sofia-3h" class="btn btn-ink mt-6 self-start">Read Guide<span class="sr-only">: Sofia, 3 hours</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Your travel map -->
+<section id="map" aria-labelledby="map-h" class="border-b-2 border-ink scroll-mt-4">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-12 lg:py-16 grid gap-10 lg:grid-cols-2 lg:items-center">
+    <div class="order-2 lg:order-1">
+      <div class="rounded-3xl border-2 border-ink bg-white p-4" role="img" aria-label="Preview of a travel map with pins on the places someone has been">
+        <svg id="mapsvg" viewBox="0 0 360 180" class="w-full h-auto" aria-hidden="true"></svg>
+      </div>
+      <p class="mt-3 text-lg font-bold">A preview. Yours fills in as you add trips.</p>
+    </div>
+    <div class="order-1 lg:order-2">
+      <p class="eyebrow">Your travel map</p>
+      <h2 id="map-h" class="mt-3 text-4xl sm:text-5xl font-extrabold">Every place you've been, in one spot</h2>
+      <ol class="mt-8 space-y-6">
+        <li class="flex gap-5 items-start"><span class="font-serif text-4xl font-extrabold text-rose leading-none w-14 shrink-0">01</span><span class="text-2xl font-bold leading-snug">Create your free profile</span></li>
+        <li class="flex gap-5 items-start"><span class="font-serif text-4xl font-extrabold text-rose leading-none w-14 shrink-0">02</span><span class="text-2xl font-bold leading-snug">Add a trip or a gate photo</span></li>
+        <li class="flex gap-5 items-start"><span class="font-serif text-4xl font-extrabold text-rose leading-none w-14 shrink-0">03</span><span class="text-2xl font-bold leading-snug">Watch your map fill in</span></li>
+      </ol>
+      <a href="https://www.thatlayover.life/the-map" class="btn btn-rose mt-8 text-xl px-8 w-full sm:w-auto">Build Your Free Map</a>
+      <p class="mt-3 text-lg">Free to join.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Community pillars -->
+<section aria-labelledby="pillars-h" class="border-b-2 border-ink bg-sand">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-12 lg:py-16">
+    <p class="eyebrow">The community</p>
+    <h2 id="pillars-h" class="mt-3 text-4xl sm:text-5xl font-extrabold">More than one kind of trip</h2>
+    <ul class="mt-8 grid gap-6 md:grid-cols-3">
+      <li class="flex flex-col rounded-3xl border-2 border-ink bg-white p-7">
+        <span class="text-5xl" aria-hidden="true">🧳</span>
+        <h3 class="mt-4 text-3xl font-extrabold">For Expats</h3>
+        <p class="mt-3 text-lg flex-1">Moving abroad? Visa steps and settling-in guides from people who live there now.</p>
+        <a href="https://www.thatlayover.life/for-expats" class="btn btn-ink mt-6">Read Expat Guides</a>
+      </li>
+      <li class="flex flex-col rounded-3xl border-2 border-ink bg-white p-7">
+        <span class="text-5xl" aria-hidden="true">🐾</span>
+        <h3 class="mt-4 text-3xl font-extrabold">Paw Passport</h3>
+        <p class="mt-3 text-lg flex-1">Travel with your pet. Magnus the Samoyed shows the way, starting with the EU pet travel guide.</p>
+        <a href="https://www.thatlayover.life/the-paw-passport" class="btn btn-ink mt-6">Open Paw Passport</a>
+      </li>
+      <li class="flex flex-col rounded-3xl border-2 border-ink bg-white p-7">
+        <span class="text-5xl" aria-hidden="true">🖼️</span>
+        <h3 class="mt-4 text-3xl font-extrabold">The Layover Lounge</h3>
+        <p class="mt-3 text-lg flex-1">Reader travel postcards. The view that made you check flights at midnight.</p>
+        <a href="https://www.thatlayover.life/gallery" class="btn btn-ink mt-6">Visit the Lounge</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7. The Layover Letter -->
+<section aria-labelledby="letter-h" class="border-b-2 border-ink">
+  <div class="mx-auto max-w-3xl px-5 lg:px-8 py-12 lg:py-16 text-center">
+    <p class="eyebrow">The Layover Letter</p>
+    <h2 id="letter-h" class="mt-3 text-4xl sm:text-5xl font-extrabold">One story, when it's worth it.</h2>
+    <p class="mt-4 text-xl">No spam. Unsubscribe anytime.</p>
+    <form id="letter" class="mt-8 flex flex-col gap-4 text-left" novalidate>
+      <label for="email" class="text-xl font-bold">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" required class="min-h-[64px] w-full rounded-2xl border-2 border-ink bg-white px-5 text-xl text-ink" aria-describedby="letter-msg">
+      <button type="submit" class="btn btn-rose min-h-[64px] text-2xl w-full">Subscribe</button>
+      <p id="letter-msg" class="text-lg font-bold" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- 8. Footer -->
+<footer class="bg-ink text-white">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 py-12 lg:py-16">
+    <p class="font-serif text-3xl font-extrabold">That Layover Life</p>
+    <p class="mt-2 text-lg">A bit exhausted, endlessly explored. Free to join.</p>
+    <div class="mt-10 grid gap-10 md:grid-cols-3">
+      <nav aria-labelledby="f-read">
+        <h2 id="f-read" class="font-sans text-xl font-bold text-white uppercase tracking-wider">Read</h2>
+        <ul class="mt-4 space-y-1 text-lg">
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/stories">Stories</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/layovers">Layover Guides</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/the-map">The Map</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/the-paw-passport">Paw Passport</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/for-expats">For Expats</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/gallery">The Layover Lounge</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-contrib">
+        <h2 id="f-contrib" class="font-sans text-xl font-bold text-white uppercase tracking-wider">Contribute</h2>
+        <ul class="mt-4 space-y-1 text-lg">
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/submit">Share Your Story</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/share-photos">Share Photos</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/creators">For Creators</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/for-press">For Press</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/signup">Join for Free</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-about">
+        <h2 id="f-about" class="font-sans text-xl font-bold text-white uppercase tracking-wider">About &amp; Contact</h2>
+        <ul class="mt-4 space-y-1 text-lg">
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/about">About</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/editorial-charter">Editorial Charter</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/faq">FAQ</a></li>
+          <li><a class="inline-flex min-h-11 items-center underline underline-offset-4" href="https://www.thatlayover.life/contact">Contact</a></li>
+        </ul>
+        <a href="mailto:hello@thatlayover.life" class="mt-6 inline-block text-2xl sm:text-3xl font-bold underline underline-offset-4 break-all">hello@thatlayover.life</a>
+      </nav>
+    </div>
+    <p class="mt-12 text-base"><a class="underline underline-offset-4" href="https://www.thatlayover.life/privacy">Privacy</a> · <a class="underline underline-offset-4" href="https://www.thatlayover.life/terms">Terms</a> · <a class="underline underline-offset-4" href="https://www.thatlayover.life/cookies">Cookies</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
