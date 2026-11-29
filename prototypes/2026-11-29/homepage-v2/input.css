@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@source "./index.html";
+@source "./app.js";
+
+/* The live homepage's own palette and type (h3 tokens on www, 28 Nov 2026), kept as is.
+   Only sizes change: body 18px and up, labels 15px and up, buttons 54px and up. */
+@theme {
+  --color-night: #0A0B14;
+  --color-night-2: #16182a;
+  --color-line-d: #23263c;
+  --color-cream: #F7F1E8;
+  --color-paper: #FDF9F3;
+  --color-line: #E0DACE;
+  --color-rose: #F0507A;
+  --color-rose-b: #D63859;
+  --color-rose-t: #C8325B;
+  --color-teal: #00C9C8;
+  --color-teal-d: #067A79;
+  --color-ink: #0A0B14;
+  --color-text2: #3a3a3a;
+  --font-head: "Playfair Display", Georgia, serif;
+  --font-body: "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: var(--color-cream); color: var(--color-ink); font-family: var(--font-body); font-size: 1.1875rem; line-height: 1.6; }
+  h1, h2, h3 { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.01em; }
+  :focus-visible { outline: 3px solid var(--color-teal); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+}
+
+@layer components {
+  .wrap { max-width: 1240px; margin: 0 auto; padding-left: clamp(20px, 5vw, 72px); padding-right: clamp(20px, 5vw, 72px); }
+  .eyebrow { font-family: var(--font-mono); font-size: 15px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 56px; padding: 0 1.75rem; font-weight: 700; font-size: 1.1875rem; line-height: 1.15; text-decoration: none; border: 2px solid transparent; transition: background-color .15s, color .15s; }
+  .btn-rose { background: var(--color-rose-b); color: #FFFFFF; }
+  .btn-rose:hover { background: var(--color-rose-t); }
+  .btn-ghost-l { border-color: #FFFFFF; color: #FFFFFF; }
+  .btn-ghost-l:hover { background: #FFFFFF; color: var(--color-night); }
+  .btn-ghost-d { border-color: var(--color-night); color: var(--color-night); }
+  .btn-ghost-d:hover { background: var(--color-night); color: #FFFFFF; }
+  .btn-night { background: var(--color-night); color: #FFFFFF; }
+  .btn-night:hover { background: #000000; }
+  .pill { min-height: 50px; padding: 0 1.25rem; border-radius: 999px; border: 2px solid var(--color-night); background: transparent; color: var(--color-night); font-family: var(--font-mono); font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; }
+  .pill[aria-pressed="true"] { background: var(--color-night); color: #FFFFFF; }
+  .tag { font-family: var(--font-mono); font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: var(--color-night); color: #FFFFFF; padding: 6px 10px; }
+  .board { display: inline-grid; place-items: center; width: 1.25em; height: 1.5em; background: var(--color-night-2); border: 1px solid var(--color-line-d); font-family: var(--font-mono); font-weight: 700; }
+}
