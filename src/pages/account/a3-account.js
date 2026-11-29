@@ -16,7 +16,7 @@
     var w=el('div',{'class':'a3-gate'});
     w.appendChild(el('p',{'class':'a3-gate-k'},'Behind the sign-in'));
     var ul=el('ul');
-    ['Your map, counted out of 249.','Your lists and your Layover Wrapped.','Your share card, and who gets to see it.'].forEach(function(t){ ul.appendChild(el('li',null,t)); });
+    ['Your map, counted out of 250.','Your lists and your Layover Wrapped.','Your share card, and who gets to see it.'].forEach(function(t){ ul.appendChild(el('li',null,t)); });
     w.appendChild(ul);
     var btns=$('.tll-account-gateout-buttons',card);
     if(btns) card.insertBefore(w,btns); else card.appendChild(w);
@@ -171,12 +171,14 @@
   function paintMember(m,j){
     if(!m||$('.a3-status',hero)) return;
     var cf=m.customFields||{};
-    var lvl=String(cf['share-level']||'off').toLowerCase();
-    var vis=lvl==='public'?'PUBLIC':lvl==='unlisted'?'LINK ONLY':'JUST YOU';
-    var dir=[]; if(yes(cf['is-expat'])) dir.push('/EXPATS'); if(yes(cf['is-creator'])) dir.push('/CREATORS'); if(yes(cf['is-press'])) dir.push('/PRESS');
+    /* 29 Nov 2026, expat opt-in: the chips read the fields /edit-profile writes (visibility, list-expats, list-creators, list-press), as its own chips do, and one link goes to the Expat switch. */
+    var lvl=String(cf.visibility||'public').toLowerCase();
+    var vis=lvl==='unlisted'?'LINK ONLY':lvl==='off'?'JUST YOU':'PUBLIC';
+    var dir=[]; if(yes(cf['list-expats'])) dir.push('/EXPATS'); if(yes(cf['list-creators'])) dir.push('/CREATORS'); if(yes(cf['list-press'])) dir.push('/PRESS');
     var st=el('ul',{'class':'a3-status','aria-label':'Profile status'});
     st.appendChild(el('li',null,'PROFILE · '+vis));
     st.appendChild(el('li',null,'DIRECTORY · '+(dir.length?dir.join(' '):'OFF')));
+    var xl=el('li',{style:'padding:0 9px'}); xl.appendChild(el('a',{href:'/edit-profile#ep-expat',style:'display:inline-block;padding:4px 0;color:inherit;text-decoration:underline;text-decoration-color:#D63859;text-underline-offset:3px'},yes(cf['list-expats'])?'Expat listing on · Check it →':'Turn on your expat listing →')); st.appendChild(xl);
     var h1=$('h1',hero); after(h1,st);
     var c=checks(m,j), done=c.filter(function(x){return x[2];}).length, next=c.filter(function(x){return !x[2];})[0];
     var pr=el('div',{'class':'a3-prog'});
