@@ -1,0 +1,1023 @@
+{
+ "res": {
+  "fe noJS@390": {
+   "optin": false,
+   "btnMb": "61px"
+  },
+  "fe no MS BEFORE cls@390": 0,
+  "fe no MS@390": {
+   "text": "Free to join. Join the Travelers, then list yourself as an expat with one switch.",
+   "links": [
+    "/signup"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0
+  },
+  "fe MS nobody BEFORE cls@390": 0,
+  "fe MS nobody@390": {
+   "text": "Free to join. Join the Travelers, then list yourself as an expat with one switch.",
+   "links": [
+    "/signup"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0
+  },
+  "fe member off BEFORE cls@390": 0,
+  "fe member off@390": {
+   "text": "Turn on your expat listing → One switch in your profile puts you on the expats map.",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0
+  },
+  "fe member on BEFORE cls@390": 0,
+  "fe member on@390": {
+   "text": "Your expat listing is on. Check it in your profile →",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0
+  },
+  "fe member off slow MS 2s BEFORE cls@390": 0,
+  "fe member off slow MS 2s@390": {
+   "text": "Turn on your expat listing → One switch in your profile puts you on the expats map.",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0
+  },
+  "fe finder Japan@390": {
+   "text": "🇯🇵 Expats in Japan DESK OPEN COUNTRY PAGE → LOCATION EXPERT No expert in Japan yet. Live there? Turn on your expat listing to join the expats map now, or claim the desk as a Location Expert. A human reviews claims within 48 hours. CLAIM THE JAPAN DESK → EXPAT GROUPS LISTED ON TLL None listed yet. ",
+   "links": [
+    "/countries/japan",
+    "/edit-profile#ep-expat",
+    "#tll-expert-apply",
+    "#tll-groups",
+    "mailto:hello@thatlayover.life?subject=RESOURCE%20%C2%B7%20Japan"
+   ]
+  },
+  "fe click -> ep 1.5s@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 568,
+   "bottom": 772
+  },
+  "fe click -> ep 4.1s@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 568,
+   "bottom": 772
+  },
+  "ac off@390": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "ac click -> ep 1.5s@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 568,
+   "bottom": 772
+  },
+  "ac click -> ep 4.1s@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 568,
+   "bottom": 772
+  },
+  "ac on public@390": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · /EXPATS",
+   "Expat listing on · Check it → -> /edit-profile#ep-expat"
+  ],
+  "ac vis off@390": [
+   "PROFILE · JUST YOU",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "ac no visibility field@390": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "ac BEFORE cls@390": 0.059,
+  "ac AFTER cls@390": 0,
+  "ep signed out noMS@390": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "go": [],
+   "busy": null
+  },
+  "ep signed out MS@390": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "go": [],
+   "busy": null
+  },
+  "ep load on public Lisbon@390": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep names@390": {
+   "title": "Expat: I live there",
+   "switchName": "Expat: list me on the expats map",
+   "role": "switch",
+   "checked": "true",
+   "xsRole": "status",
+   "xsLive": "polite",
+   "lede": "Three lists people search. Opt in, never ranked, never paid."
+  },
+  "ep a11y tree@390": "- text: \"Expat: I live there\"\n- link \"What is this →\":\n  - /url: /for-expats\n- text: Switch on to show on the expats map on /for-expats, at the home base on your profile. Desks below are optional.\n- status:\n  - text: You are on the expats map on /for-expats, at Lisbon, Portugal.\n  - link \"See it →\":\n    - /url: /for-expats\n- 'switch \"Expat: list me on the expats map\" [checked]': \"ON\"",
+  "ep load on unlisted@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your page is set to Unlisted. Make it Public →",
+   "go": [
+    "vis"
+   ],
+   "busy": null
+  },
+  "ep load on off@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your page is set to Off. Make it Public →",
+   "go": [
+    "vis"
+   ],
+   "busy": null
+  },
+  "ep load on bare city Lisbon@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on Portugal only@390": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep load on Istanbul, Turkey@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on London, England@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on empty home@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: add your home base, as in Lisbon, Portugal. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on html in home@390": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at <img src=x onerror=alert(1)>, Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep load on no visibility field@390": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep load off public@390": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "go": [],
+   "busy": null
+  },
+  "ep switch on ms fail@390": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "status": "Not saved."
+  },
+  "ep switch on worker 500@390": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "status": "Saved to your account. Your public page did not update."
+  },
+  "ep switch on no Contributors item 404@390": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "status": "Saved to your account. Your public page did not update."
+  },
+  "ep 404 after retry 12s@390": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "posts": 2
+  },
+  "ep rapid on-off-on@390": {
+   "line": {
+    "hidden": false,
+    "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+    "go": [
+     "see=/for-expats"
+    ],
+    "busy": null
+   },
+   "checked": "true",
+   "lastPost": "{\"fields\":{\"list-expats\":true}}",
+   "ms": "[{\"customFields\":{\"list-expats\":\"true\"}}]"
+  },
+  "ep space off@390": {
+   "hidden": false,
+   "text": "Saved. You are not on the expats map.",
+   "go": [],
+   "busy": null
+  },
+  "ep typed unreadable home@390": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep shift-tab from switch (unreadable)@390": "Go to home base →",
+  "ep Enter on Go to home base@390": {
+   "ms": "home-base",
+   "cls": "tll-edit-input w-input",
+   "inView": false
+  },
+  "ep hash 1.2s@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": false,
+   "top": 0,
+   "bottom": 204
+  },
+  "ep hash 3.8s@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": false,
+   "top": 0,
+   "bottom": 204
+  },
+  "ep hashchange same page@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 320,
+   "bottom": 524
+  },
+  "ep hash 1.2s reduced@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 321,
+   "bottom": 525
+  },
+  "ep hash 3.8s reduced@390": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 321,
+   "bottom": 525
+  },
+  "ep hash signed out@390": {
+   "at": {
+    "url": "/edit-profile#ep-expat",
+    "open": true,
+    "hl": false,
+    "focusSwitch": true,
+    "inView": true,
+    "top": 320,
+    "bottom": 524
+   },
+   "y": 3004
+  },
+  "ep cls before@390": 0,
+  "ep cls after@390": 0,
+  "fe noJS@1440": {
+   "optin": false,
+   "btnMb": "61px"
+  },
+  "fe no MS BEFORE cls@1440": 0.0001,
+  "fe no MS@1440": {
+   "text": "Free to join. Join the Travelers, then list yourself as an expat with one switch.",
+   "links": [
+    "/signup"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0.0001
+  },
+  "fe MS nobody BEFORE cls@1440": 0.0248,
+  "fe MS nobody@1440": {
+   "text": "Free to join. Join the Travelers, then list yourself as an expat with one switch.",
+   "links": [
+    "/signup"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0.0249
+  },
+  "fe member off BEFORE cls@1440": 0.0121,
+  "fe member off@1440": {
+   "text": "Turn on your expat listing → One switch in your profile puts you on the expats map.",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0.013
+  },
+  "fe member on BEFORE cls@1440": 0.0121,
+  "fe member on@1440": {
+   "text": "Your expat listing is on. Check it in your profile →",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0.0122
+  },
+  "fe member off slow MS 2s BEFORE cls@1440": 0.0121,
+  "fe member off slow MS 2s@1440": {
+   "text": "Turn on your expat listing → One switch in your profile puts you on the expats map.",
+   "links": [
+    "/edit-profile#ep-expat"
+   ],
+   "h": 45,
+   "lines": 2,
+   "held": 61,
+   "cls": 0.0122
+  },
+  "fe finder Japan@1440": {
+   "text": "🇯🇵 Expats in Japan DESK OPEN COUNTRY PAGE → LOCATION EXPERT No expert in Japan yet. Live there? Turn on your expat listing to join the expats map now, or claim the desk as a Location Expert. A human reviews claims within 48 hours. CLAIM THE JAPAN DESK → EXPAT GROUPS LISTED ON TLL None listed yet. ",
+   "links": [
+    "/countries/japan",
+    "/edit-profile#ep-expat",
+    "#tll-expert-apply",
+    "#tll-groups",
+    "mailto:hello@thatlayover.life?subject=RESOURCE%20%C2%B7%20Japan"
+   ]
+  },
+  "fe click -> ep 1.5s@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 645,
+   "bottom": 740
+  },
+  "fe click -> ep 4.1s@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 645,
+   "bottom": 740
+  },
+  "ac off@1440": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "ac click -> ep 1.5s@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 645,
+   "bottom": 740
+  },
+  "ac click -> ep 4.1s@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 645,
+   "bottom": 740
+  },
+  "ac on public@1440": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · /EXPATS",
+   "Expat listing on · Check it → -> /edit-profile#ep-expat"
+  ],
+  "ac vis off@1440": [
+   "PROFILE · JUST YOU",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "ac no visibility field@1440": [
+   "PROFILE · PUBLIC",
+   "DIRECTORY · OFF",
+   "Turn on your expat listing → -> /edit-profile#ep-expat"
+  ],
+  "ac BEFORE cls@1440": 0.5087,
+  "ac AFTER cls@1440": 0.5151,
+  "ep signed out noMS@1440": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "go": [],
+   "busy": null
+  },
+  "ep signed out MS@1440": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "go": [],
+   "busy": null
+  },
+  "ep load on public Lisbon@1440": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep names@1440": {
+   "title": "Expat: I live there",
+   "switchName": "Expat: list me on the expats map",
+   "role": "switch",
+   "checked": "true",
+   "xsRole": "status",
+   "xsLive": "polite",
+   "lede": "Three lists people search. Opt in, never ranked, never paid."
+  },
+  "ep a11y tree@1440": "- text: \"Expat: I live there\"\n- link \"What is this →\":\n  - /url: /for-expats\n- text: Switch on to show on the expats map on /for-expats, at the home base on your profile. Desks below are optional.\n- status:\n  - text: You are on the expats map on /for-expats, at Lisbon, Portugal.\n  - link \"See it →\":\n    - /url: /for-expats\n- 'switch \"Expat: list me on the expats map\" [checked]': \"ON\"",
+  "ep load on unlisted@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your page is set to Unlisted. Make it Public →",
+   "go": [
+    "vis"
+   ],
+   "busy": null
+  },
+  "ep load on off@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: your page is set to Off. Make it Public →",
+   "go": [
+    "vis"
+   ],
+   "busy": null
+  },
+  "ep load on bare city Lisbon@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on Portugal only@1440": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep load on Istanbul, Turkey@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on London, England@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on empty home@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: add your home base, as in Lisbon, Portugal. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep load on html in home@1440": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at <img src=x onerror=alert(1)>, Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep load on no visibility field@1440": {
+   "hidden": false,
+   "text": "You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+   "go": [
+    "see=/for-expats"
+   ],
+   "busy": null
+  },
+  "ep load off public@1440": {
+   "hidden": true,
+   "text": "Make it Public →Go to home base →See it →",
+   "go": [],
+   "busy": null
+  },
+  "ep switch on ms fail@1440": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "status": "Not saved."
+  },
+  "ep switch on worker 500@1440": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "status": "Saved to your account. Your public page did not update."
+  },
+  "ep switch on no Contributors item 404@1440": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "status": "Saved to your account. Your public page did not update."
+  },
+  "ep 404 after retry 12s@1440": {
+   "line": {
+    "hidden": false,
+    "text": "Not on the expats map yet: your public page did not update. The page tries again every 10 seconds.",
+    "go": [],
+    "busy": null
+   },
+   "posts": 2
+  },
+  "ep rapid on-off-on@1440": {
+   "line": {
+    "hidden": false,
+    "text": "Saved. You are on the expats map on /for-expats, at Lisbon, Portugal. See it →",
+    "go": [
+     "see=/for-expats"
+    ],
+    "busy": null
+   },
+   "checked": "true",
+   "lastPost": "{\"fields\":{\"list-expats\":true}}",
+   "ms": "[{\"customFields\":{\"list-expats\":\"true\"}}]"
+  },
+  "ep space off@1440": {
+   "hidden": false,
+   "text": "Saved. You are not on the expats map.",
+   "go": [],
+   "busy": null
+  },
+  "ep typed unreadable home@1440": {
+   "hidden": false,
+   "text": "Not on the expats map yet: we cannot find a country in your home base. Write it as City, Country. Go to home base →",
+   "go": [
+    "home"
+   ],
+   "busy": null
+  },
+  "ep shift-tab from switch (unreadable)@1440": "Go to home base →",
+  "ep Enter on Go to home base@1440": {
+   "ms": "home-base",
+   "cls": "tll-edit-input w-input",
+   "inView": false
+  },
+  "ep hash 1.2s@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 0,
+   "bottom": 95
+  },
+  "ep hash 3.8s@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 0,
+   "bottom": 95
+  },
+  "ep hashchange same page@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 402,
+   "bottom": 497
+  },
+  "ep hash 1.2s reduced@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": true,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 400,
+   "bottom": 495
+  },
+  "ep hash 3.8s reduced@1440": {
+   "url": "/edit-profile#ep-expat",
+   "open": true,
+   "hl": false,
+   "focusSwitch": true,
+   "inView": true,
+   "top": 400,
+   "bottom": 495
+  },
+  "ep hash signed out@1440": {
+   "at": {
+    "url": "/edit-profile#ep-expat",
+    "open": true,
+    "hl": false,
+    "focusSwitch": true,
+    "inView": true,
+    "top": 402,
+    "bottom": 497
+   },
+   "y": 2380
+  },
+  "ep cls before@1440": 0.9682,
+  "ep cls after@1440": 0.9682,
+  "chrome region names": {
+   "AC": "Ascension Island",
+   "AD": "Andorra",
+   "AE": "United Arab Emirates",
+   "AF": "Afghanistan",
+   "AG": "Antigua & Barbuda",
+   "AI": "Anguilla",
+   "AL": "Albania",
+   "AM": "Armenia",
+   "AN": "Curaçao",
+   "AO": "Angola",
+   "AQ": "Antarctica",
+   "AR": "Argentina",
+   "AS": "American Samoa",
+   "AT": "Austria",
+   "AU": "Australia",
+   "AW": "Aruba",
+   "AX": "Åland Islands",
+   "AZ": "Azerbaijan",
+   "BA": "Bosnia & Herzegovina",
+   "BB": "Barbados",
+   "BD": "Bangladesh",
+   "BE": "Belgium",
+   "BF": "Burkina Faso",
+   "BG": "Bulgaria",
+   "BH": "Bahrain",
+   "BI": "Burundi",
+   "BJ": "Benin",
+   "BL": "St. Barthélemy",
+   "BM": "Bermuda",
+   "BN": "Brunei",
+   "BO": "Bolivia",
+   "BQ": "Caribbean Netherlands",
+   "BR": "Brazil",
+   "BS": "Bahamas",
+   "BT": "Bhutan",
+   "BU": "Myanmar (Burma)",
+   "BV": "Bouvet Island",
+   "BW": "Botswana",
+   "BY": "Belarus",
+   "BZ": "Belize",
+   "CA": "Canada",
+   "CC": "Cocos (Keeling) Islands",
+   "CD": "Congo - Kinshasa",
+   "CF": "Central African Republic",
+   "CG": "Congo - Brazzaville",
+   "CH": "Switzerland",
+   "CI": "Côte d’Ivoire",
+   "CK": "Cook Islands",
+   "CL": "Chile",
+   "CM": "Cameroon",
+   "CN": "China",
+   "CO": "Colombia",
+   "CP": "Clipperton Island",
+   "CQ": "Sark",
+   "CR": "Costa Rica",
+   "CS": "Serbia",
+   "CU": "Cuba",
+   "CV": "Cape Verde",
+   "CW": "Curaçao",
+   "CX": "Christmas Island",
+   "CY": "Cyprus",
+   "CZ": "Czechia",
+   "DD": "Germany",
+   "DE": "Germany",
+   "DG": "Diego Garcia",
+   "DJ": "Djibouti",
+   "DK": "Denmark",
+   "DM": "Dominica",
+   "DO": "Dominican Republic",
+   "DY": "Benin",
+   "DZ": "Algeria",
+   "EA": "Ceuta & Melilla",
+   "EC": "Ecuador",
+   "EE": "Estonia",
+   "EG": "Egypt",
+   "EH": "Western Sahara",
+   "ER": "Eritrea",
+   "ES": "Spain",
+   "ET": "Ethiopia",
+   "EU": "European Union",
+   "EZ": "Eurozone",
+   "FI": "Finland",
+   "FJ": "Fiji",
+   "FK": "Falkland Islands (Islas Malvinas)",
+   "FM": "Micronesia",
+   "FO": "Faroe Islands",
+   "FR": "France",
+   "FX": "France",
+   "GA": "Gabon",
+   "GB": "United Kingdom",
+   "GD": "Grenada",
+   "GE": "Georgia",
+   "GF": "French Guiana",
+   "GG": "Guernsey",
+   "GH": "Ghana",
+   "GI": "Gibraltar",
+   "GL": "Greenland",
+   "GM": "Gambia",
+   "GN": "Guinea",
+   "GP": "Guadeloupe",
+   "GQ": "Equatorial Guinea",
+   "GR": "Greece",
+   "GS": "South Georgia & South Sandwich Islands",
+   "GT": "Guatemala",
+   "GU": "Guam",
+   "GW": "Guinea-Bissau",
+   "GY": "Guyana",
+   "HK": "Hong Kong",
+   "HM": "Heard & McDonald Islands",
+   "HN": "Honduras",
+   "HR": "Croatia",
+   "HT": "Haiti",
+   "HU": "Hungary",
+   "HV": "Burkina Faso",
+   "IC": "Canary Islands",
+   "ID": "Indonesia",
+   "IE": "Ireland",
+   "IL": "Israel",
+   "IM": "Isle of Man",
+   "IN": "India",
+   "IO": "British Indian Ocean Territory",
+   "IQ": "Iraq",
+   "IR": "Iran",
+   "IS": "Iceland",
+   "IT": "Italy",
+   "JE": "Jersey",
+   "JM": "Jamaica",
+   "JO": "Jordan",
+   "JP": "Japan",
+   "KE": "Kenya",
+   "KG": "Kyrgyzstan",
+   "KH": "Cambodia",
+   "KI": "Kiribati",
+   "KM": "Comoros",
+   "KN": "St. Kitts & Nevis",
+   "KP": "North Korea",
+   "KR": "South Korea",
+   "KW": "Kuwait",
+   "KY": "Cayman Islands",
+   "KZ": "Kazakhstan",
+   "LA": "Laos",
+   "LB": "Lebanon",
+   "LC": "St. Lucia",
+   "LI": "Liechtenstein",
+   "LK": "Sri Lanka",
+   "LR": "Liberia",
+   "LS": "Lesotho",
+   "LT": "Lithuania",
+   "LU": "Luxembourg",
+   "LV": "Latvia",
+   "LY": "Libya",
+   "MA": "Morocco",
+   "MC": "Monaco",
+   "MD": "Moldova",
+   "ME": "Montenegro",
+   "MF": "St. Martin",
+   "MG": "Madagascar",
+   "MH": "Marshall Islands",
+   "MK": "North Macedonia",
+   "ML": "Mali",
+   "MM": "Myanmar (Burma)",
+   "MN": "Mongolia",
+   "MO": "Macao",
+   "MP": "Northern Mariana Islands",
+   "MQ": "Martinique",
+   "MR": "Mauritania",
+   "MS": "Montserrat",
+   "MT": "Malta",
+   "MU": "Mauritius",
+   "MV": "Maldives",
+   "MW": "Malawi",
+   "MX": "Mexico",
+   "MY": "Malaysia",
+   "MZ": "Mozambique",
+   "NA": "Namibia",
+   "NC": "New Caledonia",
+   "NE": "Niger",
+   "NF": "Norfolk Island",
+   "NG": "Nigeria",
+   "NH": "Vanuatu",
+   "NI": "Nicaragua",
+   "NL": "Netherlands",
+   "NO": "Norway",
+   "NP": "Nepal",
+   "NR": "Nauru",
+   "NU": "Niue",
+   "NZ": "New Zealand",
+   "OM": "Oman",
+   "PA": "Panama",
+   "PE": "Peru",
+   "PF": "French Polynesia",
+   "PG": "Papua New Guinea",
+   "PH": "Philippines",
+   "PK": "Pakistan",
+   "PL": "Poland",
+   "PM": "St. Pierre & Miquelon",
+   "PN": "Pitcairn Islands",
+   "PR": "Puerto Rico",
+   "PS": "Palestine",
+   "PT": "Portugal",
+   "PW": "Palau",
+   "PY": "Paraguay",
+   "QA": "Qatar",
+   "QO": "Outlying Oceania",
+   "RE": "Réunion",
+   "RH": "Zimbabwe",
+   "RO": "Romania",
+   "RS": "Serbia",
+   "RU": "Russia",
+   "RW": "Rwanda",
+   "SA": "Saudi Arabia",
+   "SB": "Solomon Islands",
+   "SC": "Seychelles",
+   "SD": "Sudan",
+   "SE": "Sweden",
+   "SG": "Singapore",
+   "SH": "St. Helena",
+   "SI": "Slovenia",
+   "SJ": "Svalbard & Jan Mayen",
+   "SK": "Slovakia",
+   "SL": "Sierra Leone",
+   "SM": "San Marino",
+   "SN": "Senegal",
+   "SO": "Somalia",
+   "SR": "Suriname",
+   "SS": "South Sudan",
+   "ST": "São Tomé & Príncipe",
+   "SU": "Russia",
+   "SV": "El Salvador",
+   "SX": "Sint Maarten",
+   "SY": "Syria",
+   "SZ": "Eswatini",
+   "TA": "Tristan da Cunha",
+   "TC": "Turks & Caicos Islands",
+   "TD": "Chad",
+   "TF": "French Southern Territories",
+   "TG": "Togo",
+   "TH": "Thailand",
+   "TJ": "Tajikistan",
+   "TK": "Tokelau",
+   "TL": "Timor-Leste",
+   "TM": "Turkmenistan",
+   "TN": "Tunisia",
+   "TO": "Tonga",
+   "TP": "Timor-Leste",
+   "TR": "Türkiye",
+   "TT": "Trinidad & Tobago",
+   "TV": "Tuvalu",
+   "TW": "Taiwan",
+   "TZ": "Tanzania",
+   "UA": "Ukraine",
+   "UG": "Uganda",
+   "UK": "United Kingdom",
+   "UM": "U.S. Outlying Islands",
+   "UN": "United Nations",
+   "US": "United States",
+   "UY": "Uruguay",
+   "UZ": "Uzbekistan",
+   "VA": "Vatican City",
+   "VC": "St. Vincent & Grenadines",
+   "VD": "Vietnam",
+   "VE": "Venezuela",
+   "VG": "British Virgin Islands",
+   "VI": "U.S. Virgin Islands",
+   "VN": "Vietnam",
+   "VU": "Vanuatu",
+   "WF": "Wallis & Futuna",
+   "WS": "Samoa",
+   "XA": "Pseudo-Accents",
+   "XB": "Pseudo-Bidi",
+   "XK": "Kosovo",
+   "YD": "Yemen",
+   "YE": "Yemen",
+   "YT": "Mayotte",
+   "YU": "Serbia",
+   "ZA": "South Africa",
+   "ZM": "Zambia",
+   "ZR": "Congo - Kinshasa",
+   "ZW": "Zimbabwe",
+   "ZZ": "Unknown Region"
+  }
+ },
+ "loads": 84,
+ "aborted": {
+  "webflow": 2308,
+  "nonGet": 240,
+  "other": 232
+ },
+ "nonGetHosts": {
+  "tll-travel-wire.thatlayoverlife.workers.dev": 240
+ },
+ "otherErrors": {},
+ "webfontOnly": 82
+}
