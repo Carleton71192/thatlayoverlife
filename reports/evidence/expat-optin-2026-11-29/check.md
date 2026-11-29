@@ -81,3 +81,10 @@ The builder's left-open items 1 to 10 stand. Item 10 (the off note text changed 
 committed text ("Switch on Expat to list your expat desks. ...").
 
 Bandwidth: saved pages only, about 138 browser page loads (about 24 of them in a run that stopped on a script error), 0 MB from Webflow.
+
+## Addendum, 29 Nov (after the check): notes 1 and 2 fixed
+
+- Note 1 (Expat title under the sticky bar): `#ep-expat{scroll-margin-top:150px}` added to tll-ep-css-x, and the hash script now scrolls with `block:"start"` instead of `"center"` (with the margin, centering pushed the row below the fold at 390). checker-probe3.cjs, 4 direct loads per width: the row is in view and the switch focused in 8 of 8, top 148 to 393 px, below the 57 px bar. checker-verify.cjs: every hash, click-through, same-page, reduced-motion and signed-out case in view and focused at 390 and 1440, no page errors beyond the WebFont one the before pages share.
+- Note 2 (wrong message when Memberstack refuses the save): the fail line now reads "Not on the expats map yet: not saved. The page tries again every 10 seconds." when the page status starts with "Not saved"; otherwise it keeps "your public page did not update". Verified in the "ms fail" case at 390 and 1440.
+- Script tll-ep-js-x is 1,735 characters (limit 2,000); the embed block is 12,636 (limit 50,000). vitest 891 of 891.
+- Notes 3 to 7 stand as written.

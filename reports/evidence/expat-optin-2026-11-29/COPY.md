@@ -41,3 +41,6 @@ All links named "Turn on your expat listing" or "Check it" go to /edit-profile#e
 Expat switch, outlines it for about 3 seconds and puts the keyboard focus on it.
 
 Checked: US English, no em dashes, no exclamation marks, none of the banned words.
+
+
+Added 29 Nov after the check: when Memberstack refuses the save, the line under Expat reads "Not on the expats map yet: not saved. The page tries again every 10 seconds."

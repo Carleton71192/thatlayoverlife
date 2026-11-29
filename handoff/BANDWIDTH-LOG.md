@@ -38,3 +38,4 @@ One line per run that touches a Webflow host (www.thatlayover.life, the apex, th
 - 28 Nov, rl172 www publish check: 26 HTML GETs from Webflow hosts, about 1.7 MB (M); no images, no browser
 - 29 Nov, expat-optin: saved pages only, 133 browser page loads, 0 MB from Webflow (M)
 - 29 Nov, expat-optin-check: saved pages only, 138 browser page loads, 0 MB from Webflow (M)
+- 29 Nov, expat-optin fixes rerun: saved pages only, about 60 browser page loads, 0 MB from Webflow (M)

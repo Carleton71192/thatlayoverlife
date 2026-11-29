@@ -44,6 +44,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 .ep-xs button,.ep-xs a{font:inherit;color:#0A0B14;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:#C8325B;text-underline-offset:3px}
 .ep-xs button:focus-visible,.ep-xs a:focus-visible{outline:2px solid #C8325B;outline-offset:2px}
 .ep-hl{outline:2px solid #C8325B!important;outline-offset:6px;border-radius:4px}
+#ep-expat{scroll-margin-top:150px}
 </style>
 <script id="tll-ep-js-x0">
 /* 29 Nov 2026, expat opt-in: does a home base name a country the way GET /expats-map reads it (src/site-stats.js bylineCountries)? */
@@ -59,7 +60,7 @@ function line(){var x=D.querySelector("[data-ep-xs]"),s=D.querySelector("[data-e
 if(k==="busy")return x.setAttribute("aria-busy","true");x.removeAttribute("aria-busy");
 var on=E.get("list-expats")==="true",v=E.get("visibility")||"public",h=E.get("home-base").trim(),g="",Y="Not on the expats map yet: ",t=
 !on?(tch&&k==="ok"?"Saved. You are not on the expats map.":""):
-k==="fail"?Y+"your public page did not update. The page tries again every 10 seconds.":
+k==="fail"?Y+(/^Not saved/.test(s.textContent.trim())?"not saved.":"your public page did not update.")+" The page tries again every 10 seconds.":
 v!=="public"?(g="vis",Y+"your page is set to "+(v==="off"?"Off":"Unlisted")+"."):
 !f(h)?(g="home",Y+(h?"we cannot find a country in your home base. Write it as City, Country.":"add your home base, as in Lisbon, Portugal.")):
 (g="see",(k==="ok"?"Saved. ":"")+"You are on the expats map on /for-expats, at "+h+".");
@@ -73,7 +74,7 @@ if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",go);else go()}
 <script id="tll-ep-js-x2">
 /* 29 Nov 2026, expat opt-in: /edit-profile#ep-expat opens Directories, scrolls to the Expat switch, marks it and focuses it. The buttons in the Expat line jump to Visibility or Home base. */
 (function(){var D=document,R=matchMedia("(prefers-reduced-motion: reduce)");
-function jump(el,f){if(!el)return;var s=el.closest("section.tll-eps-shut"),t=s&&s.querySelector(":scope>.tll-eps-tog");if(t)t.click();el.scrollIntoView({block:"center",behavior:R.matches?"auto":"smooth"});(f||el).focus({preventScroll:true});el.classList.add("ep-hl");setTimeout(function(){el.classList.remove("ep-hl")},2600)}
+function jump(el,f){if(!el)return;var s=el.closest("section.tll-eps-shut"),t=s&&s.querySelector(":scope>.tll-eps-tog");if(t)t.click();el.scrollIntoView({block:"start",behavior:R.matches?"auto":"smooth"});(f||el).focus({preventScroll:true});el.classList.add("ep-hl");setTimeout(function(){el.classList.remove("ep-hl")},2600)}
 function hash(){if(location.hash!=="#ep-expat")return;var r=D.getElementById("ep-expat"),n=0,iv=setInterval(function(){var s=D.getElementById("ep-dirs");if(s&&s.classList.contains("tll-eps-blk")||++n>40){clearInterval(iv);jump(r,r&&r.querySelector("[data-ep-list]"))}},100)}
 D.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button[data-ep-xgo]"),E=window.TLLEP;if(!b||!E)return;if(b.getAttribute("data-ep-xgo")==="vis")jump(D.querySelector('[data-ep-vis="public"]'));else{var i=E.msField("home-base");if(i)jump(i.closest(".tll-edit-field")||i,i)}});
 addEventListener("hashchange",hash);if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",hash);else hash()})();
