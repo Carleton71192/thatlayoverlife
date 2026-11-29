@@ -1,5 +1,5 @@
 /* Story list from the live /stories page, saved 28 Nov 2026 (titles, places and read times as published).
-   Bylines: only the founder's name is shown; other authors appear as "A TLL traveler" in this mock-up. */
+   Bylines: the founder's name is shown, and Chesney Lish's (app.js); other writers' cards show the read time alone in this mock-up. */
 window.TLL_STORIES = [
  {
   "slug": "unmatchable-pompeii-how-i-designed-my-perfect-day-in-the-roman-city",

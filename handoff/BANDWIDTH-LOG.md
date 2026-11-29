@@ -39,3 +39,4 @@ One line per run that touches a Webflow host (www.thatlayover.life, the apex, th
 - 29 Nov, expat-optin: saved pages only, 133 browser page loads, 0 MB from Webflow (M)
 - 29 Nov, expat-optin-check: saved pages only, 138 browser page loads, 0 MB from Webflow (M)
 - 29 Nov, expat-optin fixes rerun: saved pages only, about 60 browser page loads, 0 MB from Webflow (M)
+- 29 Nov, home-v2-polish: local mock-up only, 32 browser page loads, 0 MB from Webflow (M)

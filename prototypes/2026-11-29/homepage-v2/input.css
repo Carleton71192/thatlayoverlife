@@ -27,7 +27,10 @@
   html { scroll-behavior: smooth; }
   body { background: var(--color-cream); color: var(--color-ink); font-family: var(--font-body); font-size: 1.1875rem; line-height: 1.6; }
   h1, h2, h3 { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.01em; }
-  :focus-visible { outline: 3px solid var(--color-teal); outline-offset: 3px; }
+  /* One focus ring, 2px rose with a 2px offset (tll-focus, 12 Nov), colored by the surface it sits on. */
+  :focus-visible { outline: 2px solid var(--color-rose-t); outline-offset: 2px; }
+  .bg-night :focus-visible, .bg-night-2 :focus-visible { outline-color: var(--color-rose); }
+  .bg-rose :focus-visible { outline-color: var(--color-night); }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
 }
 
