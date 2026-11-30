@@ -41,3 +41,4 @@ One line per run that touches a Webflow host (www.thatlayover.life, the apex, th
 - 29 Nov, expat-optin fixes rerun: saved pages only, about 60 browser page loads, 0 MB from Webflow (M)
 - 29 Nov, home-v2-polish: local mock-up only, 32 browser page loads, 0 MB from Webflow (M)
 - 30 Nov, home-ux: 6 assets fetched once through the guard (shared CSS, two Webflow scripts, form labels script, hero cover photo, Magnus pet page), about 0.4 MB (M)
+- 30 Nov, home-ux implementation: saved pages and the asset cache only, 40 browser page loads, 0 MB from Webflow (M)
