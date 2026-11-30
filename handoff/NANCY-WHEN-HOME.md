@@ -167,3 +167,7 @@ Debug, code tidy-up, UX and design audits on www, each finding double-checked. 2
 - You said "Publish www" on 30 Nov. The Webflow connection signed out before the publish and refused to reconnect, so nothing went to www. The fixes are on the test site only (checked, PASS).
 - To finish: reconnect Webflow in claude.ai Settings, Connectors, then tell me it's back. Your "Publish www" still covers this release.
 - If you publish from the Webflow Designer yourself, www gets exactly these fixes (nothing else is staged).
+- 30 Nov, later: Webflow was reconnected in claude.ai, but this running session still could not reach it (connectors load only when a session starts). Next session, with Webflow connected, does the www publish of rl173 under Nancy's existing "Publish www":
+  1. get_site: lastUpdated must still be the 30 Nov 11:46 test publish (nothing new staged), and the home head code must equal src/pages/home/live-2026-11-30/head.after.html.
+  2. Scope line in handoff/WEBFLOW-LOCK.md, then publish_site with customDomains 6a0de97be677e4daf81431cc and 6a0de979e677e4daf8143190 plus publishToWebflowSubdomain true.
+  3. Wait about 95 s, plain-GET the 13 pages on www and test (tools/wf-get.cjs), compare with host and stamp masked, log a DONE line and the bandwidth line.
