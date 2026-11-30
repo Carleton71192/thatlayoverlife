@@ -1,0 +1,2447 @@
+{
+ "before": {
+  "390": {
+   "pageErrors": [],
+   "clsLoad": 0,
+   "clsAfterScroll": 0.1399,
+   "sizes": {
+    "card byline b": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 86,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Jay Carleton"
+     }
+    },
+    "postcard place b": {
+     "n": 5,
+     "sizes": {
+      "12px": 5
+     },
+     "totalHeight": 80,
+     "first": {
+      "ls": "normal",
+      "ff": "\"Playfair Display\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "Doha"
+     }
+    },
+    "people names b": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 60,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Chesney Lish"
+     }
+    },
+    ".h3-ey": {
+     "n": 9,
+     "sizes": {
+      "12px": 9
+     },
+     "totalHeight": 211,
+     "first": {
+      "ls": "2.64px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "01 · The stories"
+     }
+    },
+    ".tll-val-ey": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 17,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Why That Layover Life"
+     }
+    },
+    "guides .h3g-ey": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.64px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Layover guides"
+     }
+    },
+    "#h3-search-t": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.64px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Search it"
+     }
+    },
+    ".h3-shelf-note": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 41,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06 newest stories · Swipe, they move sid"
+     }
+    },
+    ".h3-shelf-note span": {
+     "n": 2,
+     "sizes": {
+      "12px": 2
+     },
+     "totalHeight": 52,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06"
+     }
+    },
+    ".h3-card-meta": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 175,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "1 min read"
+     }
+    },
+    ".h3-card-by small": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 86,
+     "first": {
+      "ls": "1.92px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Contributor"
+     }
+    },
+    ".h3-dash-label": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 63,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Sample passport: the editor's map. Log i"
+     }
+    },
+    ".h3-dash-cap": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(148, 150, 172)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-dash-line": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(207, 203, 196)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-ex-if-k": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "3px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(200, 50, 91)",
+      "tt": "uppercase",
+      "text": "You are one of us if"
+     }
+    },
+    ".h3-ex-card b": {
+     "n": 3,
+     "sizes": {
+      "12px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Moving guides"
+     }
+    },
+    ".h3-ex-foot .h3-note": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 51,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Opening city by city, where our members "
+     }
+    },
+    ".h3-c7-note": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 38,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "uppercase",
+      "text": "No schedule we'd break. Unsubscribe anyt"
+     }
+    },
+    ".h3-fd b": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 102,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Founding 01"
+     }
+    },
+    ".h3-try span": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 26,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Try"
+     }
+    },
+    "guides .tllcf-kicker": {
+     "n": 2,
+     "sizes": {
+      "12px": 2
+     },
+     "totalHeight": 36,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(253, 249, 243)",
+      "tt": "uppercase",
+      "text": "Copenhagen"
+     }
+    },
+    "guides .h3g-pace": {
+     "n": 2,
+     "sizes": {
+      "12px": 2
+     },
+     "totalHeight": 36,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Brisk wander"
+     }
+    },
+    "guides .h3g-cols div": {
+     "n": 3,
+     "sizes": {
+      "12px": 3
+     },
+     "totalHeight": 0,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Hours"
+     }
+    },
+    "ch02 li>b": {
+     "n": 3,
+     "sizes": {
+      "12px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "01 · Profile"
+     }
+    },
+    "LEFT chips": {
+     "n": 9,
+     "sizes": {
+      "12px": 8,
+      "16px": 1
+     },
+     "totalHeight": 396,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "All"
+     }
+    },
+    "LEFT card tag": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 244,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "01 · SÃO PAULO, BRAZIL"
+     }
+    },
+    "LEFT shelf-more": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "More landing weekly."
+     }
+    },
+    "LEFT stamps": {
+     "n": 0,
+     "sizes": {},
+     "totalHeight": 0,
+     "first": null
+    },
+    "LEFT figcaption": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 218,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "In the library · Pantanal, Brazil · Nanc"
+     }
+    },
+    "LEFT footer": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 692,
+     "first": {
+      "ls": "normal",
+      "ff": "\"DM Sans\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.Travel stories from mem"
+     }
+    },
+    "LEFT nav": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 119,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.StoriesTravelersThe Map"
+     }
+    }
+   },
+   "search": {
+    "h": 22,
+    "name": "Search-the-library",
+    "form": "",
+    "y": 4606
+   },
+   "email": {
+    "h": 30.8,
+    "name": "email",
+    "labels": [],
+    "labelFor": ""
+   },
+   "soonLine": {
+    "linkText": "Get the letter and hear when they open →",
+    "linkDisplay": "inline",
+    "linkHitH": 19,
+    "lineBox": {
+     "y": 8226,
+     "h": 45
+    },
+    "textTop": 8227
+   },
+   "closeBand": [
+    {
+     "t": "Build your map →",
+     "href": "/the-map",
+     "shown": true
+    },
+    {
+     "t": "Read the stories",
+     "href": "/stories",
+     "shown": true
+    }
+   ],
+   "ch06": [
+    {
+     "t": "Send your trip →",
+     "href": "/submit",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Nancy Carleton",
+     "href": "/contributors/nancy-carleton",
+     "shown": true
+    },
+    {
+     "t": "Jay Carleton",
+     "href": "/contributors/jay-carleton",
+     "shown": true
+    },
+    {
+     "t": "Magnus Waffles",
+     "href": "/pets/magnus-waffles",
+     "shown": true
+    },
+    {
+     "t": "Pitch your layover →",
+     "href": "/submit",
+     "shown": true
+    }
+   ],
+   "sharePhotoLinks": [
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Share photos",
+     "href": "/share-photos",
+     "shown": false
+    }
+   ],
+   "chapters": [
+    {
+     "id": "",
+     "t": "Find your next somewhere.",
+     "y": 474
+    },
+    {
+     "id": "h3-klarna",
+     "t": "Trips that can’t wait for payday.",
+     "y": 1005
+    },
+    {
+     "id": "h3-shelf-t",
+     "t": "The library.",
+     "y": 1311
+    },
+    {
+     "id": "tll-val-h",
+     "t": "The family slide show, rebuilt for people who never stop goi",
+     "y": 2250
+    },
+    {
+     "id": "h3g-t",
+     "t": "The hours between flights.",
+     "y": 3320
+    },
+    {
+     "id": "h3-c2-t",
+     "t": "Every place you have been, in one spot.",
+     "y": 5449
+    },
+    {
+     "id": "h3-c3-t",
+     "t": "Meet the locals who used to be you.",
+     "y": 7083
+    },
+    {
+     "id": "h3-c5-t",
+     "t": "Traveling with your bestie, whatever the species.",
+     "y": 9086
+    },
+    {
+     "id": "h3-c6-t",
+     "t": "The Layover Lounge.",
+     "y": 9672
+    },
+    {
+     "id": "tll-mg-people-t",
+     "t": "The people who went.",
+     "y": 10937
+    },
+    {
+     "id": "h3-c6b-t",
+     "t": "You went.Write it down.",
+     "y": 11857
+    },
+    {
+     "id": "h3-c7-t",
+     "t": "Your inbox deserves better than deals.",
+     "y": 12962
+    },
+    {
+     "id": "h3-close-t",
+     "t": "Where did your last marathon take you?",
+     "y": 13507
+    }
+   ],
+   "counts": {
+    "photoBreaks": 4,
+    "polaroids": 56,
+    "postcards": 5,
+    "faces": 4,
+    "chips": 4,
+    "sections": 13
+   },
+   "pageHeight": 14425,
+   "overflow": {
+    "scrollWidth": 390,
+    "clientWidth": 390
+   },
+   "library": {
+    "found": true,
+    "pinned": false,
+    "height": 903,
+    "row": {
+     "scrollWidth": 1948,
+     "clientWidth": 370
+    },
+    "startX": 20,
+    "midX": -304,
+    "scrollLeft": 324,
+    "moved": true
+   }
+  },
+  "1440": {
+   "pageErrors": [],
+   "clsLoad": 0.0005,
+   "clsAfterScroll": 0.2158,
+   "sizes": {
+    "card byline b": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 86,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Jay Carleton"
+     }
+    },
+    "postcard place b": {
+     "n": 5,
+     "sizes": {
+      "12px": 5
+     },
+     "totalHeight": 114,
+     "first": {
+      "ls": "normal",
+      "ff": "\"Playfair Display\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "Doha"
+     }
+    },
+    "people names b": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 60,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Chesney Lish"
+     }
+    },
+    ".h3-ey": {
+     "n": 9,
+     "sizes": {
+      "12px": 9
+     },
+     "totalHeight": 173,
+     "first": {
+      "ls": "2.64px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "01 · The stories"
+     }
+    },
+    ".tll-val-ey": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 17,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Why That Layover Life"
+     }
+    },
+    "guides .h3g-ey": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.64px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Layover guides"
+     }
+    },
+    "#h3-search-t": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.64px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Search it"
+     }
+    },
+    ".h3-shelf-note": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 20,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06 newest stories · They move sideways →"
+     }
+    },
+    ".h3-shelf-note span": {
+     "n": 2,
+     "sizes": {
+      "12px": 2
+     },
+     "totalHeight": 32,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06"
+     }
+    },
+    ".h3-card-meta": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 175,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "1 min read"
+     }
+    },
+    ".h3-card-by small": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 86,
+     "first": {
+      "ls": "1.92px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Contributor"
+     }
+    },
+    ".h3-dash-label": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 38,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Sample passport: the editor's map. Log i"
+     }
+    },
+    ".h3-dash-cap": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(148, 150, 172)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-dash-line": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(207, 203, 196)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-ex-if-k": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "3px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(200, 50, 91)",
+      "tt": "uppercase",
+      "text": "You are one of us if"
+     }
+    },
+    ".h3-ex-card b": {
+     "n": 3,
+     "sizes": {
+      "12px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Moving guides"
+     }
+    },
+    ".h3-ex-foot .h3-note": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 26,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Opening city by city, where our members "
+     }
+    },
+    ".h3-c7-note": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "uppercase",
+      "text": "No schedule we'd break. Unsubscribe anyt"
+     }
+    },
+    ".h3-fd b": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 102,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Founding 01"
+     }
+    },
+    ".h3-try span": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 26,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Try"
+     }
+    },
+    "guides .tllcf-kicker": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 39,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(253, 249, 243)",
+      "tt": "uppercase",
+      "text": "Copenhagen"
+     }
+    },
+    "guides .h3g-pace": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 39,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Brisk wander"
+     }
+    },
+    "guides .h3g-cols div": {
+     "n": 3,
+     "sizes": {
+      "12px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Hours"
+     }
+    },
+    "ch02 li>b": {
+     "n": 3,
+     "sizes": {
+      "12px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "01 · Profile"
+     }
+    },
+    "LEFT chips": {
+     "n": 9,
+     "sizes": {
+      "12px": 8,
+      "16px": 1
+     },
+     "totalHeight": 396,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "uppercase",
+      "text": "Food"
+     }
+    },
+    "LEFT card tag": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 244,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "01 · SÃO PAULO, BRAZIL"
+     }
+    },
+    "LEFT shelf-more": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 0,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "More landing weekly."
+     }
+    },
+    "LEFT stamps": {
+     "n": 0,
+     "sizes": {},
+     "totalHeight": 0,
+     "first": null
+    },
+    "LEFT figcaption": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 166,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "In the library · Pantanal, Brazil · Nanc"
+     }
+    },
+    "LEFT footer": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 608,
+     "first": {
+      "ls": "normal",
+      "ff": "\"DM Sans\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.Travel stories from mem"
+     }
+    },
+    "LEFT nav": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.StoriesTravelersThe Map"
+     }
+    }
+   },
+   "search": {
+    "h": 72.8,
+    "name": "Search-the-library",
+    "form": "",
+    "y": 5419
+   },
+   "email": {
+    "h": 69.7,
+    "name": "email",
+    "labels": [],
+    "labelFor": ""
+   },
+   "soonLine": {
+    "linkText": "Get the letter and hear when they open →",
+    "linkDisplay": "inline",
+    "linkHitH": 19,
+    "lineBox": {
+     "y": 8712,
+     "h": 23
+    },
+    "textTop": 8713
+   },
+   "closeBand": [
+    {
+     "t": "Build your map →",
+     "href": "/the-map",
+     "shown": true
+    },
+    {
+     "t": "Read the stories",
+     "href": "/stories",
+     "shown": true
+    }
+   ],
+   "ch06": [
+    {
+     "t": "Send your trip →",
+     "href": "/submit",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Nancy Carleton",
+     "href": "/contributors/nancy-carleton",
+     "shown": true
+    },
+    {
+     "t": "Jay Carleton",
+     "href": "/contributors/jay-carleton",
+     "shown": true
+    },
+    {
+     "t": "Magnus Waffles",
+     "href": "/pets/magnus-waffles",
+     "shown": true
+    },
+    {
+     "t": "Pitch your layover →",
+     "href": "/submit",
+     "shown": true
+    }
+   ],
+   "sharePhotoLinks": [
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Share photos",
+     "href": "/share-photos",
+     "shown": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "",
+     "t": "Find your next somewhere.",
+     "y": 482
+    },
+    {
+     "id": "tll-val-h",
+     "t": "The family slide show, rebuilt for people who never stop goi",
+     "y": 972
+    },
+    {
+     "id": "h3-klarna",
+     "t": "Trips that can’t wait for payday.",
+     "y": 1745
+    },
+    {
+     "id": "h3-shelf-t",
+     "t": "The library.",
+     "y": 2061
+    },
+    {
+     "id": "h3g-t",
+     "t": "The hours between flights.",
+     "y": 4193
+    },
+    {
+     "id": "h3-c2-t",
+     "t": "Every place you have been, in one spot.",
+     "y": 6273
+    },
+    {
+     "id": "h3-c3-t",
+     "t": "Meet the locals who used to be you.",
+     "y": 8174
+    },
+    {
+     "id": "h3-c5-t",
+     "t": "Traveling with your bestie, whatever the species.",
+     "y": 9072
+    },
+    {
+     "id": "h3-c6-t",
+     "t": "The Layover Lounge.",
+     "y": 9927
+    },
+    {
+     "id": "tll-mg-people-t",
+     "t": "The people who went.",
+     "y": 11023
+    },
+    {
+     "id": "h3-c6b-t",
+     "t": "You went.Write it down.",
+     "y": 11518
+    },
+    {
+     "id": "h3-c7-t",
+     "t": "Your inbox deserves better than deals.",
+     "y": 12309
+    },
+    {
+     "id": "h3-close-t",
+     "t": "Where did your last marathon take you?",
+     "y": 12851
+    }
+   ],
+   "counts": {
+    "photoBreaks": 4,
+    "polaroids": 56,
+    "postcards": 5,
+    "faces": 4,
+    "chips": 4,
+    "sections": 13
+   },
+   "pageHeight": 13767,
+   "overflow": {
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+   },
+   "library": {
+    "found": true,
+    "pinned": true,
+    "height": 2070,
+    "startX": 28,
+    "midX": -521,
+    "endX": -1015,
+    "moved": true
+   }
+  }
+ },
+ "after": {
+  "390": {
+   "pageErrors": [],
+   "clsLoad": 0,
+   "clsAfterScroll": 0.1366,
+   "sizes": {
+    "card byline b": {
+     "n": 56,
+     "sizes": {
+      "14px": 56
+     },
+     "totalHeight": 101,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Jay Carleton"
+     }
+    },
+    "postcard place b": {
+     "n": 5,
+     "sizes": {
+      "16px": 5
+     },
+     "totalHeight": 99,
+     "first": {
+      "ls": "normal",
+      "ff": "\"Playfair Display\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "Doha"
+     }
+    },
+    "people names b": {
+     "n": 4,
+     "sizes": {
+      "16px": 4
+     },
+     "totalHeight": 80,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Chesney Lish"
+     }
+    },
+    ".h3-ey": {
+     "n": 9,
+     "sizes": {
+      "13px": 9
+     },
+     "totalHeight": 229,
+     "first": {
+      "ls": "2.86px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "01 · The stories"
+     }
+    },
+    ".tll-val-ey": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 18,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Why That Layover Life"
+     }
+    },
+    "guides .h3g-ey": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.86px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Layover guides"
+     }
+    },
+    "#h3-search-t": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.86px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Search it"
+     }
+    },
+    ".h3-shelf-note": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 44,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06 newest stories · Swipe, they move sid"
+     }
+    },
+    ".h3-shelf-note span": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 56,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06"
+     }
+    },
+    ".h3-card-meta": {
+     "n": 56,
+     "sizes": {
+      "13px": 56
+     },
+     "totalHeight": 185,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "1 min read"
+     }
+    },
+    ".h3-card-by small": {
+     "n": 56,
+     "sizes": {
+      "13px": 56
+     },
+     "totalHeight": 94,
+     "first": {
+      "ls": "2.08px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Contributor"
+     }
+    },
+    ".h3-dash-label": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 89,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Sample passport: the editor's map. Log i"
+     }
+    },
+    ".h3-dash-cap": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.34px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(148, 150, 172)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-dash-line": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.34px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(207, 203, 196)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-ex-if-k": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "3.25px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(200, 50, 91)",
+      "tt": "uppercase",
+      "text": "You are one of us if"
+     }
+    },
+    ".h3-ex-card b": {
+     "n": 3,
+     "sizes": {
+      "13px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Moving guides"
+     }
+    },
+    ".h3-ex-foot .h3-note": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 51,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Opening city by city, where our members "
+     }
+    },
+    ".h3-c7-note": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 42,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "uppercase",
+      "text": "No schedule we'd break. Unsubscribe anyt"
+     }
+    },
+    ".h3-fd b": {
+     "n": 4,
+     "sizes": {
+      "13px": 4
+     },
+     "totalHeight": 102,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Founding 01"
+     }
+    },
+    ".h3-try span": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 26,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Try"
+     }
+    },
+    "guides .tllcf-kicker": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 39,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(253, 249, 243)",
+      "tt": "uppercase",
+      "text": "Copenhagen"
+     }
+    },
+    "guides .h3g-pace": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 39,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Brisk wander"
+     }
+    },
+    "guides .h3g-cols div": {
+     "n": 3,
+     "sizes": {
+      "13px": 3
+     },
+     "totalHeight": 0,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Hours"
+     }
+    },
+    "ch02 li>b": {
+     "n": 3,
+     "sizes": {
+      "13px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "01 · Profile"
+     }
+    },
+    "LEFT chips": {
+     "n": 9,
+     "sizes": {
+      "12px": 8,
+      "16px": 1
+     },
+     "totalHeight": 396,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "All"
+     }
+    },
+    "LEFT card tag": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 244,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "01 · SÃO PAULO, BRAZIL"
+     }
+    },
+    "LEFT shelf-more": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 19,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "More landing weekly."
+     }
+    },
+    "LEFT stamps": {
+     "n": 0,
+     "sizes": {},
+     "totalHeight": 0,
+     "first": null
+    },
+    "LEFT figcaption": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 218,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "In the library · Pantanal, Brazil · Nanc"
+     }
+    },
+    "LEFT footer": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 692,
+     "first": {
+      "ls": "normal",
+      "ff": "\"DM Sans\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.Travel stories from mem"
+     }
+    },
+    "LEFT nav": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 119,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.StoriesTravelersThe Map"
+     }
+    }
+   },
+   "search": {
+    "h": 48,
+    "name": "Search-the-library",
+    "form": "",
+    "y": 4624
+   },
+   "email": {
+    "h": 48,
+    "name": "email",
+    "labels": [
+     "Email address"
+    ],
+    "labelFor": "h3-news-email"
+   },
+   "soonLine": {
+    "linkText": "Get the letter and hear when they open →",
+    "linkDisplay": "inline",
+    "linkHitH": 45,
+    "lineBox": {
+     "y": 8303,
+     "h": 45
+    },
+    "textTop": 8304
+   },
+   "closeBand": [
+    {
+     "t": "Build your map →",
+     "href": "/the-map",
+     "shown": true
+    },
+    {
+     "t": "Read the stories",
+     "href": "/stories",
+     "shown": false
+    }
+   ],
+   "ch06": [
+    {
+     "t": "Send your trip →",
+     "href": "/submit",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": false
+    },
+    {
+     "t": "Nancy Carleton",
+     "href": "/contributors/nancy-carleton",
+     "shown": true
+    },
+    {
+     "t": "Jay Carleton",
+     "href": "/contributors/jay-carleton",
+     "shown": true
+    },
+    {
+     "t": "Magnus Waffles",
+     "href": "/pets/magnus-waffles",
+     "shown": true
+    },
+    {
+     "t": "Pitch your layover →",
+     "href": "/submit",
+     "shown": true
+    }
+   ],
+   "sharePhotoLinks": [
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": false
+    },
+    {
+     "t": "Share photos",
+     "href": "/share-photos",
+     "shown": false
+    }
+   ],
+   "chapters": [
+    {
+     "id": "",
+     "t": "Find your next somewhere.",
+     "y": 474
+    },
+    {
+     "id": "h3-klarna",
+     "t": "Trips that can’t wait for payday.",
+     "y": 1007
+    },
+    {
+     "id": "h3-shelf-t",
+     "t": "The library.",
+     "y": 1316
+    },
+    {
+     "id": "tll-val-h",
+     "t": "The family slide show, rebuilt for people who never stop goi",
+     "y": 2262
+    },
+    {
+     "id": "h3g-t",
+     "t": "The hours between flights.",
+     "y": 3334
+    },
+    {
+     "id": "h3-c2-t",
+     "t": "Every place you have been, in one spot.",
+     "y": 5494
+    },
+    {
+     "id": "h3-c3-t",
+     "t": "Meet the locals who used to be you.",
+     "y": 7159
+    },
+    {
+     "id": "h3-c5-t",
+     "t": "Traveling with your bestie, whatever the species.",
+     "y": 9165
+    },
+    {
+     "id": "h3-c6-t",
+     "t": "The Layover Lounge.",
+     "y": 9752
+    },
+    {
+     "id": "tll-mg-people-t",
+     "t": "The people who went.",
+     "y": 11017
+    },
+    {
+     "id": "h3-c6b-t",
+     "t": "You went.Write it down.",
+     "y": 11949
+    },
+    {
+     "id": "h3-c7-t",
+     "t": "Your inbox deserves better than deals.",
+     "y": 13056
+    },
+    {
+     "id": "h3-close-t",
+     "t": "Where did your last marathon take you?",
+     "y": 13621
+    }
+   ],
+   "counts": {
+    "photoBreaks": 4,
+    "polaroids": 56,
+    "postcards": 5,
+    "faces": 4,
+    "chips": 4,
+    "sections": 13
+   },
+   "pageHeight": 14539,
+   "overflow": {
+    "scrollWidth": 390,
+    "clientWidth": 390
+   },
+   "library": {
+    "found": true,
+    "pinned": false,
+    "height": 911,
+    "row": {
+     "scrollWidth": 1948,
+     "clientWidth": 370
+    },
+    "startX": 20,
+    "midX": -304,
+    "scrollLeft": 324,
+    "moved": true
+   }
+  },
+  "1440": {
+   "pageErrors": [],
+   "clsLoad": 0.0005,
+   "clsAfterScroll": 0.2158,
+   "sizes": {
+    "card byline b": {
+     "n": 56,
+     "sizes": {
+      "14px": 56
+     },
+     "totalHeight": 101,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Jay Carleton"
+     }
+    },
+    "postcard place b": {
+     "n": 5,
+     "sizes": {
+      "16px": 5
+     },
+     "totalHeight": 137,
+     "first": {
+      "ls": "normal",
+      "ff": "\"Playfair Display\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "Doha"
+     }
+    },
+    "people names b": {
+     "n": 4,
+     "sizes": {
+      "16px": 4
+     },
+     "totalHeight": 80,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "none",
+      "text": "Chesney Lish"
+     }
+    },
+    ".h3-ey": {
+     "n": 9,
+     "sizes": {
+      "13px": 9
+     },
+     "totalHeight": 187,
+     "first": {
+      "ls": "2.86px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "01 · The stories"
+     }
+    },
+    ".tll-val-ey": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 18,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Why That Layover Life"
+     }
+    },
+    "guides .h3g-ey": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.86px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Layover guides"
+     }
+    },
+    "#h3-search-t": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.86px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Search it"
+     }
+    },
+    ".h3-shelf-note": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 22,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06 newest stories · They move sideways →"
+     }
+    },
+    ".h3-shelf-note span": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 34,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "06"
+     }
+    },
+    ".h3-card-meta": {
+     "n": 56,
+     "sizes": {
+      "13px": 56
+     },
+     "totalHeight": 185,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "1 min read"
+     }
+    },
+    ".h3-card-by small": {
+     "n": 56,
+     "sizes": {
+      "13px": 56
+     },
+     "totalHeight": 94,
+     "first": {
+      "ls": "2.08px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Contributor"
+     }
+    },
+    ".h3-dash-label": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 38,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Sample passport: the editor's map. Log i"
+     }
+    },
+    ".h3-dash-cap": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.34px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(148, 150, 172)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-dash-line": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "2.34px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(207, 203, 196)",
+      "tt": "uppercase",
+      "text": "Counted from your map"
+     }
+    },
+    ".h3-ex-if-k": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "3.25px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(200, 50, 91)",
+      "tt": "uppercase",
+      "text": "You are one of us if"
+     }
+    },
+    ".h3-ex-card b": {
+     "n": 3,
+     "sizes": {
+      "13px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(6, 122, 121)",
+      "tt": "uppercase",
+      "text": "Moving guides"
+     }
+    },
+    ".h3-ex-foot .h3-note": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 26,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Opening city by city, where our members "
+     }
+    },
+    ".h3-c7-note": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 21,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "uppercase",
+      "text": "No schedule we'd break. Unsubscribe anyt"
+     }
+    },
+    ".h3-fd b": {
+     "n": 4,
+     "sizes": {
+      "13px": 4
+     },
+     "totalHeight": 102,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "Founding 01"
+     }
+    },
+    ".h3-try span": {
+     "n": 1,
+     "sizes": {
+      "13px": 1
+     },
+     "totalHeight": 26,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "Try"
+     }
+    },
+    "guides .tllcf-kicker": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 39,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(253, 249, 243)",
+      "tt": "uppercase",
+      "text": "Copenhagen"
+     }
+    },
+    "guides .h3g-pace": {
+     "n": 2,
+     "sizes": {
+      "13px": 2
+     },
+     "totalHeight": 39,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Brisk wander"
+     }
+    },
+    "guides .h3g-cols div": {
+     "n": 3,
+     "sizes": {
+      "13px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(169, 165, 156)",
+      "tt": "uppercase",
+      "text": "Hours"
+     }
+    },
+    "ch02 li>b": {
+     "n": 3,
+     "sizes": {
+      "13px": 3
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "2.6px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(0, 201, 200)",
+      "tt": "uppercase",
+      "text": "01 · Profile"
+     }
+    },
+    "LEFT chips": {
+     "n": 9,
+     "sizes": {
+      "12px": 8,
+      "16px": 1
+     },
+     "totalHeight": 396,
+     "first": {
+      "ls": "1.5px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(10, 11, 20)",
+      "tt": "uppercase",
+      "text": "Food"
+     }
+    },
+    "LEFT card tag": {
+     "n": 56,
+     "sizes": {
+      "12px": 56
+     },
+     "totalHeight": 244,
+     "first": {
+      "ls": "2.4px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "01 · SÃO PAULO, BRAZIL"
+     }
+    },
+    "LEFT shelf-more": {
+     "n": 1,
+     "sizes": {
+      "12px": 1
+     },
+     "totalHeight": 0,
+     "first": {
+      "ls": "2.16px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(107, 102, 96)",
+      "tt": "uppercase",
+      "text": "More landing weekly."
+     }
+    },
+    "LEFT stamps": {
+     "n": 0,
+     "sizes": {},
+     "totalHeight": 0,
+     "first": null
+    },
+    "LEFT figcaption": {
+     "n": 4,
+     "sizes": {
+      "12px": 4
+     },
+     "totalHeight": 166,
+     "first": {
+      "ls": "2px",
+      "ff": "\"JetBrains Mono\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "uppercase",
+      "text": "In the library · Pantanal, Brazil · Nanc"
+     }
+    },
+    "LEFT footer": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 608,
+     "first": {
+      "ls": "normal",
+      "ff": "\"DM Sans\"",
+      "color": "rgb(247, 241, 232)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.Travel stories from mem"
+     }
+    },
+    "LEFT nav": {
+     "n": 1,
+     "sizes": {
+      "16px": 1
+     },
+     "totalHeight": 77,
+     "first": {
+      "ls": "normal",
+      "ff": "\"IBM Plex Sans Condensed\"",
+      "color": "rgb(255, 255, 255)",
+      "tt": "none",
+      "text": "thatLAYOVER LIFE.StoriesTravelersThe Map"
+     }
+    }
+   },
+   "search": {
+    "h": 72.8,
+    "name": "Search-the-library",
+    "form": "",
+    "y": 5426
+   },
+   "email": {
+    "h": 69.7,
+    "name": "email",
+    "labels": [
+     "Email address"
+    ],
+    "labelFor": "h3-news-email"
+   },
+   "soonLine": {
+    "linkText": "Get the letter and hear when they open →",
+    "linkDisplay": "inline",
+    "linkHitH": 45,
+    "lineBox": {
+     "y": 8723,
+     "h": 23
+    },
+    "textTop": 8724
+   },
+   "closeBand": [
+    {
+     "t": "Build your map →",
+     "href": "/the-map",
+     "shown": true
+    },
+    {
+     "t": "Read the stories",
+     "href": "/stories",
+     "shown": false
+    }
+   ],
+   "ch06": [
+    {
+     "t": "Send your trip →",
+     "href": "/submit",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": false
+    },
+    {
+     "t": "Nancy Carleton",
+     "href": "/contributors/nancy-carleton",
+     "shown": true
+    },
+    {
+     "t": "Jay Carleton",
+     "href": "/contributors/jay-carleton",
+     "shown": true
+    },
+    {
+     "t": "Magnus Waffles",
+     "href": "/pets/magnus-waffles",
+     "shown": true
+    },
+    {
+     "t": "Pitch your layover →",
+     "href": "/submit",
+     "shown": true
+    }
+   ],
+   "sharePhotoLinks": [
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": true
+    },
+    {
+     "t": "Send a photo",
+     "href": "/share-photos",
+     "shown": false
+    },
+    {
+     "t": "Share photos",
+     "href": "/share-photos",
+     "shown": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "",
+     "t": "Find your next somewhere.",
+     "y": 482
+    },
+    {
+     "id": "tll-val-h",
+     "t": "The family slide show, rebuilt for people who never stop goi",
+     "y": 973
+    },
+    {
+     "id": "h3-klarna",
+     "t": "Trips that can’t wait for payday.",
+     "y": 1748
+    },
+    {
+     "id": "h3-shelf-t",
+     "t": "The library.",
+     "y": 2065
+    },
+    {
+     "id": "h3g-t",
+     "t": "The hours between flights.",
+     "y": 4198
+    },
+    {
+     "id": "h3-c2-t",
+     "t": "Every place you have been, in one spot.",
+     "y": 6281
+    },
+    {
+     "id": "h3-c3-t",
+     "t": "Meet the locals who used to be you.",
+     "y": 8185
+    },
+    {
+     "id": "h3-c5-t",
+     "t": "Traveling with your bestie, whatever the species.",
+     "y": 9084
+    },
+    {
+     "id": "h3-c6-t",
+     "t": "The Layover Lounge.",
+     "y": 9941
+    },
+    {
+     "id": "tll-mg-people-t",
+     "t": "The people who went.",
+     "y": 11037
+    },
+    {
+     "id": "h3-c6b-t",
+     "t": "You went.Write it down.",
+     "y": 11539
+    },
+    {
+     "id": "h3-c7-t",
+     "t": "Your inbox deserves better than deals.",
+     "y": 12332
+    },
+    {
+     "id": "h3-close-t",
+     "t": "Where did your last marathon take you?",
+     "y": 12875
+    }
+   ],
+   "counts": {
+    "photoBreaks": 4,
+    "polaroids": 56,
+    "postcards": 5,
+    "faces": 4,
+    "chips": 4,
+    "sections": 13
+   },
+   "pageHeight": 13791,
+   "overflow": {
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+   },
+   "library": {
+    "found": true,
+    "pinned": true,
+    "height": 2070,
+    "startX": 28,
+    "midX": -521,
+    "endX": -1015,
+    "moved": true
+   }
+  }
+ },
+ "cache": {
+  "hits": 188,
+  "misses": 0,
+  "nonGetAborted": 32
+ }
+}
