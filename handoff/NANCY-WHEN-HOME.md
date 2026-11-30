@@ -155,3 +155,10 @@ Done today: release 16.64.0 live on www 14 Nov 08:16 UTC.
 
 **Sweep of Nov 21: 21 fixes live since 25 Nov; 13 questions for you**
 Debug, code tidy-up, UX and design audits on www, each finding double-checked. 21 fixes that need no Webflow change are built on branch claude/sweep-fixes-2026-11-21 (contrast, 44 px targets, the button set, 12 px small type, /stories keeps the chosen place in the address, /for-expats consent sentences tick their boxes, about 80 KB less code on most pages). Three independent checks: PASS WITH NOTES; their notes are fixed. Live on www since 25 Nov 08:01 UTC as core 16.69.0 (handoff/RELEASE-16.69.0.md; rollback there). Webflow page and Designer steps: reports/evidence/sweep-2026-11-21/class-b.md. Questions, one line each with a recommendation: class-c.md (C01 to C14). Reply with the ids you agree with, e.g. "C01 C02 C12 yes".
+
+## Homepage: seven small fixes, waiting for your OK (30 Nov)
+- Your live homepage stays as it is. Seven small fixes inside it: names back to their designed size, tiny labels 12px to 13px, taller search and email fields on phones, and two repeated buttons hidden.
+- Before and after: https://claude.ai/artifact/6GH9zMxo9mT5GD7cRSaoJv
+- Code and evidence: reports/evidence/home-ux-2026-11-30/ (merged 9d336a6). Nothing written to Webflow.
+- Say "OK on the homepage fixes" and they go to the test site first. www waits for a second yes.
+- Two asks need you: search higher (swaps it with the guides board you placed on Nov 11) and the library on phones (would break your Nov 12 "min read on one row" rule).
