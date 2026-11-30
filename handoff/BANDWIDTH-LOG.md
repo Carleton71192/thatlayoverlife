@@ -45,3 +45,8 @@ One line per run that touches a Webflow host (www.thatlayover.life, the apex, th
 - 30 Nov, home-ux-check: saved pages and the asset cache only, about 55 browser page loads, 0 MB from Webflow (M)
 - 30 Nov 11:46 UTC, rl173-home-byte: wf-get run 49666f, 1 GETs (0 not 200), 0.08 MB from Webflow (M)
 - 30 Nov 11:46 UTC, rl173-home-byte: wf-get run 49666f, 1 GETs (0 not 200), 0.08 MB from Webflow (M)
+- 30 Nov 11:47 UTC, rl173-carry-test: wf-get run df8b32, 13 GETs (0 not 200), 0.88 MB from Webflow (M)
+- 30 Nov 11:47 UTC, rl173-carry-www: wf-get run 67ece9, 13 GETs (0 not 200), 0.88 MB from Webflow (M)
+- 30 Nov, rl173-render-check: reused the 11:46 UTC test home GET (no new GET), asset cache and saved pages only, 15 browser page loads, 0 MB from Webflow (M)
+- 30 Nov 12:01 UTC, rl173-bundle: wf-get run 6d5fa5, 1 GETs (0 not 200), 0.07 MB from Webflow (M)
+- 30 Nov 12:05 UTC, note: the rl173-home-byte line (run 49666f) above is in the log twice, once from wf-get and once added by hand; it was one GET, so the 30 Nov total reads that run twice (errs high).
