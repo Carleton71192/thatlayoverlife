@@ -162,3 +162,8 @@ Debug, code tidy-up, UX and design audits on www, each finding double-checked. 2
 - Code and evidence: reports/evidence/home-ux-2026-11-30/ (merged 9d336a6). Nothing written to Webflow.
 - Say "OK on the homepage fixes" and they go to the test site first. www waits for a second yes.
 - Two asks need you: search higher (swaps it with the guides board you placed on Nov 11) and the library on phones (would break your Nov 12 "min read on one row" rule).
+
+## Homepage fixes: www publish blocked by the Webflow sign-in (30 Nov)
+- You said "Publish www" on 30 Nov. The Webflow connection signed out before the publish and refused to reconnect, so nothing went to www. The fixes are on the test site only (checked, PASS).
+- To finish: reconnect Webflow in claude.ai Settings, Connectors, then tell me it's back. Your "Publish www" still covers this release.
+- If you publish from the Webflow Designer yourself, www gets exactly these fixes (nothing else is staged).
