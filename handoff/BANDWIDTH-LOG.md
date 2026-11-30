@@ -43,3 +43,5 @@ One line per run that touches a Webflow host (www.thatlayover.life, the apex, th
 - 30 Nov, home-ux: 6 assets fetched once through the guard (shared CSS, two Webflow scripts, form labels script, hero cover photo, Magnus pet page), about 0.4 MB (M)
 - 30 Nov, home-ux implementation: saved pages and the asset cache only, 40 browser page loads, 0 MB from Webflow (M)
 - 30 Nov, home-ux-check: saved pages and the asset cache only, about 55 browser page loads, 0 MB from Webflow (M)
+- 30 Nov 11:46 UTC, rl173-home-byte: wf-get run 49666f, 1 GETs (0 not 200), 0.08 MB from Webflow (M)
+- 30 Nov 11:46 UTC, rl173-home-byte: wf-get run 49666f, 1 GETs (0 not 200), 0.08 MB from Webflow (M)
