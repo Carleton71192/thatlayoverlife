@@ -61,3 +61,10 @@ Full numbers: measurements.json.
 
 full-390.jpg, full-1440.jpg; library-390, library-1440; pitch-chips-390/1440; search-390; guides-390/1440; dashboard-390/1440;
 chapter03-390/1440; soon-line-390; lounge-390/1440; people-390/1440; chapter06-390/1440; founders-390; letter-390; closing-390/1440.
+
+## Follow-up after the check (30 Nov)
+- Check note 2 fixed: the "Get the letter" link keeps its 13px tap padding, but the keyboard ring drops it (`:focus-visible{padding-block:0}`), so the ring no longer crosses the line above.
+- Check note 4 fixed: the 48px fields now apply up to 900px, which covers tablets and 200% zoom on a laptop. Offline probe: search 48px and email 48px at both 390 and 768.
+- Re-render of the revised page: 0 page errors, 0 console errors, 0 contrast fails, 94 cache hits, 0 misses; same small-text and target counts as the build.
+- Correction: seven fixes, not eight.
+- Still open, needs Nancy: search higher up (moves the guides board, which she placed on 11 Nov) and the library on phones (no change passed both judges).

@@ -107,11 +107,12 @@ if(document.readyState!=='loading')run();else document.addEventListener('DOMCont
 html body .h3-card-by b:not(#tll-o),html body .h3-card-by span b:not(#tll-o){font-size:14px!important}
 html body .h3-pc span b:not(#tll-o){font-size:16px!important}
 html body .tll-mg-faces b:not(#tll-o){font-size:16px!important}
-/* 2. Phones: the search field and the Layover Letter email field reach 48px tall. Name, form and field stay as they are. */
-@media(max-width:600px){html body [data-h3="search"] #Search-the-library:not(#tll-o){min-height:48px!important}}
-@media(max-width:600px){html body [data-h3="news"] #h3-news-email:not(#tll-o){min-height:48px!important}}
-/* 3. The inline "Get the letter" link under the Coming soon cards gets a taller tap area. It stays inline, so no line moves. */
+/* 2. Phones and tablets (up to 900px, which also covers 200% zoom): the search field and the Layover Letter email field reach 48px tall. Name, form and field stay as they are. */
+@media(max-width:900px){html body [data-h3="search"] #Search-the-library:not(#tll-o){min-height:48px!important}}
+@media(max-width:900px){html body [data-h3="news"] #h3-news-email:not(#tll-o){min-height:48px!important}}
+/* 3. The inline "Get the letter" link under the Coming soon cards gets a taller tap area. It stays inline, so no line moves. The keyboard ring keeps the old box so it does not cross the line above. */
 html body .tll-soon-line a:not(#tll-o){padding-block:13px}
+html body .tll-soon-line a:not(#tll-o):focus-visible{padding-block:0}
 </style>
 <script id="tll-home-older-js-v1">
 /* 30 Nov 2026: the letter's "Email address" label has for="" so it names nothing; point it at the email field. The field, its name and the form are untouched. */
