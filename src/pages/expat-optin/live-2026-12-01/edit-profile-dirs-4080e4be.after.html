@@ -1,0 +1,81 @@
+<div data-ep="dirs">
+<!-- N7 and N8 (28 Oct 2026): What you make under Make things, the press form under Press. Script part G wires both.
+     M1 and M2 (10 Nov 2026, handoff/CHANGE-LOG-MAKES-PORTFOLIO-2026-11-10.md): the Portfolio link box under the chips, wired by tll-ep-js-pf at the end of this embed.
+     Expat opt-in (29 Nov 2026, reports/evidence/expat-optin-2026-11-29/): the row says Expat, has id ep-expat for /edit-profile#ep-expat, and a line
+     (data-ep-xs) that says if you are on the /for-expats map or what is missing; scripts tll-ep-js-x0, -x, -x2 at the end. Field list-expats unchanged. -->
+<section class="ep-sec" id="ep-dirs" aria-labelledby="ep-dirs-h"><h2 class="ep-eb" id="ep-dirs-h">07 · The directories <span>· optional</span></h2>
+<p class="ep-lede">Three lists people search. Opt in, never ranked, never paid.</p>
+<div class="ep-dir" id="ep-expat"><div><b>Expat: I live there</b> <a class="ep-mono" href="/for-expats">What is this →</a><small>Switch on to show on the expats map on /for-expats, at the home base on your profile. Desks below are optional.</small><small class="ep-xs" data-ep-xs role="status" aria-live="polite" hidden><span></span> <button type="button" data-ep-xgo="vis" hidden>Make it Public →</button><button type="button" data-ep-xgo="home" hidden>Go to home base →</button><a href="/for-expats" data-ep-xgo="see" hidden>See it →</a></small><small class="ep-desks-off" data-ep-desks-off hidden>Switch on Expat to list your expat desks. Your desks stay saved while it is off.</small></div><button type="button" class="ep-sw" role="switch" aria-checked="false" data-ep-list="list-expats" aria-label="Expat: list me on the expats map">OFF</button></div>
+<div class="ep-dir"><div><b>Make things</b> <a class="ep-mono" href="/creators">What is this →</a><small>Photos, video, words, sound. Every card says what you make.</small></div><button type="button" class="ep-sw" role="switch" aria-checked="false" data-ep-list="list-creators" aria-label="List me on creators">OFF</button></div>
+<div class="ep-makes" data-ep-makes hidden><span class="ep-sublab" id="ep-makes-l">What you make</span><div class="ep-chips" role="group" aria-labelledby="ep-makes-l"><button type="button" class="ep-chip" aria-pressed="false" data-ep-make="photos">Photos</button><button type="button" class="ep-chip" aria-pressed="false" data-ep-make="video">Video</button><button type="button" class="ep-chip" aria-pressed="false" data-ep-make="words">Words</button><button type="button" class="ep-chip" aria-pressed="false" data-ep-make="sound">Sound</button><button type="button" class="ep-chip" aria-pressed="false" data-ep-make="other">Other</button></div><p class="ep-note">Tap all that fit. Your card on /creators and your page say what you make.</p><div class="ep-field" style="margin-top:14px"><label class="ep-label" for="ep-f-portfolio">Portfolio link · optional</label><input class="ep-input" type="url" inputmode="url" id="ep-f-portfolio" data-ep-portfolio placeholder="yoursite.com/work" maxlength="200" autocomplete="url" aria-describedby="ep-portfolio-note"><p class="ep-note" id="ep-portfolio-note" data-ep-portfolio-msg role="status" aria-live="polite">One link to your best work. It shows on your page next to what you make.</p></div></div>
+<div class="ep-dir"><div><b>Press</b> <a class="ep-mono" href="/for-press">What is this →</a><small>Press card holders. A human checks before the badge shows.</small><small class="ep-mono" style="margin-top:4px" data-ep-pressnote>Reviewed within 48 hours</small></div><button type="button" class="ep-sw" role="switch" aria-checked="false" data-ep-list="list-press" aria-label="List me on press">OFF</button></div>
+<div class="ep-press" data-ep-press hidden><div class="ep-field"><label class="ep-label" for="ep-f-outlet">Outlet</label><input class="ep-input" type="text" id="ep-f-outlet" data-ep-pr="outlet" maxlength="80" autocomplete="organization"></div><div class="ep-field"><label class="ep-label" for="ep-f-role">Your role</label><input class="ep-input" type="text" id="ep-f-role" data-ep-pr="role" maxlength="80" autocomplete="organization-title"></div><div class="ep-field"><label class="ep-label" for="ep-f-proof">Press card or two published pieces</label><input class="ep-input" type="url" inputmode="url" id="ep-f-proof" data-ep-pr="proof" placeholder="https://" aria-describedby="ep-proof-note"><p class="ep-note" id="ep-proof-note">One link: your press card, or a page with two pieces you wrote.</p></div><button type="button" class="ep-btn ep-btn--fill ep-press-send" data-ep-press-send>Send for review</button><p class="ep-note" data-ep-press-msg role="status" aria-live="polite"></p></div>
+<div class="ep-desks" data-ep-desks hidden>
+<div class="ep-desks-h"><span data-ep-desks-h>YOUR EXPAT DESKS · 0 PLACES</span><span class="ep-i" tabindex="0" role="img" aria-label="One desk per country you have lived in. Years are optional." title="One desk per country you have lived in. Years are optional.">i</span></div>
+<div data-ep-desklist></div>
+<div class="ep-desk-add"><input type="text" list="ep-countries" placeholder="Add a place you lived" aria-label="Add a place you lived" data-ep-deskq autocomplete="off" enterkeyhint="done"><button type="button" class="ep-sw" data-ep-desk-add>Add</button></div>
+<p class="ep-note" data-ep-desk-msg role="status" aria-live="polite"></p><p class="ep-note" data-ep-desk-msgrow><button type="button" class="ep-sw" data-ep-desk-stint-offer hidden>Add stint</button></p>
+<p class="ep-desk-undo" data-ep-desk-undo hidden><span data-ep-desk-undo-t></span> <button type="button" class="ep-x" data-ep-desk-undo-b>Undo</button></p>
+</div></section>
+</div>
+<script id="tll-ep-js-pf">
+/* M1, M2 (10 Nov 2026, Nancy: "Approve M1 to M3 as written, keep it optional"; handoff/CHANGE-LOG-MAKES-PORTFOLIO-2026-11-10.md).
+   The Portfolio link box under What you make. Saved inside partners as portfolio, so no new field. Part G rebuilds partners from the
+   Shop and partners boxes, and the More links editor adds its stack, so E.set is wrapped to keep portfolio in every partners save
+   (the same guard the More links editor uses). Runs once the page's scripts have built window.TLLEP. Touches no data-ms-* element. */
+(function(){
+function go(){var E=window.TLLEP;if(!E||!E.paint||!E.set||!E.get||E.__pf)return;E.__pf=1;
+var NOTE="One link to your best work. It shows on your page next to what you make.",BAD="One link only, with no spaces.",cur="",tm;
+function inp(){return document.querySelector("[data-ep-portfolio]")}
+function msg(t){var m=document.querySelector("[data-ep-portfolio-msg]");if(m&&m.textContent!==t)m.textContent=t}
+function pt(){try{var p=JSON.parse(E.get("partners")||"null");return p&&typeof p==="object"&&!Array.isArray(p)?p:{}}catch(e){return {}}}
+function norm(t){t=String(t||"").trim();if(!t)return "";if(/\s/.test(t)||t.indexOf(".")<0)return null;return /^https?:\/\//i.test(t)?t.replace(/^http:/i,"https:"):"https://"+t}
+function save(){var i=inp();if(!i)return;var v=norm(i.value);if(v===null){msg(BAD);return}msg(NOTE);if(v===cur)return;cur=v;var p=pt();if(v)p.portfolio=v;else delete p.portfolio;E.set("partners",JSON.stringify(p))}
+var S=E.set;E.set=function(k,v){if(k==="partners"&&cur){try{var p=JSON.parse(v||"{}");if(p&&typeof p==="object"&&!Array.isArray(p)&&!("portfolio" in p)){p.portfolio=cur;v=JSON.stringify(p)}}catch(e){}}var a=[].slice.call(arguments);a[1]=v;return S.apply(this,a)};
+var P=E.paint;E.paint=function(){P.apply(this,arguments);var i=inp();if(i&&document.activeElement!==i){cur=pt().portfolio||"";if(i.value!==cur)i.value=cur}};
+document.addEventListener("input",function(e){if(e.target&&e.target.hasAttribute&&e.target.hasAttribute("data-ep-portfolio")){clearTimeout(tm);tm=setTimeout(save,600)}});
+document.addEventListener("change",function(e){if(e.target&&e.target.hasAttribute&&e.target.hasAttribute("data-ep-portfolio")){clearTimeout(tm);save()}});
+E.paint()}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();
+})();
+</script>
+<style id="tll-ep-css-x">
+.ep-dir small.ep-xs{margin-top:6px;color:#0A0B14;font-weight:600}.ep-xs [hidden]{display:none}
+.ep-xs button,.ep-xs a{font:inherit;color:#0A0B14;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:#C8325B;text-underline-offset:3px}
+.ep-xs button:focus-visible,.ep-xs a:focus-visible{outline:2px solid #C8325B;outline-offset:2px}
+.ep-hl{outline:2px solid #C8325B!important;outline-offset:6px;border-radius:4px}
+#ep-expat{scroll-margin-top:150px}
+</style>
+<script id="tll-ep-js-x0">
+/* 29 Nov 2026, expat opt-in: does a home base name a country the way GET /expats-map reads it (src/site-stats.js bylineCountries)? */
+window.tllHomeOk=(function(){var N;
+function nm(s){return String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z ]+/g," ").replace(/\s+/g," ").trim()}
+function ok(k){if(!N){N={};try{var d=new Intl.DisplayNames(["en"],{type:"region"});for(var a=65;a<91;a++)for(var b=65;b<91;b++){var c=String.fromCharCode(a,b),n=d.of(c);if(n!==c&&!/^(FX|YU|UK|SU|ZR|TP)$/.test(c))N[nm(n)]=1}}catch(e){}"usa,oregon,uk,maine,texas hill country,dubai,sao paulo,ho chi minh city,copenhagen,balkans,seven continents,hanoi to bangkok".split(",").forEach(function(x){N[x]=1})}return !!N[k]}
+return function(t){var p=String(t).split(/,| and | & |\//i),all=1,any=0;p.forEach(function(x){var k=nm(x);if(k){if(ok(k))any=1;else all=0}});return !!(all&&any)||ok(nm(p[p.length-1]))}})();
+</script>
+<script id="tll-ep-js-x">
+/* 29 Nov 2026, expat opt-in: the line under Expat says if you are on the /for-expats map, or the one thing missing. Page state only. */
+(function(){var D=document,E,tch=0;
+function line(){var x=D.querySelector("[data-ep-xs]"),s=D.querySelector("[data-ep-status]"),k=s&&s.getAttribute("data-state"),f=window.tllHomeOk;if(!x||!E||!f)return;
+if(k==="busy")return x.setAttribute("aria-busy","true");x.removeAttribute("aria-busy");
+var on=E.get("list-expats")==="true",v=E.get("visibility")||"public",h=E.get("home-base").trim(),g="",Y="Not on the expats map yet: ",t=
+!on?(tch&&k==="ok"?"Saved. You are not on the expats map.":""):
+k==="fail"?Y+(/^Not saved/.test(s.textContent.trim())?"not saved.":"your public page did not update.")+" The page tries again every 10 seconds.":
+v!=="public"?(g="vis",Y+"your page is set to "+(v==="off"?"Off":"Unlisted")+"."):
+!f(h)?(g="home",Y+(h?"we cannot find a country in your home base. Write it as City, Country.":"add your home base, as in Lisbon, Portugal.")):
+(g="see",(k==="ok"?"Saved. ":"")+"You are on the expats map on /for-expats, at "+h+".");
+var sp=x.querySelector("span");x.hidden=!t;if(sp.textContent!==t)sp.textContent=t;
+[].forEach.call(x.querySelectorAll("[data-ep-xgo]"),function(b){b.hidden=b.getAttribute("data-ep-xgo")!==g})}
+function go(){E=window.TLLEP;if(!E||!E.paint||E.__x)return;E.__x=1;var P=E.paint;E.paint=function(){P.apply(this,arguments);line()};
+var s=D.querySelector("[data-ep-status]");if(s)new MutationObserver(line).observe(s,{attributes:true});
+D.addEventListener("click",function(e){if(e.target.closest&&e.target.closest('[data-ep-list="list-expats"]'))tch=1},true);line()}
+if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",go);else go()})();
+</script>
+<script id="tll-ep-js-x2">
+/* 29 Nov 2026, expat opt-in: /edit-profile#ep-expat opens Directories, scrolls to the Expat switch, marks it and focuses it. The buttons in the Expat line jump to Visibility or Home base. */
+(function(){var D=document,R=matchMedia("(prefers-reduced-motion: reduce)");
+function jump(el,f){if(!el)return;var s=el.closest("section.tll-eps-shut"),t=s&&s.querySelector(":scope>.tll-eps-tog");if(t)t.click();el.scrollIntoView({block:"start",behavior:R.matches?"auto":"smooth"});(f||el).focus({preventScroll:true});el.classList.add("ep-hl");setTimeout(function(){el.classList.remove("ep-hl")},2600)}
+function hash(){if(location.hash!=="#ep-expat")return;var r=D.getElementById("ep-expat"),n=0,iv=setInterval(function(){var s=D.getElementById("ep-dirs");if(s&&s.classList.contains("tll-eps-blk")||++n>40){clearInterval(iv);jump(r,r&&r.querySelector("[data-ep-list]"))}},100)}
+D.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button[data-ep-xgo]"),E=window.TLLEP;if(!b||!E)return;if(b.getAttribute("data-ep-xgo")==="vis")jump(D.querySelector('[data-ep-vis="public"]'));else{var i=E.msField("home-base");if(i)jump(i.closest(".tll-edit-field")||i,i)}});
+addEventListener("hashchange",hash);if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",hash);else hash()})();
+</script>

@@ -1,0 +1,9 @@
+<script id="tll-edit-ledger-v1">
+/* Trip Ledger card (2026-09-29): the country count is read from the map's own data (member JSON tllStates, written only by /the-map), never typed here. */
+(function(){
+var n=document.querySelector('[data-tll-edit="ledger-n"]');if(!n)return;
+function show(d){if(!d||d.v!==2||!d.states)return;var c=Object.keys(d.states).length;n.textContent=c+(c===1?' country':' countries')+' on your map';}
+try{var ls=JSON.parse(localStorage.getItem('tllStates')||'null');if(ls&&ls.v===2){show(ls);}}catch(e){}
+var k=0,iv=setInterval(function(){var ms=window.$memberstackDom;if(ms){clearInterval(iv);ms.getCurrentMember().then(function(r){if(!r||!r.data)return;return ms.getMemberJSON().then(function(j){show(j&&j.data&&j.data.tllStates);});}).catch(function(){});}else if(++k>40)clearInterval(iv);},250);
+})();
+</script>
