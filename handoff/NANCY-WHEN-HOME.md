@@ -171,3 +171,7 @@ Debug, code tidy-up, UX and design audits on www, each finding double-checked. 2
   1. get_site: lastUpdated must still be the 30 Nov 11:46 test publish (nothing new staged), and the home head code must equal src/pages/home/live-2026-11-30/head.after.html.
   2. Scope line in handoff/WEBFLOW-LOCK.md, then publish_site with customDomains 6a0de97be677e4daf81431cc and 6a0de979e677e4daf8143190 plus publishToWebflowSubdomain true.
   3. Wait about 95 s, plain-GET the 13 pages on www and test (tools/wf-get.cjs), compare with host and stamp masked, log a DONE line and the bandwidth line.
+
+## 1 Dec: homepage fixes live; expat switch on the test site
+- Homepage small fixes are live on www since 1 Dec 09:45 UTC. www equals the test site on 13 of 13 pages. The two notes above about the blocked www publish are done.
+- Expat switch (your "OK on the expat wording", 1 Dec): all five pieces are on the test site only, since 14:14 UTC. An independent check is running. www waits for you to say "publish www" for the expat change.
