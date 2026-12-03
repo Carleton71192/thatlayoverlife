@@ -54,3 +54,8 @@ One line per run that touches a Webflow host (www.thatlayover.life, the apex, th
 - 1 Dec 09:45 UTC, rl173-test-after: wf-get run 4354e6, 13 GETs (0 not 200), 0.88 MB from Webflow (M)
 - 1 Dec 09:47 UTC, rl173-www-recheck: wf-get run 013966, 13 GETs (0 not 200), 0.88 MB from Webflow (M)
 - 1 Dec 14:14 UTC, rl174-test-byte: wf-get run f70d40, 3 GETs (0 not 200), 0.22 MB from Webflow (M)
+- 1 Dec 14:15 UTC, rl174-carry-test: wf-get run d9c9f4, 13 GETs (0 not 200), 0.88 MB from Webflow (M)
+- 1 Dec 14:15 UTC, rl174-carry-www: wf-get run 771062, 13 GETs (0 not 200), 0.88 MB from Webflow (M)
+- 3 Dec 15:09 UTC, rl174-fix-byte: wf-get run 53080b, 2 GETs (0 not 200), 0.18 MB from Webflow (M)
+- 3 Dec 15:09 UTC, rl174-fix-test: wf-get run 8c90e6, 1 GETs (0 not 200), 0.09 MB from Webflow (M)
+- 3 Dec 15:10 UTC, rl174-schunk: wf-get run 3b729c, 1 GETs (0 not 200), 0.02 MB from Webflow (M)

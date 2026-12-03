@@ -175,3 +175,4 @@ Debug, code tidy-up, UX and design audits on www, each finding double-checked. 2
 ## 1 Dec: homepage fixes live; expat switch on the test site
 - Homepage small fixes are live on www since 1 Dec 09:45 UTC. www equals the test site on 13 of 13 pages. The two notes above about the blocked www publish are done.
 - Expat switch (your "OK on the expat wording", 1 Dec): all five pieces are on the test site only, since 14:14 UTC. An independent check is running. www waits for you to say "publish www" for the expat change.
+- 3 Dec: the check found two buttons in the new Expat line ("Make it Public", "Go to home base") left their field hidden under the top bar. Fixed and rechecked on the test site. The expat change waits for "publish www".
