@@ -167,8 +167,8 @@ node tools/wf-get.cjs --label carry-check --list urls.txt --cache /path/to/asset
 
 `NODE_PATH=/opt/node22/lib/node_modules node --test tools/test/*.test.cjs`. A stub server on 127.0.0.1 stands in for Webflow. Chromium maps every host name to 127.0.0.1, and every curl call gets `--noproxy '*' --connect-to ::127.0.0.1:`, so no request leaves the machine. The tests check at the end that the real logs and the real tally folder are untouched. vitest skips tools/test/.
 
-## Proposed rule
+## The rule (in force since 23 Dec 2026)
 
-This text is proposed for handoff/WEBFLOW-LOCK.md, as a sub-line under the 13 Nov STANDING RULE. It is not in the lock file yet. Add it only after an independent check of this version passes.
+This text was added to handoff/WEBFLOW-LOCK.md on 23 Dec 2026, as a sub-line under the 13 Nov STANDING RULE, after Nancy approved it in chat.
 
 > Added <date>, bandwidth guard (tools/wf-guard.cjs, tools/wf-get.cjs, checked in <evidence path>): every new harness that loads Webflow pages calls guard() from tools/wf-guard.cjs on each browser context, in mode cache-only (the default) unless a task needs new copies, and then in mode fetch-once. Plain HTML GETs go through tools/wf-get.cjs (at most 30 a run). Mode block is for short runs only. Both tools count Webflow bytes on the wire, stop a run at 200 MB or at 250 MB for the UTC day (shared by every run on this machine), abort every non-GET request, and append one line to handoff/BANDWIDTH-LOG.md. Usage: tools/WF-GUARD.md.
