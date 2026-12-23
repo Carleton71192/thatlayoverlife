@@ -1,0 +1,160 @@
+{
+ "before-1440f": {
+  "media": {
+   "pointerCoarse": false,
+   "pointerFine": true,
+   "anyCoarse": false,
+   "anyFine": true,
+   "hover": true,
+   "maxTouch": 0
+  },
+  "styleIs": "before css",
+  "bar": [
+   [
+    240,
+    5,
+    "0px",
+    null
+   ],
+   [
+    240,
+    5,
+    "0px",
+    null
+   ],
+   [
+    240,
+    5,
+    "0px",
+    null
+   ]
+  ],
+  "lineAtLoad": "Your words save as a draft every 20 seconds. Photos are added when you send.",
+  "local1500": "{\"name\":\"Check words\",\"trip-code\":\"TRIPCODE\",\"invite-link\":\"https://www.thatlayover.life/submit?trip=TRIPCODE\",\"lounge-photo-pick\":\"My hero photo\"}",
+  "line1500": "Your words save as a draft every 20 seconds. Photos are added when you send.",
+  "accountWrites": 1,
+  "write0": "{\"json\":{\"tllStoryDraft\":{\"at\":\"T\",\"fields\":{\"name\":\"Check words\",\"trip-code\":\"TRIPCODE\",\"invite-link\":\"https://www.thatlayover.life/submit?trip=TRIPCODE\",\"lounge-photo-pick\":\"My hero photo\"}}}}",
+  "line": "Draft saved · H:MM AM. Kept on this device and in your account. Photos are added when you send.",
+  "step": "Step 1 of 3 · The story",
+  "errs": [],
+  "consoleErrors": 7,
+  "consoleKinds": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "nonGetAttempted": [],
+  "requests": 45,
+  "sw": 1440
+ },
+ "final-1440f": {
+  "media": {
+   "pointerCoarse": false,
+   "pointerFine": true,
+   "anyCoarse": false,
+   "anyFine": true,
+   "hover": true,
+   "maxTouch": 0
+  },
+  "styleIs": "final css",
+  "bar": [
+   [
+    240,
+    44,
+    "-19px",
+    "5px"
+   ],
+   [
+    240,
+    44,
+    "-19px",
+    "5px"
+   ],
+   [
+    240,
+    44,
+    "-19px",
+    "5px"
+   ]
+  ],
+  "lineAtLoad": "Your words save as a draft every 20 seconds. Photos are added when you send.",
+  "local1500": "{\"name\":\"Check words\",\"trip-code\":\"TRIPCODE\",\"invite-link\":\"https://www.thatlayover.life/submit?trip=TRIPCODE\",\"lounge-photo-pick\":\"My hero photo\"}",
+  "line1500": "Your words save as a draft every 20 seconds. Photos are added when you send.",
+  "accountWrites": 1,
+  "write0": "{\"json\":{\"tllStoryDraft\":{\"at\":\"T\",\"fields\":{\"name\":\"Check words\",\"trip-code\":\"TRIPCODE\",\"invite-link\":\"https://www.thatlayover.life/submit?trip=TRIPCODE\",\"lounge-photo-pick\":\"My hero photo\"}}}}",
+  "line": "Draft saved · H:MM AM. Kept on this device and in your account. Photos are added when you send.",
+  "step": "Step 1 of 3 · The story",
+  "errs": [],
+  "consoleErrors": 7,
+  "consoleKinds": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "nonGetAttempted": [],
+  "requests": 45,
+  "sw": 1440
+ },
+ "final-390t": {
+  "media": {
+   "pointerCoarse": true,
+   "pointerFine": false,
+   "anyCoarse": true,
+   "anyFine": false,
+   "hover": false,
+   "maxTouch": 1
+  },
+  "styleIs": "final css",
+  "bar": [
+   [
+    110,
+    44,
+    "0px",
+    "6px"
+   ],
+   [
+    110,
+    44,
+    "0px",
+    "6px"
+   ],
+   [
+    110,
+    44,
+    "0px",
+    "6px"
+   ]
+  ],
+  "lineAtLoad": "Your words save as a draft every 20 seconds. Photos are added when you send.",
+  "local1500": "{\"name\":\"Check words\",\"trip-code\":\"TRIPCODE\",\"invite-link\":\"https://www.thatlayover.life/submit?trip=TRIPCODE\",\"lounge-photo-pick\":\"My hero photo\"}",
+  "line1500": "Your words save as a draft every 20 seconds. Photos are added when you send.",
+  "accountWrites": 1,
+  "write0": "{\"json\":{\"tllStoryDraft\":{\"at\":\"T\",\"fields\":{\"name\":\"Check words\",\"trip-code\":\"TRIPCODE\",\"invite-link\":\"https://www.thatlayover.life/submit?trip=TRIPCODE\",\"lounge-photo-pick\":\"My hero photo\"}}}}",
+  "line": "Draft saved · H:MM AM. Kept on this device and in your account. Photos are added when you send.",
+  "step": "Step 1 of 3 · The story",
+  "errs": [],
+  "consoleErrors": 7,
+  "consoleKinds": [
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "nonGetAttempted": [],
+  "requests": 45,
+  "sw": 390
+ },
+ "stats": {
+  "loads": 3,
+  "wfCacheHit": 57,
+  "wfImgStub": 6,
+  "wfAbort": {},
+  "git": 12,
+  "net": 36,
+  "nonGet": {},
+  "sameOriginAbort": {
+   "fetch /sitemap.xml": 6,
+   "fetch /stories": 3
+  },
+  "otherAbort": {
+   "fundingchoicesmessages.google.com": 3,
+   "static.memberstack.com": 3,
+   "challenges.cloudflare.com": 3,
+   "tll-travel-wire.thatlayoverlife.workers.dev": 3
+  },
+  "misses": {}
+ }
+}

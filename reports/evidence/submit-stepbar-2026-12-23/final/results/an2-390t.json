@@ -1,0 +1,1154 @@
+{
+ "cfg": "390t",
+ "b": {
+  "step1": {
+   "before_vs_final": {
+    "differ": 50052,
+    "of": 209352,
+    "maxChannelDiff": 247
+   },
+   "alt_vs_final": {
+    "differ": 0,
+    "of": 209352,
+    "maxChannelDiff": 0
+   },
+   "before_vs_alt": {
+    "differ": 50052,
+    "of": 209352,
+    "maxChannelDiff": 247
+   }
+  },
+  "step2": {
+   "before_vs_final": {
+    "differ": 50055,
+    "of": 209352,
+    "maxChannelDiff": 247
+   },
+   "alt_vs_final": {
+    "differ": 0,
+    "of": 209352,
+    "maxChannelDiff": 0
+   },
+   "before_vs_alt": {
+    "differ": 50055,
+    "of": 209352,
+    "maxChannelDiff": 247
+   }
+  },
+  "step3": {
+   "before_vs_final": {
+    "differ": 50058,
+    "of": 209352,
+    "maxChannelDiff": 247
+   },
+   "alt_vs_final": {
+    "differ": 0,
+    "of": 209352,
+    "maxChannelDiff": 0
+   },
+   "before_vs_alt": {
+    "differ": 50058,
+    "of": 209352,
+    "maxChannelDiff": 247
+   }
+  },
+  "noise step1 before_vs_before2": {
+   "differ": 0,
+   "of": 209352,
+   "maxChannelDiff": 0
+  }
+ },
+ "paint": {
+  "step1-before": {
+   "paintedRows2x": 88,
+   "fullColorRows2x": 88,
+   "color": "#067A79",
+   "firstRowFromLineTopPx": -0.09375,
+   "paper": "#FDF9F3",
+   "boxHeightPx": 44,
+   "cssLinePx": 44
+  },
+  "step1-final": {
+   "paintedRows2x": 12,
+   "fullColorRows2x": 12,
+   "color": "#067A79",
+   "firstRowFromLineTopPx": -0.09375,
+   "paper": "#FDF9F3",
+   "boxHeightPx": 44,
+   "cssLinePx": 6
+  },
+  "step1-alt": {
+   "paintedRows2x": 12,
+   "fullColorRows2x": 12,
+   "color": "#067A79",
+   "firstRowFromLineTopPx": -0.09375,
+   "paper": "#FDF9F3",
+   "boxHeightPx": 44,
+   "cssLinePx": 6
+  },
+  "step2-final": {
+   "paintedRows2x": 12,
+   "fullColorRows2x": 12,
+   "color": "#0A0B14",
+   "firstRowFromLineTopPx": -0.09375,
+   "paper": "#FDF9F3",
+   "boxHeightPx": 44,
+   "cssLinePx": 6
+  },
+  "step3-final": {
+   "paintedRows2x": 12,
+   "fullColorRows2x": 12,
+   "color": "#0A0B14",
+   "firstRowFromLineTopPx": -0.09375,
+   "paper": "#FDF9F3",
+   "boxHeightPx": 44,
+   "cssLinePx": 6
+  }
+ },
+ "ring": {
+  "d before": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 2px rgb(200, 50, 91) offset 2px",
+    "buttonShadow": "none",
+    "buttonRadius": "2px",
+    "line": null,
+    "lineShadow": null
+   },
+   "changedPixels": 2816,
+   "bboxPx": [
+    136.0,
+    414.0,
+    118.0,
+    52.0
+   ],
+   "outsideLine": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "outsideButtonBox": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "linePx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#C8325B",
+     2527
+    ],
+    [
+     "#EDE6DA",
+     138
+    ],
+    [
+     "#EEE7DC",
+     8
+    ],
+    [
+     "#CA3B62",
+     6
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": 45.91,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "d alt": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 0px rgb(200, 50, 91) offset 2px",
+    "buttonShadow": "none",
+    "buttonRadius": "2px",
+    "line": "solid 2px rgb(200, 50, 91) offset 2px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 2054,
+   "bboxPx": [
+    136.0,
+    433.0,
+    118.0,
+    14.0
+   ],
+   "outsideLine": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "outsideButtonBox": {
+    "left": 4.0,
+    "top": -14.91,
+    "right": 4.0,
+    "bottom": -15.09
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#C8325B",
+     1889
+    ],
+    [
+     "#CF4C6F",
+     6
+    ],
+    [
+     "#C93860",
+     6
+    ],
+    [
+     "#D5617E",
+     5
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": 7.91,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "d final": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 0px rgb(200, 50, 91) offset 2px",
+    "buttonShadow": "none",
+    "buttonRadius": "2px",
+    "line": "solid 2px rgb(200, 50, 91) offset 2px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 2054,
+   "bboxPx": [
+    136.0,
+    433.0,
+    118.0,
+    14.0
+   ],
+   "outsideLine": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "outsideButtonBox": {
+    "left": 4.0,
+    "top": -14.91,
+    "right": 4.0,
+    "bottom": -15.09
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#C8325B",
+     1889
+    ],
+    [
+     "#CF4C6F",
+     6
+    ],
+    [
+     "#C93860",
+     6
+    ],
+    [
+     "#D5617E",
+     5
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": 7.91,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "e order alt": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 2px rgb(200, 50, 91) offset 2px",
+    "buttonShadow": "none",
+    "buttonRadius": "2px",
+    "line": "solid 2px rgb(200, 50, 91) offset 2px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 4578,
+   "bboxPx": [
+    136.0,
+    414.0,
+    118.0,
+    52.0
+   ],
+   "outsideLine": {
+    "left": 4.0,
+    "top": 23.09,
+    "right": 4.0,
+    "bottom": 22.91
+   },
+   "outsideButtonBox": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#C8325B",
+     4314
+    ],
+    [
+     "#C8315A",
+     10
+    ],
+    [
+     "#C8315B",
+     8
+    ],
+    [
+     "#CA3B62",
+     6
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -23.09,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": 7.91,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": 26.91,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "e order final": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 0px rgb(200, 50, 91) offset 2px",
+    "buttonShadow": "none",
+    "buttonRadius": "2px",
+    "line": "solid 2px rgb(200, 50, 91) offset 2px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 2054,
+   "bboxPx": [
+    136.0,
+    433.0,
+    118.0,
+    14.0
+   ],
+   "outsideLine": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "outsideButtonBox": {
+    "left": 4.0,
+    "top": -14.91,
+    "right": 4.0,
+    "bottom": -15.09
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#C8325B",
+     1889
+    ],
+    [
+     "#CF4C6F",
+     6
+    ],
+    [
+     "#C93860",
+     6
+    ],
+    [
+     "#D5617E",
+     5
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": 7.91,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "e restored final": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 0px rgb(200, 50, 91) offset 2px",
+    "buttonShadow": "none",
+    "buttonRadius": "2px",
+    "line": "solid 2px rgb(200, 50, 91) offset 2px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 2054,
+   "bboxPx": [
+    136.0,
+    433.0,
+    118.0,
+    14.0
+   ],
+   "outsideLine": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "outsideButtonBox": {
+    "left": 4.0,
+    "top": -14.91,
+    "right": 4.0,
+    "bottom": -15.09
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#C8325B",
+     1889
+    ],
+    [
+     "#CF4C6F",
+     6
+    ],
+    [
+     "#C93860",
+     6
+    ],
+    [
+     "#D5617E",
+     5
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    },
+    {
+     "fromLineTopPx": 7.91,
+     "thickPx": 2.0,
+     "color": "#C8325B"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "f nolayer before": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 3px rgb(240, 80, 122) offset 2px",
+    "buttonShadow": "rgb(0, 201, 200) 0px 0px 0px 6px",
+    "buttonRadius": "2px",
+    "line": null,
+    "lineShadow": null
+   },
+   "changedPixels": 8038,
+   "bboxPx": [
+    133.5,
+    412.0,
+    123.0,
+    56.0
+   ],
+   "outsideLine": {
+    "left": 6.5,
+    "top": 6.09,
+    "right": 6.5,
+    "bottom": 5.91
+   },
+   "outsideButtonBox": {
+    "left": 6.5,
+    "top": 6.09,
+    "right": 6.5,
+    "bottom": 5.91
+   },
+   "linePx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#F0507A",
+     3841
+    ],
+    [
+     "#00C9C8",
+     3793
+    ],
+    [
+     "#EDE6DA",
+     138
+    ],
+    [
+     "#E6547D",
+     6
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -6.09,
+     "thickPx": 6.0,
+     "color": "#F0507A"
+    },
+    {
+     "fromLineTopPx": 43.91,
+     "thickPx": 6.0,
+     "color": "#F0507A"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "f nolayer alt": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 0px rgb(240, 80, 122) offset 2px",
+    "buttonShadow": "rgb(0, 201, 200) 0px 0px 0px 6px",
+    "buttonRadius": "2px",
+    "line": "solid 2px rgb(240, 80, 122) offset 2px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 9692,
+   "bboxPx": [
+    133.5,
+    412.0,
+    123.0,
+    56.0
+   ],
+   "outsideLine": {
+    "left": 6.5,
+    "top": 25.09,
+    "right": 6.5,
+    "bottom": 24.91
+   },
+   "outsideButtonBox": {
+    "left": 6.5,
+    "top": 6.09,
+    "right": 6.5,
+    "bottom": 5.91
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#00C9C8",
+     7524
+    ],
+    [
+     "#F0507A",
+     1887
+    ],
+    [
+     "#E7547C",
+     6
+    ],
+    [
+     "#50D8D5",
+     5
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -25.09,
+     "thickPx": 6.0,
+     "color": "#00C9C8"
+    },
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#F0507A"
+    },
+    {
+     "fromLineTopPx": 7.91,
+     "thickPx": 2.0,
+     "color": "#F0507A"
+    },
+    {
+     "fromLineTopPx": 24.91,
+     "thickPx": 6.0,
+     "color": "#00C9C8"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "f nolayer final": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "solid 0px rgb(240, 80, 122) offset 2px",
+    "buttonShadow": "none",
+    "buttonRadius": "2px",
+    "line": "solid 2px rgb(240, 80, 122) offset 2px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 2054,
+   "bboxPx": [
+    136.0,
+    433.0,
+    118.0,
+    14.0
+   ],
+   "outsideLine": {
+    "left": 4.0,
+    "top": 4.09,
+    "right": 4.0,
+    "bottom": 3.91
+   },
+   "outsideButtonBox": {
+    "left": 4.0,
+    "top": -14.91,
+    "right": 4.0,
+    "bottom": -15.09
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#F0507A",
+     1889
+    ],
+    [
+     "#F37896",
+     6
+    ],
+    [
+     "#F0557E",
+     6
+    ],
+    [
+     "#F2668A",
+     5
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -4.09,
+     "thickPx": 2.0,
+     "color": "#F0507A"
+    },
+    {
+     "fromLineTopPx": 7.91,
+     "thickPx": 2.0,
+     "color": "#F0507A"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "x bare before": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "auto 1px rgb(16, 16, 16) offset 0px",
+    "buttonShadow": "none",
+    "buttonRadius": "6px",
+    "line": null,
+    "lineShadow": null
+   },
+   "changedPixels": 3740,
+   "bboxPx": [
+    138.0,
+    416.0,
+    114.0,
+    48.0
+   ],
+   "outsideLine": {
+    "left": 2.0,
+    "top": 2.09,
+    "right": 2.0,
+    "bottom": 1.91
+   },
+   "outsideButtonBox": {
+    "left": 2.0,
+    "top": 2.09,
+    "right": 2.0,
+    "bottom": 1.91
+   },
+   "linePx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#101010",
+     2305
+    ],
+    [
+     "#FFFFFF",
+     1188
+    ],
+    [
+     "#FEFEFE",
+     14
+    ],
+    [
+     "#FDFAF6",
+     12
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -2.09,
+     "thickPx": 3.0,
+     "color": "#101010"
+    },
+    {
+     "fromLineTopPx": 42.91,
+     "thickPx": 3.0,
+     "color": "#101010"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  },
+  "x bare final": {
+   "focus": {
+    "active": "Step 2",
+    "focusVisible": true,
+    "button": "auto 0px rgb(16, 16, 16) offset 0px",
+    "buttonShadow": "none",
+    "buttonRadius": "6px",
+    "line": "auto 2px rgb(16, 16, 16) offset 0px",
+    "lineShadow": "none"
+   },
+   "changedPixels": 6360,
+   "bboxPx": [
+    138.0,
+    416.0,
+    114.0,
+    48.0
+   ],
+   "outsideLine": {
+    "left": 2.0,
+    "top": 21.09,
+    "right": 2.0,
+    "bottom": 20.91
+   },
+   "outsideButtonBox": {
+    "left": 2.0,
+    "top": 2.09,
+    "right": 2.0,
+    "bottom": 1.91
+   },
+   "linePx": [
+    140,
+    437.09375,
+    110,
+    6
+   ],
+   "buttonBoxPx": [
+    140,
+    418.09375,
+    110,
+    44
+   ],
+   "colors": [
+    [
+     "#101010",
+     3923
+    ],
+    [
+     "#FFFFFF",
+     2080
+    ],
+    [
+     "#FFFFFE",
+     14
+    ],
+    [
+     "#FEFEFE",
+     14
+    ]
+   ],
+   "midColumnRuns": [
+    {
+     "fromLineTopPx": -21.09,
+     "thickPx": 3.0,
+     "color": "#101010"
+    },
+    {
+     "fromLineTopPx": -2.09,
+     "thickPx": 3.0,
+     "color": "#101010"
+    },
+    {
+     "fromLineTopPx": 4.91,
+     "thickPx": 3.0,
+     "color": "#101010"
+    },
+    {
+     "fromLineTopPx": 23.91,
+     "thickPx": 3.0,
+     "color": "#101010"
+    }
+   ],
+   "reachesEyebrowBox": false,
+   "eyebrowBottomPx": 408.09375
+  }
+ },
+ "d no ring after click (final, step 2: after-click crop vs rest crop)": {
+  "differ": 0,
+  "of": 209352,
+  "maxChannelDiff": 0
+ },
+ "d ring equal: order final vs normal final": {
+  "differ": 0,
+  "of": 209352,
+  "maxChannelDiff": 0
+ },
+ "d ring equal: alt vs final (normal order)": {
+  "differ": 0,
+  "of": 209352,
+  "maxChannelDiff": 0
+ },
+ "c": {
+  "step1": {
+   "gridPoints": 11616,
+   "pointsOnStepButtons": [
+    3678,
+    3678
+   ],
+   "changed": {},
+   "changedToSomethingElseThanAStepButton": 0,
+   "otherControlsInGrid": [
+    {},
+    {}
+   ],
+   "controlsProbed": 27,
+   "controlProbesEqual": true,
+   "controlsNotHitAtCenter": [
+    "a.tll-skip.w--current @-80: offscreen,offscreen,offscreen,offscreen,offscreen"
+   ]
+  },
+  "step2": {
+   "gridPoints": 11616,
+   "pointsOnStepButtons": [
+    3678,
+    3678
+   ],
+   "changed": {},
+   "changedToSomethingElseThanAStepButton": 0,
+   "otherControlsInGrid": [
+    {},
+    {}
+   ],
+   "controlsProbed": 58,
+   "controlProbesEqual": true,
+   "controlsNotHitAtCenter": [
+    "a.tll-skip.w--current @-80: offscreen,offscreen,offscreen,offscreen,offscreen"
+   ]
+  },
+  "step3": {
+   "gridPoints": 11616,
+   "pointsOnStepButtons": [
+    3678,
+    3678
+   ],
+   "changed": {},
+   "changedToSomethingElseThanAStepButton": 0,
+   "otherControlsInGrid": [
+    {},
+    {}
+   ],
+   "controlsProbed": 64,
+   "controlProbesEqual": true,
+   "controlsNotHitAtCenter": [
+    "a.tll-skip.w--current @-80: offscreen,offscreen,offscreen,offscreen,offscreen",
+    "a.tll-text-rose @3974: span,span,self,self,span"
+   ]
+  }
+ },
+ "acts": {
+  "emptyBefore": [
+   "part 2 +0 px: Step 1 -> Step 1, click target button.tllst-seg[Step 2], under button.tllst-seg, invalid field focused True"
+  ],
+  "emptyFinal": [
+   "part 2 -15 px: Step 1 -> Step 1, click target button.tllst-seg[Step 2], under button.tllst-seg, invalid field focused True"
+  ],
+  "before": [
+   "part 2 -15 px: Step 1 -> Step 2, click target button.tllst-seg[Step 2], under button.tllst-seg, focus-visible False",
+   "part 3 +15 px: Step 2 -> Step 3, click target button.tllst-seg[Step 3], under button.tllst-seg, focus-visible False",
+   "part 1 +15 px: Step 3 -> Step 1, click target button.tllst-seg done[Step 1], under button.tllst-seg done, focus-visible False",
+   "part 3 -15 px: Step 1 -> Step 3, click target button.tllst-seg[Step 3], under button.tllst-seg, focus-visible False",
+   "part 1 -15 px: Step 3 -> Step 1, click target button.tllst-seg done[Step 1], under button.tllst-seg done, focus-visible False"
+  ],
+  "final": [
+   "part 2 -15 px: Step 1 -> Step 2, click target button.tllst-seg[Step 2], under button.tllst-seg, focus-visible False",
+   "part 3 +15 px: Step 2 -> Step 3, click target button.tllst-seg[Step 3], under button.tllst-seg, focus-visible False",
+   "part 1 +15 px: Step 3 -> Step 1, click target button.tllst-seg done[Step 1], under button.tllst-seg done, focus-visible False",
+   "part 3 -15 px: Step 1 -> Step 3, click target button.tllst-seg[Step 3], under button.tllst-seg, focus-visible False",
+   "part 1 -15 px: Step 3 -> Step 1, click target button.tllst-seg done[Step 1], under button.tllst-seg done, focus-visible False"
+  ]
+ },
+ "kb": {
+  "shiftTabFromFirstField": [
+   "Step 3",
+   "Step 2",
+   "Step 1"
+  ],
+  "elementBeforeBar": "a",
+  "tabForward": [
+   [
+    "Step 1",
+    true,
+    "solid 0px rgb(200, 50, 91) offset 2px",
+    "solid 2px rgb(200, 50, 91) offset 2px",
+    "none"
+   ],
+   [
+    "Step 2",
+    true,
+    "solid 0px rgb(200, 50, 91) offset 2px",
+    "solid 2px rgb(200, 50, 91) offset 2px",
+    "none"
+   ],
+   [
+    "Step 3",
+    true,
+    "solid 0px rgb(200, 50, 91) offset 2px",
+    "solid 2px rgb(200, 50, 91) offset 2px",
+    "none"
+   ],
+   [
+    "input#field.tll-pen-input.w-input",
+    null,
+    null,
+    null,
+    null
+   ]
+  ],
+  "keys": [
+   "Enter on part 2: Step 1 -> Step 2 (focus stays on Step 2, focus-visible True)",
+   "Space on part 3: Step 2 -> Step 3 (focus stays on Step 3, focus-visible True)",
+   "Space on part 1: Step 3 -> Step 1 (focus stays on Step 1, focus-visible True)",
+   "Enter on part 3: Step 1 -> Step 3 (focus stays on Step 3, focus-visible True)",
+   "Enter on part 1: Step 3 -> Step 1 (focus stays on Step 1, focus-visible True)"
+  ]
+ },
+ "order": {
+  "focusIn": "HEAD",
+  "stepsIn": "BODY",
+  "focusBeforeSteps": true,
+  "count": 1,
+  "movedLastInBody": true,
+  "focusAfterStepsNow": true
+ },
+ "fallbackRules": {
+  "rules": [
+   "#tll-craft-polish { a:focus-visible, button:focus-visible, .tll-btn:focus-visible, .w-input:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, [tabin } outline:2px solid rgb(240, 80, 122); outline-style:solid; outline-width:2px; outline-color:rgb(240, 80, 122); outline-offset:2px",
+   "#tll-v9-chrome-v1 { a:focus-visible, button:focus-visible, [role=\"button\"]:focus-visible, summary:focus-visible, .w-button:focus-visible, .tll-btn:focus-visible, input:focus-visibl } outline:3px solid rgb(10, 11, 20) !important; outline-style:solid !important; outline-width:3px !important; outline-color:rgb(10, 11, 20) !important; outline-offset:2px !important; box-shadow:rgb(0, 201, 200) 0px 0px 0px 6px !important",
+   "#tll-a11y-focus-v1 { a:focus-visible, button:focus-visible, [role=\"button\"]:focus-visible, summary:focus-visible, .w-button:focus-visible, .tll-btn:focus-visible, input:focus-visibl } outline:3px solid rgb(240, 80, 122) !important; outline-style:solid !important; outline-width:3px !important; outline-color:rgb(240, 80, 122) !important; outline-offset:2px !important",
+   "#tll-form-steps-v2 { html body .tllst-track .tllst-seg:not(#tll-note *):focus-visible } outline-width:0px !important; box-shadow:none !important"
+  ],
+  "unreadableSheets": [
+   "link css?family=IBM+Plex+Sans+Condensed:300,4",
+   "link css2?family=Playfair+Display:ital,wght@0"
+  ]
+ },
+ "fallbackHadChars": 508,
+ "extraRemoved": 43,
+ "anc": {
+  "segs": 3,
+  "insideTrack": 3,
+  "parentIsTrack": 3,
+  "tracks": 1,
+  "insideNote": 0
+ },
+ "media": {
+  "pointerCoarse": true,
+  "pointerFine": false,
+  "anyCoarse": true,
+  "anyFine": false,
+  "hover": false,
+  "maxTouch": 1
+ },
+ "errs": [],
+ "consoleErrorLines": 7,
+ "nonGet": [],
+ "stats": {
+  "loads": 1,
+  "wfCacheHit": 19,
+  "wfImgStub": 2,
+  "wfAbort": {},
+  "git": 4,
+  "net": 12,
+  "nonGet": {},
+  "sameOriginAbort": {
+   "fetch /sitemap.xml": 2,
+   "fetch /stories": 1
+  },
+  "otherAbort": {
+   "fundingchoicesmessages.google.com": 1,
+   "static.memberstack.com": 1,
+   "challenges.cloudflare.com": 1,
+   "tll-travel-wire.thatlayoverlife.workers.dev": 1
+  },
+  "misses": {}
+ },
+ "scrollWidth": 390
+}

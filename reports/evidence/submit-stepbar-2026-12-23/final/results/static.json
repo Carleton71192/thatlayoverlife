@@ -1,0 +1,79 @@
+{
+ "before_in_saved_page": 1,
+ "chars": {
+  "before": 12120,
+  "after-alt": 13275,
+  "after-final": 13449
+ },
+ "bytes": {
+  "before": 12128,
+  "after-alt": 13283,
+  "after-final": 13457
+ },
+ "sha256": {
+  "before": "85b47dd21752b3fcba6ca3cf763f6b0369b81921212cd25e948208d29f11d96d",
+  "after-alt": "60525d4d131a2f2486194edef89453fc91a8a15e031378ba3ed0cff5cfcb0ef4",
+  "after-final": "755eada5df74c8e6389ef37f1689f69f53edd6d3a9e77625b3a7fe7c85a95153"
+ },
+ "scripts": {
+  "before": [
+   [
+    8878,
+    "a3277322efb0e5e40518e974dcee9b9f7389f9f4ebc75fca1c523e2bb27eadc0"
+   ]
+  ],
+  "after-alt": [
+   [
+    8878,
+    "a3277322efb0e5e40518e974dcee9b9f7389f9f4ebc75fca1c523e2bb27eadc0"
+   ]
+  ],
+  "after-final": [
+   [
+    8878,
+    "a3277322efb0e5e40518e974dcee9b9f7389f9f4ebc75fca1c523e2bb27eadc0"
+   ]
+  ]
+ },
+ "script_equal": true,
+ "count data-ms-": [
+  0,
+  0,
+  0
+ ],
+ "count name=": [
+  2,
+  2,
+  2
+ ],
+ "count id=": [
+  3,
+  3,
+  3
+ ],
+ "count aria-": [
+  5,
+  5,
+  5
+ ],
+ "outside_style_equal_to_before": true,
+ "outside_style_equal_to_alt": true,
+ "style_lines": [
+  21,
+  21
+ ],
+ "changed_lines": [
+  4,
+  9
+ ],
+ "css_lines_changed_without_comments": [
+  [
+   "html body .tllst-seg:not(#tll-note *):focus-visible{outline-width:0 !important}",
+   "html body .tllst-track .tllst-seg:not(#tll-note *):focus-visible{outline-width:0 !important;box-shadow:none !important}"
+  ]
+ ],
+ "segs_in_markup": 3,
+ "segs_inside_track": 3,
+ "other_places_that_create_seg": 0,
+ "under_50000": true
+}

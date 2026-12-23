@@ -1,0 +1,33 @@
+// usage: node tables.cjs -> out/tables.md (markdown tables for final-notes.md, made from out/measurements.json)
+const fs = require('fs'), path = require('path'); const M = JSON.parse(fs.readFileSync(path.join(__dirname, 'out', 'measurements.json'), 'utf8')); const o = [];
+const W = ['320', '360', '375', '390', '414', '430', '768', '1280x720']; const f1 = n => (Math.round(n * 10) / 10).toFixed(1);
+o.push('### a\n', '| View | Row | Cards | Before: overlap / near / cut | After: overlap / near / cut | Smallest gap after | Tags that change | After: tags on 1 / 2 / 3+ lines |', '|---|---|---|---|---|---|---|---|');
+for (const id of W.concat(['1440x900', '1920x1080'])) { const a = M.a[id]; o.push(`| ${id} | ${a.row} | ${a.cards} | ${a.before.overlap} / ${a.before.near} / ${a.before.cut} | ${a.after.overlap} / ${a.after.near} / ${a.after.cut} | ${a.row === 'pinned' ? 'not touched' : f1(a.after.minGap) + 'px'} | ${a.tagsChanged} | ${a.after.lines[1]} / ${a.after.lines[2]} / ${a.after.lines['3+']}${a.after.maxLines > 3 ? ' (one on ' + a.after.maxLines + ')' : ''} |`); }
+// per place
+const places = new Map();
+for (const id of W) for (const c of M.cards[id]) { const k = c.place.replace(/^\d\d · /, '').toUpperCase(); if (!places.has(k)) places.set(k, { chars: c.chars, n: 0, by: {} }); const p = places.get(k); if (id === W[0]) p.n++; const same = JSON.stringify(c.tagBox[0]) === JSON.stringify(c.tagBox[1]) && c.lines[0] === c.lines[1]; p.by[id] = same ? '' : `${Math.round(c.gap[0])}${c.cut[0] ? 'c' : ''} > ${c.lines[1]}`; }
+o.push('\n### places\n', '| Place (tag length with "01 · ") | ' + W.filter(w => w !== '768').join(' | ') + ' |', '|---|' + W.filter(w => w !== '768').map(() => '---').join('|') + '|');
+const rows = [...places.entries()].filter(([, p]) => Object.values(p.by).some(Boolean)).sort((a, b) => b[1].chars - a[1].chars || a[0].localeCompare(b[0]));
+for (const [k, p] of rows) o.push(`| ${k} (${p.chars})${p.n > 1 ? ', ' + p.n + ' stories' : ''} | ` + W.filter(w => w !== '768').map(w => p.by[w]).join(' | ') + ' |');
+o.push('', 'unchanged places: ' + [...places.entries()].filter(([, p]) => !Object.values(p.by).some(Boolean)).map(([k, p]) => k + (p.n > 1 ? ' x' + p.n : '')).join(', '), 'cards counted: ' + [...places.values()].reduce((n, p) => n + p.n, 0));
+// d
+o.push('\n### d\n', '| View | Elements | Foot line growth | Same box | Tag boxes changed | Moved down by the growth | Grew by the growth | Anything else |', '|---|---|---|---|---|---|---|---|');
+for (const id of ['320', '390', '768', '1280x720', '1440x900', '360', '375', '414', '430', '1920x1080']) { const d = M.d[id].B_vs_F, s = d.perState[0]; o.push(`| ${id} | ${d.elements} | ${d.footGrowth.join()}px | ${s.same} | ${s.tagChanged} | ${s.movedDown} | ${s.grew} | ${s.unexpected} |`); }
+o.push('\n### d all states\n', '| View | States | Box readings | Same | Tag boxes changed | Moved down | Grew | Anything else | Final vs jump only: anything but tags | Jump link boxes equal to jump only |', '|---|---|---|---|---|---|---|---|---|---|');
+for (const id of ['320', '390', '768', '1280x720', '1440x900', '360', '375', '414', '430', '1920x1080']) { const d = M.d[id].B_vs_F, j = M.d[id].J_vs_F; const grew = d.perState.reduce((n, s) => n + s.grew, 0); o.push(`| ${id} | ${d.states} | ${d.elements * d.states} | ${d.sameBoxes} | ${d.tagBoxesChanged} | ${d.movedDownByFootGrowth} | ${grew} | ${d.unexpected.length} | ${j.unexpected.length + j.movedDownByFootGrowth + j.grewByFootGrowth.length} | ${j.jumpNodesEqual ? 'yes' : 'NO'} |`); }
+// c
+o.push('\n### c\n', '| Window | Row, link used | Link nodes, shown | Scroll from, to | Menu bar bottom | Band top | "Search it" | Field | Window height | Back returns to |', '|---|---|---|---|---|---|---|---|---|---|');
+for (const id of ['390', '768', '900x600', '1024x768', '1280x720', '1440x900']) for (const C of M.c.F[id].cases) o.push(`| ${id}${/x/.test(id) ? '' : ', ' + M.c.F[id].input} | ${C.pinned ? 'pinned' + (C.mode === 'mid' ? ', mid slide' : ', start') : 'swipe'}, ${C.shown[0]} line | ${C.linkNodes}, ${C.shown.length} | ${C.scrollFrom}, ${C.scrollTo} | ${/not stuck/.test(C.menuBar) ? 'bar not stuck' : C.menuBar.replace('stuck, bottom ', '')} | ${C.bandTop} | ${C.labelTopBottom.join(' to ')}${C.labelFullyVisible ? '' : ' COVERED'} | ${C.fieldTopBottom.join(' to ')}${C.fieldFullyVisible ? '' : ' OFF'} | ${C.windowHeight} | ${C.backScroll}${C.backExact ? '' : ' DIFF'} |`);
+o.push('', 'hash loads: ' + Object.keys(M.c.F).map(id => id + ' band ' + M.c.F[id].openedWithHash.bandTop + (M.c.F[id].openedWithHash.ok ? ' ok' : ' BAD')).join('; '));
+// e
+o.push('\n### e\n', '| View | Sets | Cards | Sets with the minutes text off one baseline, before / after | Tilt differs | Stamp box differs | Card box differs | Photo box differs | Any other box inside a card differs |', '|---|---|---|---|---|---|---|---|---|');
+for (const id of W.concat(['1440x900', '1920x1080'])) { const e = M.e[id]; o.push(`| ${id} | ${e.sets} | ${e.cards} | ${e.baseBad.B} / ${e.baseBad.F} | ${e.tiltDiff} | ${e.stampDiff} | ${e.cardDiff} | ${e.photoDiff} | ${e.othersDiff} |`); }
+o.push('', 'wrapped minutes lines (sets) B/F: ' + W.concat(['1440x900', '1920x1080']).map(id => id + ' ' + M.e[id].metaMultiLine.B + '/' + M.e[id].metaMultiLine.F).join('; '), 'state diffs: ' + JSON.stringify(Object.fromEntries(Object.keys(M.e).map(id => [id, M.e[id].stateDiff.length]))), 'tilts: ' + JSON.stringify(M.e['390'].tilts));
+// f
+o.push('\n### f\n', '| View | Page errors, before / final | Non-GET requests, before / final | Window width | Page width, before / final | Body width, before / final | Page height, before / final |', '|---|---|---|---|---|---|---|');
+for (const id of W.concat(['1440x900', '1920x1080'])) { const f = M.f.perView[id]; o.push(`| ${id} | ${f.B.errs} / ${f.F.errs} | ${f.B.nonGet} / ${f.F.nonGet} | ${f.B.innerW} | ${f.B.docW} / ${f.F.docW} | ${f.B.bodyW} / ${f.F.bodyW} | ${f.B.docH} / ${f.F.docH} |`); }
+// g
+o.push('\n### g\n', '| View | Cards | Tag measures that differ | Element boxes that differ (12 states) | Jump link boxes equal |', '|---|---|---|---|---|');
+for (const id of W.concat(['1440x900', '1920x1080'])) { const g = M.g.perView[id]; o.push(`| ${id} | ${g.tagsCompared} | ${g.tagDiff} | ${g.boxes.unexpected + g.boxes.tagChanged + g.boxes.movedDown} | ${g.boxes.jumpSame ? 'yes' : 'NO'} |`); }
+o.push('', JSON.stringify(Object.fromEntries(Object.keys(M.g.computed).filter(k => k !== 'static').map(k => [k, { tags: M.g.computed[k].tags_F_vs_R, jump: M.g.computed[k].jump_F_vs_R, jumpJF: M.g.computed[k].jump_J_vs_F, matched: M.g.computed[k].matched }]))));
+fs.writeFileSync(path.join(__dirname, 'out', 'tables.md'), o.join('\n') + '\n'); console.log(o.join('\n'));
