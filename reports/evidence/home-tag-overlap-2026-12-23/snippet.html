@@ -1,0 +1,9 @@
+<style id="tll-home-tag-v1">
+/* 23 Dec 2026 (home check 30 Nov, note 6): on the swipe row (phones, tablets, short desktop windows) a long place tag ran under the postmark
+   stamp, and the longest were cut with "...". There the tag now ends 4px before the stamp (12px tag inset + 58px stamp + its 10px inset + 4px;
+   from 768px the stamp is 68px with a 12px inset) and a long place wraps onto a second line inside the tag instead of being cut. A tag that
+   already cleared the stamp by 4px keeps its exact box. Font size, stamp, coordinates, tilt, card size and the minutes line are not touched,
+   and neither is the pinned row on wide screens. */
+.h3-shelf:not(.is-pinned) .h3-card-tag{max-width:calc(100% - 84px);white-space:normal;overflow-wrap:break-word}
+@media(min-width:768px){.h3-shelf:not(.is-pinned) .h3-card-tag{max-width:calc(100% - 96px)}}
+</style>
