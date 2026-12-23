@@ -176,3 +176,10 @@ Debug, code tidy-up, UX and design audits on www, each finding double-checked. 2
 - Homepage small fixes are live on www since 1 Dec 09:45 UTC. www equals the test site on 13 of 13 pages. The two notes above about the blocked www publish are done.
 - Expat switch (your "OK on the expat wording", 1 Dec): all five pieces are on the test site only, since 14:14 UTC. An independent check is running. www waits for you to say "publish www" for the expat change.
 - 3 Dec: the check found two buttons in the new Expat line ("Make it Public", "Go to home base") left their field hidden under the top bar. Fixed and rechecked on the test site. The expat change waits for "publish www".
+
+## 23 Dec: decisions taken one at a time (chat)
+- Search higher on the homepage: Nancy chose "Jump link" (no band moves). Draft in src/pages/home/live-2026-12-23/, render check running (workflow wayxb20nf). Not written to Webflow yet.
+- /submit step bar (B15): Nancy said "Yes" to rebuilding it from the current live page, test site first. Rebuild running in the same workflow, as a version that keeps the rounded ends and the fade and moves nothing on desktop.
+- Library on phones: recommended fixing only the place tag that touches the stamp; waiting for her answer.
+- Test site (published 23 Dec 08:18 UTC, rl175) carries the expat switch plus three items staged by other sessions (hotspots layer on /the-map, Save and share on /account, three reworded home lines). Full check running (workflow wmf2lej64). Nothing goes to www without her "publish www".
+- Still to ask, one at a time: the 27 Nov 09:44 UTC tllformlabelsv2 publish; the guard rule and the Usage figure; C01 to C14; Ahrefs schedule; robots.txt; four CMS photos; confirm the three reworded home lines.
