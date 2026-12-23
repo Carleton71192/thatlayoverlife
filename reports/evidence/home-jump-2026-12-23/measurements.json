@@ -1,0 +1,2629 @@
+{
+ "note": "Offline render of the saved www home (1 Dec 2026) with the head block swapped. Seeded Math.random, photos are 1x1 stand-ins, same-origin fetches aborted (so the total reads 10). after-A = final draft (Search the library), after-B = label Search, after-C = label Search it.",
+ "table": [
+  {
+   "vp": "320x568",
+   "v": "before",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "1+1",
+   "footH": 71.2,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": true,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "320x568",
+   "v": "after-A",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 3,
+   "perLine": "1+1+1",
+   "footH": 123.2,
+   "dFoot": 52,
+   "links": "Read the stories 127.3x44 | Search the library 138.2x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 13,
+    "first": "section.h3.h3-shelf[h3-shelf-t] top+0 h+52",
+    "last": "footer.inline-footer-0-1 top+52 h+0"
+   },
+   "dDoc": 52,
+   "overflow": true,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "320x568",
+   "v": "after-B",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search 65.2x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": true,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "320x568",
+   "v": "after-C",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search it 78x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": true,
+   "cls": 0.12417,
+   "dCls": 0.12417,
+   "errs": 0
+  },
+  {
+   "vp": "360x740",
+   "v": "before",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "1+1",
+   "footH": 71.2,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "360x740",
+   "v": "after-A",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search the library 138.2x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "360x740",
+   "v": "after-B",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search 65.2x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "360x740",
+   "v": "after-C",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search it 78x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "390x844",
+   "v": "before",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 1,
+   "perLine": "2",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "390x844",
+   "v": "after-A",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "2+1",
+   "footH": 96,
+   "dFoot": 52,
+   "links": "Read the stories 127.3x44 | Search the library 138.2x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 13,
+    "first": "section.h3.h3-shelf[h3-shelf-t] top+0 h+52",
+    "last": "footer.inline-footer-0-1 top+52 h+0"
+   },
+   "dDoc": 52,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "390x844",
+   "v": "after-B",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "2+1",
+   "footH": 96,
+   "dFoot": 52,
+   "links": "Read the stories 127.3x44 | Search 65.2x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 13,
+    "first": "section.h3.h3-shelf[h3-shelf-t] top+0 h+52",
+    "last": "footer.inline-footer-0-1 top+52 h+0"
+   },
+   "dDoc": 52,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "390x844",
+   "v": "after-C",
+   "pinned": false,
+   "navH": 119,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "2+1",
+   "footH": 96,
+   "dFoot": 52,
+   "links": "Read the stories 127.3x44 | Search it 78x44",
+   "min44": true,
+   "eyLines": 2,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 13,
+    "first": "section.h3.h3-shelf[h3-shelf-t] top+0 h+52",
+    "last": "footer.inline-footer-0-1 top+52 h+0"
+   },
+   "dDoc": 52,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "430x932",
+   "v": "before",
+   "pinned": false,
+   "navH": 125,
+   "navPos": "relative",
+   "footLines": 1,
+   "perLine": "2",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "430x932",
+   "v": "after-A",
+   "pinned": false,
+   "navH": 125,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "2+1",
+   "footH": 96,
+   "dFoot": 52,
+   "links": "Read the stories 127.3x44 | Search the library 138.2x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 13,
+    "first": "section.h3.h3-shelf[h3-shelf-t] top+0 h+52",
+    "last": "footer.inline-footer-0-1 top+52 h+0"
+   },
+   "dDoc": 52,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "430x932",
+   "v": "after-B",
+   "pinned": false,
+   "navH": 125,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "2+1",
+   "footH": 96,
+   "dFoot": 52,
+   "links": "Read the stories 127.3x44 | Search 65.2x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 13,
+    "first": "section.h3.h3-shelf[h3-shelf-t] top+0 h+52",
+    "last": "footer.inline-footer-0-1 top+52 h+0"
+   },
+   "dDoc": 52,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "430x932",
+   "v": "after-C",
+   "pinned": false,
+   "navH": 125,
+   "navPos": "relative",
+   "footLines": 2,
+   "perLine": "2+1",
+   "footH": 96,
+   "dFoot": 52,
+   "links": "Read the stories 127.3x44 | Search it 78x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 13,
+    "first": "section.h3.h3-shelf[h3-shelf-t] top+0 h+52",
+    "last": "footer.inline-footer-0-1 top+52 h+0"
+   },
+   "dDoc": 52,
+   "overflow": false,
+   "cls": 0,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "768x1024",
+   "v": "before",
+   "pinned": false,
+   "navH": 85,
+   "navPos": "relative",
+   "footLines": 1,
+   "perLine": "2",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00002,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "768x1024",
+   "v": "after-A",
+   "pinned": false,
+   "navH": 85,
+   "navPos": "relative",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search the library 138.2x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00002,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "768x1024",
+   "v": "after-B",
+   "pinned": false,
+   "navH": 85,
+   "navPos": "relative",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search 65.2x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00002,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "768x1024",
+   "v": "after-C",
+   "pinned": false,
+   "navH": 85,
+   "navPos": "relative",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search it 78x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00002,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "1024x768",
+   "v": "before",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00041,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": null,
+   "jumpHit": null,
+   "span": 1227
+  },
+  {
+   "vp": "1024x768",
+   "v": "after-A",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+   "jumpEy": "213.2x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.0007,
+   "dCls": 0.00029,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    467,
+    71,
+    213.2,
+    44
+   ],
+   "jumpHit": {
+    "px": 38,
+    "from": 77,
+    "to": 114,
+    "navBottom": 77
+   },
+   "span": 1227
+  },
+  {
+   "vp": "1024x768",
+   "v": "after-B",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH →",
+   "jumpEy": "85.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.0007,
+   "dCls": 0.00029,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    467,
+    71,
+    85.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 38,
+    "from": 77,
+    "to": 114,
+    "navBottom": 77
+   },
+   "span": 1227
+  },
+  {
+   "vp": "1024x768",
+   "v": "after-C",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH IT →",
+   "jumpEy": "117.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.0007,
+   "dCls": 0.00029,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    467,
+    71,
+    117.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 38,
+    "from": 77,
+    "to": 114,
+    "navBottom": 77
+   },
+   "span": 1227
+  },
+  {
+   "vp": "1280x720",
+   "v": "before",
+   "pinned": false,
+   "navH": 77,
+   "navPos": "sticky",
+   "footLines": 1,
+   "perLine": "2",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00066,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "1280x720",
+   "v": "after-A",
+   "pinned": false,
+   "navH": 77,
+   "navPos": "sticky",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search the library 138.2x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00066,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "1280x720",
+   "v": "after-B",
+   "pinned": false,
+   "navH": 77,
+   "navPos": "sticky",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search 65.2x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00066,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "1280x720",
+   "v": "after-C",
+   "pinned": false,
+   "navH": 77,
+   "navPos": "sticky",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "links": "Read the stories 127.3x44 | Search it 78x44",
+   "min44": true,
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00066,
+   "dCls": 0,
+   "errs": 0
+  },
+  {
+   "vp": "1440x900",
+   "v": "before",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00049,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": null,
+   "jumpHit": null,
+   "span": 1179
+  },
+  {
+   "vp": "1440x900",
+   "v": "after-A",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+   "jumpEy": "213.2x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00049,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    515.8,
+    82.7,
+    213.2,
+    44
+   ],
+   "jumpHit": {
+    "px": 44,
+    "from": 83,
+    "to": 126,
+    "navBottom": 77
+   },
+   "span": 1179
+  },
+  {
+   "vp": "1440x900",
+   "v": "after-B",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH →",
+   "jumpEy": "85.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00049,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    515.8,
+    82.7,
+    85.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 44,
+    "from": 83,
+    "to": 126,
+    "navBottom": 77
+   },
+   "span": 1179
+  },
+  {
+   "vp": "1440x900",
+   "v": "after-C",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH IT →",
+   "jumpEy": "117.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00049,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    515.8,
+    82.7,
+    117.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 44,
+    "from": 83,
+    "to": 126,
+    "navBottom": 77
+   },
+   "span": 1179
+  },
+  {
+   "vp": "900x1200",
+   "v": "before",
+   "pinned": true,
+   "navH": 146,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00293,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": null,
+   "jumpHit": null,
+   "span": 1323
+  },
+  {
+   "vp": "900x1200",
+   "v": "after-A",
+   "pinned": true,
+   "navH": 146,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+   "jumpEy": "213.2x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00293,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    460.8,
+    165,
+    213.2,
+    44
+   ],
+   "jumpHit": {
+    "px": 44,
+    "from": 165,
+    "to": 208,
+    "navBottom": 146
+   },
+   "span": 1323
+  },
+  {
+   "vp": "900x1200",
+   "v": "after-B",
+   "pinned": true,
+   "navH": 146,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH →",
+   "jumpEy": "85.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00293,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    460.8,
+    165,
+    85.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 44,
+    "from": 165,
+    "to": 208,
+    "navBottom": 146
+   },
+   "span": 1323
+  },
+  {
+   "vp": "900x1200",
+   "v": "after-C",
+   "pinned": true,
+   "navH": 146,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH IT →",
+   "jumpEy": "117.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00293,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    460.8,
+    165,
+    117.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 44,
+    "from": 165,
+    "to": 208,
+    "navBottom": 146
+   },
+   "span": 1323
+  },
+  {
+   "vp": "1024x1366",
+   "v": "before",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00029,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": null,
+   "jumpHit": null,
+   "span": 1227
+  },
+  {
+   "vp": "1024x1366",
+   "v": "after-A",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+   "jumpEy": "213.2x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00029,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    467,
+    99.3,
+    213.2,
+    44
+   ],
+   "jumpHit": {
+    "px": 43,
+    "from": 100,
+    "to": 142,
+    "navBottom": 77
+   },
+   "span": 1227
+  },
+  {
+   "vp": "1024x1366",
+   "v": "after-B",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH →",
+   "jumpEy": "85.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00029,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    467,
+    99.3,
+    85.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 43,
+    "from": 100,
+    "to": 142,
+    "navBottom": 77
+   },
+   "span": 1227
+  },
+  {
+   "vp": "1024x1366",
+   "v": "after-C",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH IT →",
+   "jumpEy": "117.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00029,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    467,
+    99.3,
+    117.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 43,
+    "from": 100,
+    "to": 142,
+    "navBottom": 77
+   },
+   "span": 1227
+  },
+  {
+   "vp": "1920x1080",
+   "v": "before",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00027,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": null,
+   "jumpHit": null,
+   "span": 1600
+  },
+  {
+   "vp": "1920x1080",
+   "v": "after-A",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+   "jumpEy": "213.2x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00027,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    755.8,
+    99.2,
+    213.2,
+    44
+   ],
+   "jumpHit": {
+    "px": 43,
+    "from": 100,
+    "to": 142,
+    "navBottom": 77
+   },
+   "span": 1600
+  },
+  {
+   "vp": "1920x1080",
+   "v": "after-B",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH →",
+   "jumpEy": "85.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00027,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    755.8,
+    99.2,
+    85.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 43,
+    "from": 100,
+    "to": 142,
+    "navBottom": 77
+   },
+   "span": 1600
+  },
+  {
+   "vp": "1920x1080",
+   "v": "after-C",
+   "pinned": true,
+   "navH": 77,
+   "navPos": "sticky",
+   "eyLines": 1,
+   "eyText": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH IT →",
+   "jumpEy": "117.3x44",
+   "nSecs": 15,
+   "secDiffs": {
+    "count": 0
+   },
+   "dDoc": 0,
+   "overflow": false,
+   "cls": 0.00027,
+   "dCls": 0,
+   "errs": 0,
+   "pinDiffs": [],
+   "jumpInPin": [
+    755.8,
+    99.2,
+    117.3,
+    44
+   ],
+   "jumpHit": {
+    "px": 43,
+    "from": 100,
+    "to": 142,
+    "navBottom": 77
+   },
+   "span": 1600
+  }
+ ],
+ "testOnlyVariantD_notInDraft": [
+  {
+   "vp": "320x568",
+   "footLines": 3,
+   "perLine": "1+1+1",
+   "footH": 123.2,
+   "dFoot": 52,
+   "dDoc": 52
+  },
+  {
+   "vp": "360x740",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 0,
+   "dDoc": 0
+  },
+  {
+   "vp": "390x844",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 27.2,
+   "dDoc": 27
+  },
+  {
+   "vp": "430x932",
+   "footLines": 2,
+   "perLine": "1+2",
+   "footH": 71.2,
+   "dFoot": 27.2,
+   "dDoc": 27
+  },
+  {
+   "vp": "768x1024",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "dDoc": 0
+  },
+  {
+   "vp": "1024x768",
+   "dDoc": 0
+  },
+  {
+   "vp": "1280x720",
+   "footLines": 1,
+   "perLine": "3",
+   "footH": 44,
+   "dFoot": 0,
+   "dDoc": 0
+  },
+  {
+   "vp": "1440x900",
+   "dDoc": 0
+  },
+  {
+   "vp": "900x1200",
+   "dDoc": 0
+  },
+  {
+   "vp": "1024x1366",
+   "dDoc": 0
+  },
+  {
+   "vp": "1920x1080",
+   "dDoc": 0
+  }
+ ],
+ "jumpFinal": {
+  "390 normal": {
+   "link": "Search the library →",
+   "from": 1768,
+   "to": 4459,
+   "animated": false,
+   "menuBarBottom": 0,
+   "bandTop": -0.1,
+   "eyebrow": [
+    105.8,
+    126.6
+   ],
+   "field": [
+    217,
+    265
+   ],
+   "windowHeight": 844,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1768,
+   "backOk": true,
+   "forwardTo": 4459,
+   "secondClickTo": 4459,
+   "pageErrors": 0
+  },
+  "390 reduced": {
+   "link": "Search the library →",
+   "from": 1760,
+   "to": 4459,
+   "animated": false,
+   "menuBarBottom": 0,
+   "bandTop": -0.1,
+   "eyebrow": [
+    105.8,
+    126.6
+   ],
+   "field": [
+    217,
+    265
+   ],
+   "windowHeight": 844,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1760,
+   "backOk": true,
+   "forwardTo": 4459,
+   "secondClickTo": 4459,
+   "pageErrors": 0
+  },
+  "1440 normal pinned-start": {
+   "link": "Search the library →",
+   "from": 1943,
+   "to": 5135,
+   "animated": false,
+   "menuBarBottom": 77,
+   "bandTop": 77.4,
+   "eyebrow": [
+    188.4,
+    209.2
+   ],
+   "field": [
+    299.6,
+    372.4
+   ],
+   "windowHeight": 900,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1943,
+   "backOk": true,
+   "forwardTo": 5135,
+   "secondClickTo": 5135,
+   "pageErrors": 0
+  },
+  "1440 normal pinned-mid": {
+   "link": "Search the library →",
+   "from": 2570,
+   "to": 5135,
+   "animated": false,
+   "menuBarBottom": 77,
+   "bandTop": 77.4,
+   "eyebrow": [
+    188.4,
+    209.2
+   ],
+   "field": [
+    299.6,
+    372.4
+   ],
+   "windowHeight": 900,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2570,
+   "backOk": true,
+   "forwardTo": 5135,
+   "secondClickTo": 5135,
+   "pageErrors": 0
+  },
+  "1440 reduced": {
+   "link": "Search the library →",
+   "from": 2511,
+   "to": 4130,
+   "animated": false,
+   "menuBarBottom": 77,
+   "bandTop": 77,
+   "eyebrow": [
+    188,
+    208.8
+   ],
+   "field": [
+    299.1,
+    372
+   ],
+   "windowHeight": 900,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2511,
+   "backOk": true,
+   "forwardTo": 4130,
+   "secondClickTo": 4130,
+   "pageErrors": 0
+  },
+  "1280x720 normal": {
+   "link": "Search the library →",
+   "from": 2324,
+   "to": 3664,
+   "animated": false,
+   "menuBarBottom": 77,
+   "bandTop": 77.2,
+   "eyebrow": [
+    172,
+    192.8
+   ],
+   "field": [
+    283.2,
+    347.9
+   ],
+   "windowHeight": 720,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2324,
+   "backOk": true,
+   "forwardTo": 3664,
+   "secondClickTo": 3664,
+   "pageErrors": 0
+  },
+  "768 normal": {
+   "link": "Search the library →",
+   "from": 2815,
+   "to": 4604,
+   "animated": false,
+   "menuBarBottom": 0,
+   "bandTop": -0.2,
+   "eyebrow": [
+    122,
+    142.8
+   ],
+   "field": [
+    233.1,
+    281.1
+   ],
+   "windowHeight": 1024,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2815,
+   "backOk": true,
+   "forwardTo": 4604,
+   "secondClickTo": 4604,
+   "pageErrors": 0
+  },
+  "900x600 normal": {
+   "link": "Search the library →",
+   "from": 2228,
+   "to": 3318,
+   "animated": false,
+   "menuBarBottom": 146,
+   "bandTop": 146.1,
+   "eyebrow": [
+    232.1,
+    252.9
+   ],
+   "field": [
+    343.3,
+    391.3
+   ],
+   "windowHeight": 600,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2228,
+   "backOk": true,
+   "forwardTo": 3318,
+   "secondClickTo": 3318,
+   "pageErrors": 0
+  },
+  "960x1100 normal pinned-mid": {
+   "link": "Search the library →",
+   "from": 2758,
+   "to": 5628,
+   "animated": false,
+   "menuBarBottom": 146,
+   "bandTop": 146.2,
+   "eyebrow": [
+    275.2,
+    296
+   ],
+   "field": [
+    386.3,
+    434.9
+   ],
+   "windowHeight": 1100,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2758,
+   "backOk": true,
+   "forwardTo": 5628,
+   "secondClickTo": 5628,
+   "pageErrors": 0
+  },
+  "900x1200 normal pinned-start": {
+   "link": "Search the library →",
+   "from": 2051,
+   "to": 5823,
+   "animated": false,
+   "menuBarBottom": 146,
+   "bandTop": 145.5,
+   "eyebrow": [
+    283.5,
+    304.3
+   ],
+   "field": [
+    394.7,
+    442.7
+   ],
+   "windowHeight": 1200,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2051,
+   "backOk": true,
+   "forwardTo": 5823,
+   "secondClickTo": 5823,
+   "pageErrors": 0
+  },
+  "1024x768 normal": {
+   "link": "Search the library →",
+   "from": 1764,
+   "to": 4729,
+   "animated": false,
+   "menuBarBottom": 77,
+   "bandTop": 77.4,
+   "eyebrow": [
+    176.5,
+    197.3
+   ],
+   "field": [
+    287.6,
+    339.4
+   ],
+   "windowHeight": 768,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1764,
+   "backOk": true,
+   "forwardTo": 4729,
+   "secondClickTo": 4729,
+   "pageErrors": 0
+  },
+  "320 normal": {
+   "link": "Search the library →",
+   "from": 1704,
+   "to": 4237,
+   "animated": false,
+   "menuBarBottom": 0,
+   "bandTop": 0.3,
+   "eyebrow": [
+    86.3,
+    107.1
+   ],
+   "field": [
+    223.8,
+    271.8
+   ],
+   "windowHeight": 568,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1704,
+   "backOk": true,
+   "forwardTo": 4237,
+   "secondClickTo": 4237,
+   "pageErrors": 0
+  }
+ },
+ "jumpFirstDraft": {
+  "390 normal": {
+   "link": "Search the library →",
+   "from": 1768,
+   "to": 4459,
+   "animated": true,
+   "menuBarBottom": 0,
+   "bandTop": -0.1,
+   "eyebrow": [
+    105.8,
+    126.6
+   ],
+   "field": [
+    217,
+    265
+   ],
+   "windowHeight": 844,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1768,
+   "backOk": true,
+   "forwardTo": 4459,
+   "secondClickTo": 4459,
+   "pageErrors": 0
+  },
+  "390 reduced": {
+   "link": "Search the library →",
+   "from": 1760,
+   "to": 4459,
+   "animated": false,
+   "menuBarBottom": 0,
+   "bandTop": -0.1,
+   "eyebrow": [
+    105.8,
+    126.6
+   ],
+   "field": [
+    217,
+    265
+   ],
+   "windowHeight": 844,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1760,
+   "backOk": true,
+   "forwardTo": 4459,
+   "secondClickTo": 4459,
+   "pageErrors": 0
+  },
+  "1440 normal pinned-start": {
+   "link": "Search the library →",
+   "from": 1943,
+   "to": 5212,
+   "animated": true,
+   "menuBarBottom": 77,
+   "bandTop": 0.4,
+   "eyebrow": [
+    111.4,
+    132.2
+   ],
+   "field": [
+    222.6,
+    295.4
+   ],
+   "windowHeight": 900,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 1943,
+   "backOk": true,
+   "forwardTo": 5212,
+   "secondClickTo": 5212,
+   "pageErrors": 0
+  },
+  "1440 normal pinned-mid": {
+   "link": "Search the library →",
+   "from": 2570,
+   "to": 5212,
+   "animated": true,
+   "menuBarBottom": 77,
+   "bandTop": 0.4,
+   "eyebrow": [
+    111.4,
+    132.2
+   ],
+   "field": [
+    222.6,
+    295.4
+   ],
+   "windowHeight": 900,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2570,
+   "backOk": true,
+   "forwardTo": 5212,
+   "secondClickTo": 5212,
+   "pageErrors": 0
+  },
+  "1440 reduced": {
+   "link": "Search the library →",
+   "from": 2511,
+   "to": 4207,
+   "animated": false,
+   "menuBarBottom": 77,
+   "bandTop": 0,
+   "eyebrow": [
+    111,
+    131.8
+   ],
+   "field": [
+    222.1,
+    295
+   ],
+   "windowHeight": 900,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2511,
+   "backOk": true,
+   "forwardTo": 4207,
+   "secondClickTo": 4207,
+   "pageErrors": 0
+  },
+  "1280x720 normal": {
+   "link": "Search the library →",
+   "from": 2324,
+   "to": 3741,
+   "animated": true,
+   "menuBarBottom": 77,
+   "bandTop": 0.2,
+   "eyebrow": [
+    95,
+    115.8
+   ],
+   "field": [
+    206.2,
+    270.9
+   ],
+   "windowHeight": 720,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2324,
+   "backOk": true,
+   "forwardTo": 3741,
+   "secondClickTo": 3741,
+   "pageErrors": 0
+  },
+  "768 normal": {
+   "link": "Search the library →",
+   "from": 2815,
+   "to": 4604,
+   "animated": true,
+   "menuBarBottom": 0,
+   "bandTop": -0.2,
+   "eyebrow": [
+    122,
+    142.8
+   ],
+   "field": [
+    233.1,
+    281.1
+   ],
+   "windowHeight": 1024,
+   "eyebrowClear": true,
+   "fieldClear": true,
+   "hash": "#tll-shelf",
+   "tabAfterLanding": "INPUT#Search-the-library ",
+   "backTo": 2815,
+   "backOk": true,
+   "forwardTo": 4604,
+   "secondClickTo": 4604,
+   "pageErrors": 0
+  }
+ },
+ "sweepFirstDraft": [
+  {
+   "size": "900x600",
+   "menuBarHeight": 146,
+   "sticky": true,
+   "searchItBelowBandTop": 94,
+   "clearanceIfBandTopAtWindowTop": -52
+  },
+  {
+   "size": "900x1200",
+   "menuBarHeight": 146,
+   "sticky": true,
+   "searchItBelowBandTop": 146,
+   "clearanceIfBandTopAtWindowTop": 0
+  },
+  {
+   "size": "960x1100",
+   "menuBarHeight": 146,
+   "sticky": true,
+   "searchItBelowBandTop": 137,
+   "clearanceIfBandTopAtWindowTop": -9
+  },
+  {
+   "size": "992x600",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 94,
+   "clearanceIfBandTopAtWindowTop": 17
+  },
+  {
+   "size": "1024x600",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 94,
+   "clearanceIfBandTopAtWindowTop": 17
+  },
+  {
+   "size": "1024x768",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 107.1,
+   "clearanceIfBandTopAtWindowTop": 30.1
+  },
+  {
+   "size": "1024x1366",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 150,
+   "clearanceIfBandTopAtWindowTop": 73
+  },
+  {
+   "size": "1100x700",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 101,
+   "clearanceIfBandTopAtWindowTop": 24
+  },
+  {
+   "size": "1100x1000",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 128,
+   "clearanceIfBandTopAtWindowTop": 51
+  },
+  {
+   "size": "1200x600",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 94,
+   "clearanceIfBandTopAtWindowTop": 17
+  },
+  {
+   "size": "1200x900",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 119,
+   "clearanceIfBandTopAtWindowTop": 42
+  },
+  {
+   "size": "1280x720",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 102.8,
+   "clearanceIfBandTopAtWindowTop": 25.8
+  },
+  {
+   "size": "1280x800",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 110,
+   "clearanceIfBandTopAtWindowTop": 33
+  },
+  {
+   "size": "1366x600",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 94,
+   "clearanceIfBandTopAtWindowTop": 17
+  },
+  {
+   "size": "1366x768",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 107.1,
+   "clearanceIfBandTopAtWindowTop": 30.1
+  },
+  {
+   "size": "1440x780",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 108.2,
+   "clearanceIfBandTopAtWindowTop": 31.2
+  },
+  {
+   "size": "1440x900",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 119,
+   "clearanceIfBandTopAtWindowTop": 42
+  },
+  {
+   "size": "1536x864",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 115.8,
+   "clearanceIfBandTopAtWindowTop": 38.8
+  },
+  {
+   "size": "1920x1080",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 135.2,
+   "clearanceIfBandTopAtWindowTop": 58.2
+  },
+  {
+   "size": "2560x1440",
+   "menuBarHeight": 77,
+   "sticky": true,
+   "searchItBelowBandTop": 150,
+   "clearanceIfBandTopAtWindowTop": 73
+  }
+ ],
+ "keyboardAndSurvival": {
+  "1440 pinned": {
+   "contrast": [
+    {
+     "text": "Search the library →",
+     "color": "rgb(6, 122, 121)",
+     "bg": "rgb(247, 241, 232)",
+     "ratio": 4.6,
+     "underline": "underline rgb(200, 50, 91) auto",
+     "underlineRatio": 4.6,
+     "font": "13px 600 \"JetBrains Mono\"",
+     "box": [
+      213.2,
+      44
+     ]
+    }
+   ],
+   "survive": {
+    "start": {
+     "text": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": true,
+     "shown": "6 stories",
+     "total": "10",
+     "lastChild": "tll-jump"
+    },
+    "chip Travel Logistics": {
+     "text": "1 STORY HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": true,
+     "shown": "1 story",
+     "total": "10",
+     "lastChild": "tll-jump"
+    },
+    "chip Cultural Intelligence": {
+     "text": "1 STORY HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": true,
+     "shown": "1 story",
+     "total": "10",
+     "lastChild": "tll-jump"
+    },
+    "chip Stories From the Road": {
+     "text": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": true,
+     "shown": "6 stories",
+     "total": "10",
+     "lastChild": "tll-jump"
+    },
+    "chip All": {
+     "text": "6 STORIES HERE · 10 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": true,
+     "shown": "6 stories",
+     "total": "10",
+     "lastChild": "tll-jump"
+    },
+    "counts event, total 136": {
+     "text": "6 STORIES HERE · 136 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": true,
+     "shown": "6 stories",
+     "total": "136",
+     "lastChild": "tll-jump"
+    },
+    "resize 1000x700": {
+     "text": "6 STORIES HERE · 136 PUBLISHED SO FAR",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": false,
+     "shown": "6 stories",
+     "total": "136",
+     "lastChild": "tll-jump"
+    },
+    "resize back 1440x900": {
+     "text": "6 STORIES HERE · 136 PUBLISHED SO FAR · SEARCH THE LIBRARY →",
+     "lines": 1,
+     "eyLinks": 1,
+     "eyWraps": 1,
+     "footLinks": 1,
+     "allJump": 2,
+     "pinned": true,
+     "shown": "6 stories",
+     "total": "136",
+     "lastChild": "tll-jump"
+    }
+   },
+   "chips": [
+    "",
+    "Travel Logistics",
+    "Cultural Intelligence",
+    "Stories From the Road"
+   ],
+   "kb": [
+    [
+     "focus last chip",
+     {
+      "el": "BUTTON.h3-chip",
+      "text": "Stories From the Road",
+      "href": null,
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       586,
+       427.8,
+       216.7,
+       44
+      ],
+      "inView": true,
+      "sy": 1509
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.",
+      "text": "Search the library →",
+      "href": "#tll-shelf",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       526.5,
+       521.5,
+       213.2,
+       17
+      ],
+      "inView": true,
+      "sy": 1509
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.h3-card",
+      "text": "[byline]Contributor01 · Madrid, Spai",
+      "href": "/stories/spain-madrid-wedding-ibiza",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       27.5,
+       187.2,
+       370.4,
+       677.7
+      ],
+      "inView": true,
+      "sy": 2018
+     }
+    ],
+    [
+     "Shift+Tab",
+     {
+      "el": "A.",
+      "text": "Search the library →",
+      "href": "#tll-shelf",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       526.5,
+       89.7,
+       213.2,
+       17
+      ],
+      "inView": true,
+      "sy": 2018
+     }
+    ],
+    [
+     "Shift+Tab",
+     {
+      "el": "BUTTON.h3-chip",
+      "text": "Stories From the Road",
+      "href": null,
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       586,
+       427.8,
+       216.7,
+       44
+      ],
+      "inView": true,
+      "sy": 1501
+     }
+    ],
+    [
+     "Tab after Enter",
+     {
+      "el": "INPUT#Search-the-library.inline-input-0-1-2-3 w-input",
+      "text": "",
+      "href": null,
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       100,
+       299.6,
+       1138.4,
+       72.8
+      ],
+      "inView": true,
+      "sy": 5126
+     }
+    ]
+   ],
+   "focusClip": {
+    "x": 66.453125,
+    "y": 481.453125,
+    "width": 760,
+    "height": 130
+   },
+   "enter": {
+    "sy": 5126,
+    "hash": "#tll-shelf",
+    "navBottom": 77,
+    "secTop": 77.4,
+    "eyTop": 188.4,
+    "eyBottom": 209.2,
+    "fieldTop": 299.6,
+    "fieldBottom": 372.4,
+    "vh": 900,
+    "ok": true,
+    "from": 1501
+   },
+   "back": {
+    "sy": 1501,
+    "hash": ""
+   },
+   "backOk": true,
+   "errs": [],
+   "cls": 0.0004908835747277949
+  },
+  "390 swipe": {
+   "contrast": [
+    {
+     "text": "Search the library →",
+     "color": "rgb(10, 11, 20)",
+     "bg": "rgb(247, 241, 232)",
+     "ratio": 17.46,
+     "underline": "underline rgb(200, 50, 91) 2px",
+     "underlineRatio": 4.6,
+     "font": "16px 600 \"IBM Plex Sans Condensed\"",
+     "box": [
+      138.2,
+      44
+     ]
+    }
+   ],
+   "kb": [
+    [
+     "focus last card",
+     {
+      "el": "A.h3-card",
+      "text": "Nancy CarletonFounder · Editor06 · Mexic",
+      "href": "/stories/la-paz-mexico-whale-sharks",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       62.9,
+       123.3,
+       304.2,
+       597
+      ],
+      "inView": true,
+      "sy": 1314
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.h3-shelf-all",
+      "text": "Read the stories →",
+      "href": "/stories",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       231.2,
+       799.9,
+       127.3,
+       44
+      ],
+      "inView": true,
+      "sy": 1342
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.h3-shelf-all tll-jump",
+      "text": "Search the library →",
+      "href": "#tll-shelf",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       20,
+       391.9,
+       138.2,
+       44
+      ],
+      "inView": true,
+      "sy": 1794
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.",
+      "text": "Food",
+      "href": "/stories?q=food&utm_source=home&utm_medium=value&utm_campaign=tll",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       41,
+       391.8,
+       68.8,
+       44
+      ],
+      "inView": true,
+      "sy": 2656
+     }
+    ],
+    [
+     "Shift+Tab",
+     {
+      "el": "A.h3-shelf-all tll-jump",
+      "text": "Search the library →",
+      "href": "#tll-shelf",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       20,
+       399.9,
+       138.2,
+       44
+      ],
+      "inView": true,
+      "sy": 1786
+     }
+    ],
+    [
+     "Tab after Enter",
+     {
+      "el": "INPUT#Search-the-library.inline-input-0-1-2-3 w-input",
+      "text": "",
+      "href": null,
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       20,
+       217,
+       350,
+       48
+      ],
+      "inView": true,
+      "sy": 4459
+     }
+    ]
+   ],
+   "enter": {
+    "sy": 4459,
+    "hash": "#tll-shelf",
+    "navBottom": 0,
+    "secTop": -0.1,
+    "eyTop": 105.8,
+    "eyBottom": 126.6,
+    "fieldTop": 217,
+    "fieldBottom": 265,
+    "vh": 844,
+    "ok": true,
+    "from": 1786
+   },
+   "back": {
+    "sy": 1786,
+    "hash": ""
+   },
+   "backOk": true,
+   "errs": [],
+   "cls": 0
+  },
+  "1280x720 swipe": {
+   "contrast": [
+    {
+     "text": "Search the library →",
+     "color": "rgb(10, 11, 20)",
+     "bg": "rgb(247, 241, 232)",
+     "ratio": 17.46,
+     "underline": "underline rgb(200, 50, 91) 2px",
+     "underlineRatio": 4.6,
+     "font": "16px 600 \"IBM Plex Sans Condensed\"",
+     "box": [
+      138.2,
+      44
+     ]
+    }
+   ],
+   "kb": [
+    [
+     "focus last card",
+     {
+      "el": "A.h3-card",
+      "text": "Nancy CarletonFounder · Editor06 · Mexic",
+      "href": "/stories/la-paz-mexico-whale-sharks",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       880.3,
+       37.7,
+       332.8,
+       644
+      ],
+      "inView": true,
+      "sy": 1883
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.h3-shelf-all",
+      "text": "Read the stories →",
+      "href": "/stories",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       275.2,
+       330.3,
+       127.3,
+       44
+      ],
+      "inView": true,
+      "sy": 2324
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.h3-shelf-all tll-jump",
+      "text": "Search the library →",
+      "href": "#tll-shelf",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       426.5,
+       330.3,
+       138.2,
+       44
+      ],
+      "inView": true,
+      "sy": 2324
+     }
+    ],
+    [
+     "Tab",
+     {
+      "el": "A.h3g-all",
+      "text": "All layover guides →",
+      "href": "/layovers",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       1078.9,
+       566.6,
+       137.1,
+       44
+      ],
+      "inView": true,
+      "sy": 2324
+     }
+    ],
+    [
+     "Shift+Tab",
+     {
+      "el": "A.h3-shelf-all tll-jump",
+      "text": "Search the library →",
+      "href": "#tll-shelf",
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       426.5,
+       330.3,
+       138.2,
+       44
+      ],
+      "inView": true,
+      "sy": 2324
+     }
+    ],
+    [
+     "Tab after Enter",
+     {
+      "el": "INPUT#Search-the-library.inline-input-0-1-2-3 w-input",
+      "text": "",
+      "href": null,
+      "fv": true,
+      "outline": "2px solid rgb(200, 50, 91) offset 2px",
+      "box": [
+       64,
+       283.2,
+       1050.4,
+       64.8
+      ],
+      "inView": true,
+      "sy": 3664
+     }
+    ]
+   ],
+   "enter": {
+    "sy": 3664,
+    "hash": "#tll-shelf",
+    "navBottom": 77,
+    "secTop": 77.2,
+    "eyTop": 172,
+    "eyBottom": 192.8,
+    "fieldTop": 283.2,
+    "fieldBottom": 347.9,
+    "vh": 720,
+    "ok": true,
+    "from": 2324
+   },
+   "back": {
+    "sy": 2324,
+    "hash": ""
+   },
+   "backOk": true,
+   "errs": [],
+   "cls": 0.0006571923361884223
+  },
+  "load with hash 390x844": {
+   "sy": 4459,
+   "hash": "#tll-shelf",
+   "navBottom": 0,
+   "secTop": -0.1,
+   "eyTop": 105.8,
+   "eyBottom": 126.6,
+   "fieldTop": 217,
+   "fieldBottom": 265,
+   "vh": 844,
+   "ok": true
+  },
+  "load with hash 900x600": {
+   "sy": 3318,
+   "hash": "#tll-shelf",
+   "navBottom": 146,
+   "secTop": 146.1,
+   "eyTop": 232.1,
+   "eyBottom": 252.9,
+   "fieldTop": 343.3,
+   "fieldBottom": 391.3,
+   "vh": 600,
+   "ok": true
+  },
+  "load with hash 960x1100": {
+   "sy": 5628,
+   "hash": "#tll-shelf",
+   "navBottom": 146,
+   "secTop": 146.2,
+   "eyTop": 275.2,
+   "eyBottom": 296,
+   "fieldTop": 386.3,
+   "fieldBottom": 434.9,
+   "vh": 1100,
+   "ok": true
+  },
+  "load with hash 1280x720": {
+   "sy": 3664,
+   "hash": "#tll-shelf",
+   "navBottom": 77,
+   "secTop": 77.2,
+   "eyTop": 172,
+   "eyBottom": 192.8,
+   "fieldTop": 283.2,
+   "fieldBottom": 347.9,
+   "vh": 720,
+   "ok": true
+  },
+  "load with hash 1440x900": {
+   "sy": 5135,
+   "hash": "#tll-shelf",
+   "navBottom": 77,
+   "secTop": 77.4,
+   "eyTop": 188.4,
+   "eyBottom": 209.2,
+   "fieldTop": 299.6,
+   "fieldBottom": 372.4,
+   "vh": 900,
+   "ok": true
+  }
+ },
+ "allElements": {
+  "320x568": {
+   "elements": 654,
+   "afterElements": 654,
+   "same": 334,
+   "movedDown": 317,
+   "grewWithFoot": 3,
+   "other": [],
+   "footChange": 52,
+   "errs": 0
+  },
+  "390x844": {
+   "elements": 654,
+   "afterElements": 654,
+   "same": 334,
+   "movedDown": 317,
+   "grewWithFoot": 3,
+   "other": [],
+   "footChange": 52,
+   "errs": 0
+  },
+  "768x1024": {
+   "elements": 654,
+   "afterElements": 654,
+   "same": 654,
+   "movedDown": 0,
+   "grewWithFoot": 0,
+   "other": [],
+   "footChange": 0,
+   "errs": 0
+  },
+  "1280x720": {
+   "elements": 654,
+   "afterElements": 654,
+   "same": 654,
+   "movedDown": 0,
+   "grewWithFoot": 0,
+   "other": [],
+   "footChange": 0,
+   "errs": 0
+  },
+  "1440x900": {
+   "elements": 654,
+   "afterElements": 654,
+   "same": 654,
+   "movedDown": 0,
+   "grewWithFoot": 0,
+   "other": [],
+   "footChange": 0,
+   "errs": 0
+  }
+ },
+ "heldAtBottom8s": {
+  "before": [
+   {
+    "v": 0.00006199772219363718,
+    "sy": 0,
+    "word": "open tab",
+    "src": [
+     "SPAN.tll-nav-logo-block"
+    ]
+   },
+   {
+    "v": 0.12417473591549295,
+    "sy": 13300,
+    "word": "visa run",
+    "src": [
+     "FOOTER.inline-footer-0-1"
+    ]
+   },
+   {
+    "v": 0.06208736795774648,
+    "sy": 13335,
+    "word": "national park",
+    "src": [
+     "FOOTER.inline-footer-0-1"
+    ]
+   }
+  ],
+  "after-A": [
+   {
+    "v": 0.00006199772219363718,
+    "sy": 0,
+    "word": "open tab",
+    "src": [
+     "SPAN.tll-nav-logo-block"
+    ]
+   },
+   {
+    "v": 0.12417473591549295,
+    "sy": 13352,
+    "word": "visa run",
+    "src": [
+     "FOOTER.inline-footer-0-1"
+    ]
+   },
+   {
+    "v": 0.06208736795774648,
+    "sy": 13387,
+    "word": "national park",
+    "src": [
+     "FOOTER.inline-footer-0-1"
+    ]
+   }
+  ]
+ }
+}

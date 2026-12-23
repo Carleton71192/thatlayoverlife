@@ -136,18 +136,27 @@ html body section.h3-c2:has(#h3-c6b-t) a[href^="/share-photos"]{display:none!imp
 <style id="tll-home-jump-v1">
 /* 23 Dec 2026 (Nancy: "Jump link", in place of moving the search band). One link from the library to the search band (#tll-shelf), so search
    is one tap away and no band moves. Swipe row (phones, tablets, short windows): in the foot line beside "Read the stories". Pinned row
-   (wide screens): at the end of the count line above the title, because the pinned rail has no foot line. Script tll-home-jump-js-v1 adds both. */
+   (wide screens): at the end of the count line above the title, because the pinned rail has no foot line. Script tll-home-jump-js-v1 adds both.
+   The count line link stays inline, so no line moves. Its padding makes the tap area 44px tall, most of it below the text so the menu bar above
+   does not cover it while the row is pinned. The keyboard ring keeps the text box. */
 .h3-shelf-head .h3-ey .tll-jump{display:none}
 .h3-shelf.is-pinned .h3-shelf-head .h3-ey .tll-jump{display:inline}
-.h3-shelf-head .h3-ey .tll-jump a{color:inherit;padding-block:13px;text-decoration:underline;text-decoration-color:var(--h3-rose-t);text-underline-offset:3px}
+.h3-shelf-head .h3-ey .tll-jump a{color:inherit;padding-block:5px 22px;text-decoration:underline;text-decoration-color:var(--h3-rose-t);text-underline-offset:3px}
+.h3-shelf-head .h3-ey .tll-jump a:focus-visible{padding-block:0}
 </style>
 <script id="tll-home-jump-js-v1">
-/* 23 Dec 2026: adds the "Search the library" links described in tll-home-jump-v1. A plain in-page link; on click the search band gets a top margin equal to the sticky menu bar, so the bar does not cover "Search it". */
+/* 23 Dec 2026: adds the "Search the library" links described in tll-home-jump-v1. A plain in-page link. The search band gets a top scroll margin
+   as tall as the menu bar when the bar is stuck to the top of the window, so the band starts right under the bar. It is set when the page opens
+   (for a reload or a link that already ends in #tll-shelf) and again on each click. The click is kept from Webflow's own scroll script: that one
+   ignores the margin and puts the band's top edge at the top of the window, and between 900 and 991px wide the bar is 146px tall, taller than
+   the space above "Search it", so the bar covered it (render check, 23 Dec). */
 (function(){var D=document;function r(){var s=D.querySelector('[data-h3-shelf]'),t=D.getElementById('tll-shelf');if(!s||!t||s.querySelector('.tll-jump'))return;
+function m(){var n=D.querySelector('.tll-nav-v1');t.style.scrollMarginTop=(n&&/sticky|fixed/.test(getComputedStyle(n).position)?n.offsetHeight:0)+'px'}
 function a(c){var x=D.createElement('a');x.href='#tll-shelf';if(c)x.className=c;x.textContent='Search the library \u2192';
-x.addEventListener('click',function(){var n=D.querySelector('.tll-nav-v1');t.style.scrollMarginTop=((n?n.offsetHeight:0)+8)+'px'});return x}
+x.addEventListener('click',function(e){m();e.stopPropagation()});return x}
 var f=s.querySelector('.h3-shelf-foot'),e=s.querySelector('.h3-shelf-head .h3-ey');
 if(f)f.appendChild(a('h3-shelf-all tll-jump'));
-if(e){var w=D.createElement('span');w.className='tll-jump';w.appendChild(D.createTextNode(' \u00b7 '));w.appendChild(a(''));e.appendChild(w)}}
+if(e){var w=D.createElement('span');w.className='tll-jump';w.appendChild(D.createTextNode(' \u00b7 '));w.appendChild(a(''));e.appendChild(w)}
+m()}
 if(D.readyState!=='loading')r();else D.addEventListener('DOMContentLoaded',r);})();
 </script>

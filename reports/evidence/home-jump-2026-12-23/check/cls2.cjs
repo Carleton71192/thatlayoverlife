@@ -1,0 +1,10 @@
+// Layout shift during a full scroll pass, with sources, repeated. Is the one 0.124 reading at 320 tied to the jump link? Usage: node cls2.cjs 320x568 before,after-A,after-C 3
+const L = require('./lib.cjs'), V = require('./variants.cjs'), fs = require('fs');
+const INIT = `(() => { window.__ls = []; try { new PerformanceObserver(l => { for (const e of l.getEntries()) window.__ls.push({ v: e.value, t: Math.round(e.startTime), sy: Math.round(scrollY), recent: e.hadRecentInput, src: (e.sources || []).slice(0, 4).map(s => ({ n: s.node ? (s.node.nodeName + (s.node.id ? '#' + s.node.id : '') + '.' + String(s.node.className || '').slice(0, 40)) : null, p: [s.previousRect.x, s.previousRect.y, s.previousRect.width, s.previousRect.height].map(Math.round), c: [s.currentRect.x, s.currentRect.y, s.currentRect.width, s.currentRect.height].map(Math.round) })) }); }).observe({ type: 'layout-shift', buffered: true }); } catch (e) { } })();`;
+const [w, h] = (process.argv[2] || '320x568').split('x').map(Number), vars = (process.argv[3] || 'before,after-A,after-C').split(','), reps = +(process.argv[4] || 3);
+(async () => { const out = [];
+  for (let i = 0; i < reps; i++) for (const v of vars) { const x = await L.open('/', w, { h, html: { '/': V.html(v) }, init: V.SEEDED + INIT });
+    const docH = await x.pg.evaluate(() => document.documentElement.scrollHeight); for (let y = 0; y < docH; y += Math.round(h * 0.8)) { await x.pg.evaluate(y => scrollTo(0, y), y); await x.pg.waitForTimeout(60); }
+    await x.pg.evaluate(() => scrollTo(0, 0)); await x.pg.waitForTimeout(400); const ls = await x.pg.evaluate(() => window.__ls); const tot = ls.reduce((a, e) => a + (e.recent ? 0 : e.v), 0);
+    out.push({ v, i, tot, ls }); console.log(w + 'x' + h, v, 'run', i + 1, 'total', tot.toFixed(5)); for (const e of ls.filter(e => e.v > 0.001)) console.log('   ', e.v.toFixed(5), 'scrollY', e.sy, JSON.stringify(e.src).slice(0, 420)); await x.c.close(); fs.writeFileSync(__dirname + '/out/cls2-' + w + '.json', JSON.stringify(out, null, 1)); }
+  await L.shutdown(); })().catch(async e => { console.error('FAIL', e); await L.shutdown(); process.exit(1); });

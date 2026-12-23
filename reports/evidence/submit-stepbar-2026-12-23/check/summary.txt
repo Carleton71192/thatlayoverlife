@@ -1,0 +1,86 @@
+## before-1440-fine -> after-1440-fine
+  sig1       159 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig1filled 157 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig2       228 elements (106 in the form), max move 0.00 px, elements on one side only 0
+  sig3       237 elements (115 in the form), max move 0.00 px, elements on one side only 0
+  before seg box 240x5 margin 0px 0px | line 5 px tall at y 1449 (track y 1449 h 5) | eyebrow bottom to line 10.00, line bottom to card 22.00 | hit 5.0 px (-3..2 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}} | eyebrow glyph overlap 3.91
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: False, center: True | fade seg2 in-between samples 8, last not-final sample at 130 ms | focus-visible True, button outline solid | 2px | rgb(200, 50, 91) | 2px | none | 2px | line outline (no pseudo) | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 3px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 8:48 AM. Kept on this device and in your account. Photos are added when you send.
+  after  seg box 240x44 margin -19px -20px | line 6 px tall at y 1449 (track y 1449 h 5) | eyebrow bottom to line 10.00, line bottom to card 21.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [('div.tllst-eb', {'n': 159, 'interactive': ''})] | nearest {'above': {'el': 'a', 'gapPx': 570.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}} | eyebrow glyph overlap 3.41
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 16, last not-final sample at 261 ms | focus-visible True, button outline solid | 0px | rgb(200, 50, 91) | 2px | none | 2px | line outline solid | 2px | rgb(200, 50, 91) | 2px | 6px | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 2px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.
+## before-390-coarse -> after-390-coarse
+  sig1       133 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig1filled 131 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig2       202 elements (106 in the form), max move 0.00 px, elements on one side only 0
+  sig3       211 elements (115 in the form), max move 0.00 px, elements on one side only 0
+  before seg box 110x44 margin 0px 0px | line 44 px tall at y 1797.09 (track y 1797.09 h 44) | eyebrow bottom to line 10.00, line bottom to card 22.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}} | eyebrow glyph overlap 0.00
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 8, last not-final sample at 131 ms | focus-visible True, button outline solid | 2px | rgb(200, 50, 91) | 2px | none | 2px | line outline (no pseudo) | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 3px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [390, 390, 390] [390, 390, 390] | cls 0 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.
+  after  seg box 110x44 margin 0px 0px | line 6 px tall at y 1816.09 (track y 1797.09 h 44) | eyebrow bottom to line 29.00, line bottom to card 41.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}} | eyebrow glyph overlap 0.00
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 16, last not-final sample at 264 ms | focus-visible True, button outline solid | 0px | rgb(200, 50, 91) | 2px | none | 2px | line outline solid | 2px | rgb(200, 50, 91) | 2px | 6px | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 2px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [390, 390, 390] [390, 390, 390] | cls 0 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.
+## before-1440-fine -> alt-1440-fine
+  sig1       159 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig1filled 157 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig2       228 elements (106 in the form), max move 0.00 px, elements on one side only 0
+  sig3       237 elements (115 in the form), max move 0.00 px, elements on one side only 0
+  before seg box 240x5 margin 0px 0px | line 5 px tall at y 1449 (track y 1449 h 5) | eyebrow bottom to line 10.00, line bottom to card 22.00 | hit 5.0 px (-3..2 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}} | eyebrow glyph overlap 3.91
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: False, center: True | fade seg2 in-between samples 8, last not-final sample at 130 ms | focus-visible True, button outline solid | 2px | rgb(200, 50, 91) | 2px | none | 2px | line outline (no pseudo) | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 3px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 8:48 AM. Kept on this device and in your account. Photos are added when you send.
+  after  seg box 240x44 margin -19px -20px | line 5 px tall at y 1449 (track y 1449 h 5) | eyebrow bottom to line 10.00, line bottom to card 22.00 | hit 44.0 px (-22..22 from line center) | under: [('div.tllst-eb', {'n': 159, 'interactive': ''})] | nearest {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}} | eyebrow glyph overlap 3.91
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 8, last not-final sample at 135 ms | focus-visible True, button outline solid | 0px | rgb(200, 50, 91) | 2px | none | 2px | line outline solid | 2px | rgb(200, 50, 91) | 2px | 6px | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 2px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 9:01 AM. Kept on this device and in your account. Photos are added when you send.
+## before-390-coarse -> alt-390-coarse
+  sig1       133 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig1filled 131 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig2       202 elements (106 in the form), max move 0.00 px, elements on one side only 0
+  sig3       211 elements (115 in the form), max move 0.00 px, elements on one side only 0
+  before seg box 110x44 margin 0px 0px | line 44 px tall at y 1797.09 (track y 1797.09 h 44) | eyebrow bottom to line 10.00, line bottom to card 22.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}} | eyebrow glyph overlap 0.00
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 8, last not-final sample at 131 ms | focus-visible True, button outline solid | 2px | rgb(200, 50, 91) | 2px | none | 2px | line outline (no pseudo) | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 3px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [390, 390, 390] [390, 390, 390] | cls 0 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.
+  after  seg box 110x44 margin 0px 0px | line 6 px tall at y 1816.09 (track y 1797.09 h 44) | eyebrow bottom to line 29.00, line bottom to card 41.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}} | eyebrow glyph overlap 0.00
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 8, last not-final sample at 131 ms | focus-visible True, button outline solid | 0px | rgb(200, 50, 91) | 2px | none | 2px | line outline solid | 2px | rgb(200, 50, 91) | 2px | 6px | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 2px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: 1 | overflow [390, 390, 390] [390, 390, 390] | cls 0 | page errors 0 | console errors 7 | non-GET {} | requests 45
+         save line: Draft saved · 9:01 AM. Kept on this device and in your account. Photos are added when you send.
+## before-390-fine-lite -> after-390-fine-lite
+  sig1       133 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig1filled 131 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig2       202 elements (106 in the form), max move 0.00 px, elements on one side only 0
+  sig3       211 elements (115 in the form), max move 0.00 px, elements on one side only 0
+  before seg box 110x5 margin 0px 0px | line 5 px tall at y 1781.28 (track y 1781.28 h 5) | eyebrow bottom to line 10.00, line bottom to card 22.00 | hit 5.0 px (-3..2 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 756.27}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}} | eyebrow glyph overlap 3.91
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: False, center: True | fade seg2 in-between samples 8, last not-final sample at 131 ms | focus-visible True, button outline solid | 2px | rgb(200, 50, 91) | 2px | none | 2px | line outline (no pseudo) | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 3px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: None | overflow [390, 390, 390] [390, 390, 390] | cls 0.081 | page errors 0 | console errors 7 | non-GET {} | requests 45
+  after  seg box 110x44 margin -19px -20px | line 6 px tall at y 1781.28 (track y 1781.28 h 5) | eyebrow bottom to line 10.00, line bottom to card 21.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [('div.tllst-eb', {'n': 162, 'interactive': ''})] | nearest {'above': {'el': 'a', 'gapPx': 756.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}} | eyebrow glyph overlap 3.41
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 16, last not-final sample at 255 ms | focus-visible True, button outline solid | 0px | rgb(200, 50, 91) | 2px | none | 2px | line outline solid | 2px | rgb(200, 50, 91) | 2px | 6px | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 2px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: None | overflow [390, 390, 390] [390, 390, 390] | cls 0.081 | page errors 0 | console errors 7 | non-GET {} | requests 45
+## before-1440-coarse-lite -> after-1440-coarse-lite
+  sig1       159 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig1filled 157 elements (37 in the form), max move 0.00 px, elements on one side only 0
+  sig2       228 elements (106 in the form), max move 0.00 px, elements on one side only 0
+  sig3       237 elements (115 in the form), max move 0.00 px, elements on one side only 0
+  before seg box 240x44 margin 0px 0px | line 44 px tall at y 1449 (track y 1449 h 44) | eyebrow bottom to line 10.00, line bottom to card 22.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}} | eyebrow glyph overlap 0.00
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 8, last not-final sample at 136 ms | focus-visible True, button outline solid | 2px | rgb(200, 50, 91) | 2px | none | 2px | line outline (no pseudo) | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 3px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: None | overflow [1440, 1440, 1440] [1440, 1440, 1440] | cls 0 | page errors 0 | console errors 7 | non-GET {} | requests 45
+  after  seg box 240x44 margin 0px 0px | line 6 px tall at y 1468 (track y 1449 h 44) | eyebrow bottom to line 29.00, line bottom to card 41.00 | hit 44.0 px (-22.5..21.5 from line center) | under: [] | nearest {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}} | eyebrow glyph overlap 0.00
+         colors step1 ['(6, 122, 121)', '(237, 230, 218)', '(237, 230, 218)'] | step2 ['(10, 11, 20)', '(6, 122, 121)', '(237, 230, 218)'] | step3 ['(10, 11, 20)', '(10, 11, 20)', '(6, 122, 121)']
+         15 px above moved: True, center: None | fade seg2 in-between samples 16, last not-final sample at 271 ms | focus-visible True, button outline solid | 0px | rgb(200, 50, 91) | 2px | none | 2px | line outline solid | 2px | rgb(200, 50, 91) | 2px | 6px | tab order ['seg1', 'seg2', 'seg3'] | Enter->3 True, Space->1 True | pointer focus outline none 3px/none 2px
+         local keys after 1.3 s: body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave: None | overflow [1440, 1440, 1440] [1440, 1440, 1440] | cls 0 | page errors 0 | console errors 7 | non-GET {} | requests 45

@@ -1,0 +1,642 @@
+
+==== before-1440-fine  vs  after-1440-fine ====
+pointer coarse: False False  dpr 2
+sig1       elements compared 159 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig1filled elements compared 157 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig2       elements compared 228 (in the form: 109), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig3       elements compared 237 (in the form: 118), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+bar1 before Step 1 of 3 · The story | track [354, 1449, 732, 5] | below [354, 1476, 732, 459.63]
+      tllst-seg on     box [354, 1449, 240, 5] margin 0px 0px  line [354, 1449, 240, 5]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [600, 1449, 240, 5] margin 0px 0px  line [600, 1449, 240, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [846, 1449, 240, 5] margin 0px 0px  line [846, 1449, 240, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar1 after  Step 1 of 3 · The story | track [354, 1449, 732, 5] | below [354, 1476, 732, 459.63]
+      tllst-seg on     box [354, 1430, 240, 44] margin -19px -20px  line [354, 1449, 240, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [600, 1430, 240, 44] margin -19px -20px  line [600, 1449, 240, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+      tllst-seg        box [846, 1430, 240, 44] margin -19px -20px  line [846, 1449, 240, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar2 before Step 2 of 3 · The details | track [354, 1441, 732, 5] | below [354, 1468, 732, 887.33]
+      tllst-seg done   box [354, 1441, 240, 5] margin 0px 0px  line [354, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [600, 1441, 240, 5] margin 0px 0px  line [600, 1441, 240, 5]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [846, 1441, 240, 5] margin 0px 0px  line [846, 1441, 240, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar2 after  Step 2 of 3 · The details | track [354, 1441, 732, 5] | below [354, 1468, 732, 887.33]
+      tllst-seg done   box [354, 1422, 240, 44] margin -19px -20px  line [354, 1441, 240, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [600, 1422, 240, 44] margin -19px -20px  line [600, 1441, 240, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [846, 1422, 240, 44] margin -19px -20px  line [846, 1441, 240, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar3 before Step 3 of 3 · Credit & photos | track [354, 1441, 732, 5] | below [354, 1468, 732, 389.31]
+      tllst-seg done   box [354, 1441, 240, 5] margin 0px 0px  line [354, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg done   box [600, 1441, 240, 5] margin 0px 0px  line [600, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [846, 1441, 240, 5] margin 0px 0px  line [846, 1441, 240, 5]  color 6, 122, 121 radius 2px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar3 after  Step 3 of 3 · Credit & photos | track [354, 1441, 732, 5] | below [354, 1468, 732, 389.31]
+      tllst-seg done   box [354, 1422, 240, 44] margin -19px -20px  line [354, 1441, 240, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg done   box [600, 1422, 240, 44] margin -19px -20px  line [600, 1441, 240, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [846, 1422, 240, 44] margin -19px -20px  line [846, 1441, 240, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+hit1 before band [354, 308.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit1 after  band [354, 309, 732, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 159, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit2 before band [354, 316.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit2 after  band [354, 317, 732, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 159, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit3 before band [354, 316.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit3 after  band [354, 317, 732, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 163, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit2natural before band [354, 16.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit2natural after  band [354, 17, 732, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 159, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+before click 15 px above: {'moved': False, 'eb': 'Step 1 of 3 · The story'} center: {'moved': True, 'eb': 'Step 2 of 3 · The details'} | scroll after go: {'barTop': 0.4, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [530, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [80, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 2px | rgb(200, 50, 91) | 2px | none | 2px', 'line': '(no pseudo)', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 3px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T08:48:35.064Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 8:48 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+after  click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': 0.4, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [528, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 16 (e.g. [144, 'rgb(9, 33, 40)', 'rgb(52, 143, 140)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 0px | rgb(200, 50, 91) | 2px | none | 2px', 'line': 'solid | 2px | rgb(200, 50, 91) | 2px | 6px', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 2px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T08:49:01.670Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+pixels step1 before ['offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step1 after  ['offset 0.0 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (237, 230, 218) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 before ['offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 after  ['offset 0.0 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step3 before ['offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)']
+pixels step3 after  ['offset 0.0 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (6, 122, 121) corner (253, 249, 243)']
+crop step1: 2968 of 400336 device pixels differ; rows 112..123 (device px, crop (1528, 262))
+crop step2: 2972 of 400336 device pixels differ; rows 112..123 (device px, crop (1528, 262))
+crop step3: 5080 of 400336 device pixels differ; rows 104..131 (device px, crop (1528, 262))
+crop focus: 5080 of 400336 device pixels differ; rows 104..131 (device px, crop (1528, 262))
+
+==== before-390-coarse  vs  after-390-coarse ====
+pointer coarse: True True  dpr 2
+sig1       elements compared 133 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig1filled elements compared 131 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig2       elements compared 202 (in the form: 109), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig3       elements compared 211 (in the form: 118), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+bar1 before Step 1 of 3 · The story | track [24, 1797.09, 342, 44] | below [24, 1863.09, 342, 478]
+      tllst-seg on     box [24, 1797.09, 110, 44] margin 0px 0px  line [24, 1797.09, 110, 44]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [140, 1797.09, 110, 44] margin 0px 0px  line [140, 1797.09, 110, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [256, 1797.09, 110, 44] margin 0px 0px  line [256, 1797.09, 110, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar1 after  Step 1 of 3 · The story | track [24, 1797.09, 342, 44] | below [24, 1863.09, 342, 478]
+      tllst-seg on     box [24, 1797.09, 110, 44] margin 0px 0px  line [24, 1816.09, 110, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [140, 1797.09, 110, 44] margin 0px 0px  line [140, 1816.09, 110, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+      tllst-seg        box [256, 1797.09, 110, 44] margin 0px 0px  line [256, 1816.09, 110, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar2 before Step 2 of 3 · The details | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 937.58]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1789.09, 110, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1789.09, 110, 44]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1789.09, 110, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar2 after  Step 2 of 3 · The details | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 937.58]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1808.09, 110, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1808.09, 110, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1808.09, 110, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar3 before Step 3 of 3 · Credit & photos | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 410.59]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1789.09, 110, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg done   box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1789.09, 110, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1789.09, 110, 44]  color 6, 122, 121 radius 2px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar3 after  Step 3 of 3 · Credit & photos | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 410.59]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1808.09, 110, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg done   box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1808.09, 110, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1808.09, 110, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+hit1 before band [24, 327.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit1 after  band [24, 327.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2 before band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2 after  band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit3 before band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 133.16}}
+hit3 after  band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 133.16}}
+hit2natural before band [24, 35.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2natural after  band [24, 35.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+before click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': -0.5, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [531, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [81, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 2px | rgb(200, 50, 91) | 2px | none | 2px', 'line': '(no pseudo)', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 3px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T08:49:28.305Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [390, 390, 390] [390, 390, 390] | cls 0 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+after  click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': -0.5, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [531, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 16 (e.g. [148, 'rgb(9, 33, 40)', 'rgb(52, 143, 140)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 0px | rgb(200, 50, 91) | 2px | none | 2px', 'line': 'solid | 2px | rgb(200, 50, 91) | 2px | 6px', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 2px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T08:49:54.911Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [390, 390, 390] [390, 390, 390] | cls 0 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+pixels step1 before ['offset -0.1 thick 44.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (237, 230, 218) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step1 after  ['offset -0.1 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (237, 230, 218) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 before ['offset -0.1 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 after  ['offset -0.1 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step3 before ['offset -0.1 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (6, 122, 121) corner (253, 249, 243)']
+pixels step3 after  ['offset -0.1 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (6, 122, 121) corner (253, 249, 243)']
+crop step1: 50052 of 254320 device pixels differ; rows 110..197 (device px, crop (748, 340))
+crop step2: 50055 of 254320 device pixels differ; rows 110..197 (device px, crop (748, 340))
+crop step3: 52850 of 254320 device pixels differ; rows 102..205 (device px, crop (748, 340))
+crop focus: 52849 of 254320 device pixels differ; rows 102..205 (device px, crop (748, 340))
+
+==== before-1440-fine  vs  alt-1440-fine ====
+pointer coarse: False False  dpr 2
+sig1       elements compared 159 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig1filled elements compared 157 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig2       elements compared 228 (in the form: 109), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig3       elements compared 237 (in the form: 118), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+bar1 before Step 1 of 3 · The story | track [354, 1449, 732, 5] | below [354, 1476, 732, 459.63]
+      tllst-seg on     box [354, 1449, 240, 5] margin 0px 0px  line [354, 1449, 240, 5]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [600, 1449, 240, 5] margin 0px 0px  line [600, 1449, 240, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [846, 1449, 240, 5] margin 0px 0px  line [846, 1449, 240, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar1 after  Step 1 of 3 · The story | track [354, 1449, 732, 5] | below [354, 1476, 732, 459.63]
+      tllst-seg on     box [354, 1430, 240, 44] margin -19px -20px  line [354, 1449, 240, 5]  color 6, 122, 121 radius 6px  transition background-color 0.15s
+      tllst-seg        box [600, 1430, 240, 44] margin -19px -20px  line [600, 1449, 240, 5]  color 237, 230, 218 radius 6px  transition background-color 0.15s
+      tllst-seg        box [846, 1430, 240, 44] margin -19px -20px  line [846, 1449, 240, 5]  color 237, 230, 218 radius 6px  transition background-color 0.15s
+bar2 before Step 2 of 3 · The details | track [354, 1441, 732, 5] | below [354, 1468, 732, 887.33]
+      tllst-seg done   box [354, 1441, 240, 5] margin 0px 0px  line [354, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [600, 1441, 240, 5] margin 0px 0px  line [600, 1441, 240, 5]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [846, 1441, 240, 5] margin 0px 0px  line [846, 1441, 240, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar2 after  Step 2 of 3 · The details | track [354, 1441, 732, 5] | below [354, 1468, 732, 887.33]
+      tllst-seg done   box [354, 1422, 240, 44] margin -19px -20px  line [354, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition background-color 0.15s
+      tllst-seg on     box [600, 1422, 240, 44] margin -19px -20px  line [600, 1441, 240, 5]  color 6, 122, 121 radius 6px  transition background-color 0.15s
+      tllst-seg        box [846, 1422, 240, 44] margin -19px -20px  line [846, 1441, 240, 5]  color 237, 230, 218 radius 6px  transition background-color 0.15s
+bar3 before Step 3 of 3 · Credit & photos | track [354, 1441, 732, 5] | below [354, 1468, 732, 389.31]
+      tllst-seg done   box [354, 1441, 240, 5] margin 0px 0px  line [354, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg done   box [600, 1441, 240, 5] margin 0px 0px  line [600, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [846, 1441, 240, 5] margin 0px 0px  line [846, 1441, 240, 5]  color 6, 122, 121 radius 2px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar3 after  Step 3 of 3 · Credit & photos | track [354, 1441, 732, 5] | below [354, 1468, 732, 389.31]
+      tllst-seg done   box [354, 1422, 240, 44] margin -19px -20px  line [354, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition background-color 0.15s
+      tllst-seg done   box [600, 1422, 240, 44] margin -19px -20px  line [600, 1441, 240, 5]  color 10, 11, 20 radius 6px  transition background-color 0.15s
+      tllst-seg on     box [846, 1422, 240, 44] margin -19px -20px  line [846, 1441, 240, 5]  color 6, 122, 121 radius 6px  transition background-color 0.15s
+hit1 before band [354, 308.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit1 after  band [354, 308.5, 732, 44.5] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      under the hit area: {'div.tllst-eb': {'n': 159, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit2 before band [354, 316.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit2 after  band [354, 316.5, 732, 44.5] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {'div.tllst-eb': {'n': 159, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit3 before band [354, 316.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit3 after  band [354, 316.5, 732, 44.5] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -22..22  center -22..22 (44.5 px)  right -22..22  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {'div.tllst-eb': {'n': 163, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit2natural before band [354, 16.5, 732, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit2natural after  band [354, 16.5, 732, 44.5] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -21.5..21.5  center -22..22 (44.5 px)  right -20.5..20.5  other elements in +-30: {'div.tllst-eb': 16, 'form': 3, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {'div.tllst-eb': {'n': 159, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 570.08}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+before click 15 px above: {'moved': False, 'eb': 'Step 1 of 3 · The story'} center: {'moved': True, 'eb': 'Step 2 of 3 · The details'} | scroll after go: {'barTop': 0.4, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [530, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [80, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 2px | rgb(200, 50, 91) | 2px | none | 2px', 'line': '(no pseudo)', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 3px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T08:48:35.064Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 8:48 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+after  click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': 0.4, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 34, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [534, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [85, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 0px | rgb(200, 50, 91) | 2px | none | 2px', 'line': 'solid | 2px | rgb(200, 50, 91) | 2px | 6px', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 2px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T09:01:12.055Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 9:01 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [1440, 1440, 1440] [1440, 1440, 1440] | cls 0.0424 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+pixels step1 before ['offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step1 after  ['offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 before ['offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 after  ['offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step3 before ['offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)']
+pixels step3 after  ['offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 5.0 color (6, 122, 121) corner (253, 249, 243)']
+crop step1: 0 of 400336 device pixels differ; rows None..None (device px, crop (1528, 262))
+crop step2: 0 of 400336 device pixels differ; rows None..None (device px, crop (1528, 262))
+crop step3: 217 of 400336 device pixels differ; rows 104..129 (device px, crop (1528, 262))
+crop focus: 214 of 400336 device pixels differ; rows 104..129 (device px, crop (1528, 262))
+
+==== before-390-coarse  vs  alt-390-coarse ====
+pointer coarse: True True  dpr 2
+sig1       elements compared 133 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig1filled elements compared 131 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig2       elements compared 202 (in the form: 109), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig3       elements compared 211 (in the form: 118), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+bar1 before Step 1 of 3 · The story | track [24, 1797.09, 342, 44] | below [24, 1863.09, 342, 478]
+      tllst-seg on     box [24, 1797.09, 110, 44] margin 0px 0px  line [24, 1797.09, 110, 44]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [140, 1797.09, 110, 44] margin 0px 0px  line [140, 1797.09, 110, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [256, 1797.09, 110, 44] margin 0px 0px  line [256, 1797.09, 110, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar1 after  Step 1 of 3 · The story | track [24, 1797.09, 342, 44] | below [24, 1863.09, 342, 478]
+      tllst-seg on     box [24, 1797.09, 110, 44] margin 0px 0px  line [24, 1816.09, 110, 6]  color 6, 122, 121 radius 6px  transition background-color 0.15s
+      tllst-seg        box [140, 1797.09, 110, 44] margin 0px 0px  line [140, 1816.09, 110, 6]  color 237, 230, 218 radius 6px  transition background-color 0.15s
+      tllst-seg        box [256, 1797.09, 110, 44] margin 0px 0px  line [256, 1816.09, 110, 6]  color 237, 230, 218 radius 6px  transition background-color 0.15s
+bar2 before Step 2 of 3 · The details | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 937.58]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1789.09, 110, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1789.09, 110, 44]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1789.09, 110, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar2 after  Step 2 of 3 · The details | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 937.58]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1808.09, 110, 6]  color 10, 11, 20 radius 6px  transition background-color 0.15s
+      tllst-seg on     box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1808.09, 110, 6]  color 6, 122, 121 radius 6px  transition background-color 0.15s
+      tllst-seg        box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1808.09, 110, 6]  color 237, 230, 218 radius 6px  transition background-color 0.15s
+bar3 before Step 3 of 3 · Credit & photos | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 410.59]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1789.09, 110, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg done   box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1789.09, 110, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1789.09, 110, 44]  color 6, 122, 121 radius 2px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar3 after  Step 3 of 3 · Credit & photos | track [24, 1789.09, 342, 44] | below [24, 1855.09, 342, 410.59]
+      tllst-seg done   box [24, 1789.09, 110, 44] margin 0px 0px  line [24, 1808.09, 110, 6]  color 10, 11, 20 radius 6px  transition background-color 0.15s
+      tllst-seg done   box [140, 1789.09, 110, 44] margin 0px 0px  line [140, 1808.09, 110, 6]  color 10, 11, 20 radius 6px  transition background-color 0.15s
+      tllst-seg on     box [256, 1789.09, 110, 44] margin 0px 0px  line [256, 1808.09, 110, 6]  color 6, 122, 121 radius 6px  transition background-color 0.15s
+hit1 before band [24, 327.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit1 after  band [24, 327.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2 before band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2 after  band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit3 before band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 133.16}}
+hit3 after  band [24, 335.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 133.16}}
+hit2natural before band [24, 35.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2natural after  band [24, 35.09, 342, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 775.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+before click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': -0.5, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [531, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [81, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 2px | rgb(200, 50, 91) | 2px | none | 2px', 'line': '(no pseudo)', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 3px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T08:49:28.305Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 8:49 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [390, 390, 390] [390, 390, 390] | cls 0 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+after  click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': -0.5, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [530, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [81, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 0px | rgb(200, 50, 91) | 2px | none | 2px', 'line': 'solid | 2px | rgb(200, 50, 91) | 2px | 6px', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 2px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave {'jsonWrites': 1, 'first': '{"json":{"tllStoryDraft":{"at":"2026-12-23T09:01:38.264Z","fields":{"country":"Portugal","name":"Test story title","excerpt":"A short test line.","body":"Test b', 'saveLine': 'Draft saved · 9:01 AM. Kept on this device and in your account. Photos are added when you send.', 'local': 'body,country,excerpt,invite-link,lounge-photo-pick,name,region,trip-code'}
+      overflow start/end [390, 390, 390] [390, 390, 390] | cls 0 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+pixels step1 before ['offset -0.1 thick 44.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (237, 230, 218) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step1 after  ['offset -0.1 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (237, 230, 218) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 before ['offset -0.1 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 after  ['offset -0.1 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step3 before ['offset -0.1 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 44.0 color (6, 122, 121) corner (253, 249, 243)']
+pixels step3 after  ['offset -0.1 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.1 thick 6.0 color (6, 122, 121) corner (253, 249, 243)']
+crop step1: 50052 of 254320 device pixels differ; rows 110..197 (device px, crop (748, 340))
+crop step2: 50055 of 254320 device pixels differ; rows 110..197 (device px, crop (748, 340))
+crop step3: 52850 of 254320 device pixels differ; rows 102..205 (device px, crop (748, 340))
+crop focus: 52849 of 254320 device pixels differ; rows 102..205 (device px, crop (748, 340))
+
+==== before-390-fine-lite  vs  after-390-fine-lite ====
+pointer coarse: False False  dpr 2
+sig1       elements compared 133 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig1filled elements compared 131 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig2       elements compared 202 (in the form: 109), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig3       elements compared 211 (in the form: 118), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+bar1 before Step 1 of 3 · The story | track [24, 1781.28, 342, 5] | below [24, 1808.28, 342, 478]
+      tllst-seg on     box [24, 1781.28, 110, 5] margin 0px 0px  line [24, 1781.28, 110, 5]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [140, 1781.28, 110, 5] margin 0px 0px  line [140, 1781.28, 110, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [256, 1781.28, 110, 5] margin 0px 0px  line [256, 1781.28, 110, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar1 after  Step 1 of 3 · The story | track [24, 1781.28, 342, 5] | below [24, 1808.28, 342, 478]
+      tllst-seg on     box [24, 1762.28, 110, 44] margin -19px -20px  line [24, 1781.28, 110, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [140, 1762.28, 110, 44] margin -19px -20px  line [140, 1781.28, 110, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+      tllst-seg        box [256, 1762.28, 110, 44] margin -19px -20px  line [256, 1781.28, 110, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar2 before Step 2 of 3 · The details | track [24, 1773.28, 342, 5] | below [24, 1800.28, 342, 937.58]
+      tllst-seg done   box [24, 1773.28, 110, 5] margin 0px 0px  line [24, 1773.28, 110, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [140, 1773.28, 110, 5] margin 0px 0px  line [140, 1773.28, 110, 5]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [256, 1773.28, 110, 5] margin 0px 0px  line [256, 1773.28, 110, 5]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar2 after  Step 2 of 3 · The details | track [24, 1773.28, 342, 5] | below [24, 1800.28, 342, 937.58]
+      tllst-seg done   box [24, 1754.28, 110, 44] margin -19px -20px  line [24, 1773.28, 110, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [140, 1754.28, 110, 44] margin -19px -20px  line [140, 1773.28, 110, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [256, 1754.28, 110, 44] margin -19px -20px  line [256, 1773.28, 110, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar3 before Step 3 of 3 · Credit & photos | track [24, 1773.28, 342, 5] | below [24, 1800.28, 342, 410.59]
+      tllst-seg done   box [24, 1773.28, 110, 5] margin 0px 0px  line [24, 1773.28, 110, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg done   box [140, 1773.28, 110, 5] margin 0px 0px  line [140, 1773.28, 110, 5]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [256, 1773.28, 110, 5] margin 0px 0px  line [256, 1773.28, 110, 5]  color 6, 122, 121 radius 2px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar3 after  Step 3 of 3 · Credit & photos | track [24, 1773.28, 342, 5] | below [24, 1800.28, 342, 410.59]
+      tllst-seg done   box [24, 1754.28, 110, 44] margin -19px -20px  line [24, 1773.28, 110, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg done   box [140, 1754.28, 110, 44] margin -19px -20px  line [140, 1773.28, 110, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [256, 1754.28, 110, 44] margin -19px -20px  line [256, 1773.28, 110, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+hit1 before band [24, 307.78, 342, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.27}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit1 after  band [24, 308.28, 342, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 162, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit2 before band [24, 315.78, 342, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.27}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit2 after  band [24, 316.28, 342, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 162, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+hit3 before band [24, 315.78, 342, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.27}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 113.66}}
+hit3 after  band [24, 316.28, 342, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 165, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 113.16}}
+hit2natural before band [24, 15.78, 342, 44] eyebrow text overlap 3.91 px
+      seg1 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg2 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      seg3 hit rows (px from line center): left -3..2  center -3..2 (5.5 px)  right -3..2  other elements in +-30: {'div.tllst-eb': 35, 'div.tllst-bar': 19, 'form': 43, 'fieldset.tll-pen-fieldset': 13}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.27}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 92.38}}
+hit2natural after  band [24, 16.28, 342, 44] eyebrow text overlap 3.41 px
+      seg1 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg2 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      seg3 hit rows (px from line center): left -22..20.5  center -22.5..21.5 (44.5 px)  right -21.5..20  other elements in +-30: {'div.tllst-eb': 15, 'form': 3, 'fieldset.tll-pen-fieldset': 14}
+      under the hit area: {'div.tllst-eb': {'n': 162, 'interactive': ''}}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 756.77}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 91.88}}
+before click 15 px above: {'moved': False, 'eb': 'Step 1 of 3 · The story'} center: {'moved': True, 'eb': 'Step 2 of 3 · The details'} | scroll after go: {'barTop': -0.3, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [531, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [81, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 2px | rgb(200, 50, 91) | 2px | none | 2px', 'line': '(no pseudo)', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 3px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave None
+      overflow start/end [390, 390, 390] [390, 390, 390] | cls 0.081 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+after  click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': -0.3, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [521, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 16 (e.g. [138, 'rgb(9, 33, 40)', 'rgb(52, 143, 140)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 0px | rgb(200, 50, 91) | 2px | none | 2px', 'line': 'solid | 2px | rgb(200, 50, 91) | 2px | 6px', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 2px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave None
+      overflow start/end [390, 390, 390] [390, 390, 390] | cls 0.081 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+pixels step1 before ['offset -0.3 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.3 thick 5.0 color (237, 230, 218) corner (253, 249, 243)', 'offset -0.3 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step1 after  ['offset -0.3 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.3 thick 6.0 color (237, 230, 218) corner (253, 249, 243)', 'offset -0.3 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 before ['offset -0.3 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.3 thick 5.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.3 thick 5.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 after  ['offset -0.3 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.3 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset -0.3 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step3 before ['offset -0.3 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.3 thick 5.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.3 thick 5.0 color (6, 122, 121) corner (253, 249, 243)']
+pixels step3 after  ['offset -0.3 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.3 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset -0.3 thick 6.0 color (6, 122, 121) corner (253, 249, 243)']
+crop step1: 1408 of 195976 device pixels differ; rows 110..121 (device px, crop (748, 262))
+crop step2: 1411 of 195976 device pixels differ; rows 110..121 (device px, crop (748, 262))
+crop step3: 2486 of 195976 device pixels differ; rows 102..129 (device px, crop (748, 262))
+crop focus: 2486 of 195976 device pixels differ; rows 102..129 (device px, crop (748, 262))
+
+==== before-1440-coarse-lite  vs  after-1440-coarse-lite ====
+pointer coarse: True True  dpr 2
+sig1       elements compared 159 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig1filled elements compared 157 (in the form: 40), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig2       elements compared 228 (in the form: 109), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+sig3       elements compared 237 (in the form: 118), max move 0.00 px (), over 1 px: 0, only before 0, only after 0
+bar1 before Step 1 of 3 · The story | track [354, 1449, 732, 44] | below [354, 1515, 732, 459.63]
+      tllst-seg on     box [354, 1449, 240, 44] margin 0px 0px  line [354, 1449, 240, 44]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [600, 1449, 240, 44] margin 0px 0px  line [600, 1449, 240, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [846, 1449, 240, 44] margin 0px 0px  line [846, 1449, 240, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar1 after  Step 1 of 3 · The story | track [354, 1449, 732, 44] | below [354, 1515, 732, 459.63]
+      tllst-seg on     box [354, 1449, 240, 44] margin 0px 0px  line [354, 1468, 240, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [600, 1449, 240, 44] margin 0px 0px  line [600, 1468, 240, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+      tllst-seg        box [846, 1449, 240, 44] margin 0px 0px  line [846, 1468, 240, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar2 before Step 2 of 3 · The details | track [354, 1441, 732, 44] | below [354, 1507, 732, 887.33]
+      tllst-seg done   box [354, 1441, 240, 44] margin 0px 0px  line [354, 1441, 240, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [600, 1441, 240, 44] margin 0px 0px  line [600, 1441, 240, 44]  color 6, 122, 121 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg        box [846, 1441, 240, 44] margin 0px 0px  line [846, 1441, 240, 44]  color 237, 230, 218 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar2 after  Step 2 of 3 · The details | track [354, 1441, 732, 44] | below [354, 1507, 732, 887.33]
+      tllst-seg done   box [354, 1441, 240, 44] margin 0px 0px  line [354, 1460, 240, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [600, 1441, 240, 44] margin 0px 0px  line [600, 1460, 240, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+      tllst-seg        box [846, 1441, 240, 44] margin 0px 0px  line [846, 1460, 240, 6]  color 237, 230, 218 radius 6px  transition background 0.3s
+bar3 before Step 3 of 3 · Credit & photos | track [354, 1441, 732, 44] | below [354, 1507, 732, 389.31]
+      tllst-seg done   box [354, 1441, 240, 44] margin 0px 0px  line [354, 1441, 240, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg done   box [600, 1441, 240, 44] margin 0px 0px  line [600, 1441, 240, 44]  color 10, 11, 20 radius 6px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+      tllst-seg on     box [846, 1441, 240, 44] margin 0px 0px  line [846, 1441, 240, 44]  color 6, 122, 121 radius 2px  transition transform, background-color, border-color, box-shadow, opacity 0.1s, 0.15s, 0.15s, 0.15s, 0.15s
+bar3 after  Step 3 of 3 · Credit & photos | track [354, 1441, 732, 44] | below [354, 1507, 732, 389.31]
+      tllst-seg done   box [354, 1441, 240, 44] margin 0px 0px  line [354, 1460, 240, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg done   box [600, 1441, 240, 44] margin 0px 0px  line [600, 1460, 240, 6]  color 10, 11, 20 radius 6px  transition background 0.3s
+      tllst-seg on     box [846, 1441, 240, 44] margin 0px 0px  line [846, 1460, 240, 6]  color 6, 122, 121 radius 6px  transition background 0.3s
+hit1 before band [354, 328, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit1 after  band [354, 328, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2 before band [354, 336, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2 after  band [354, 336, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit3 before band [354, 336, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit3 after  band [354, 336, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22.5..21.5  center -22.5..21.5 (44.5 px)  right -22.5..21.5  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2natural before band [354, 36, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+hit2natural after  band [354, 36, 732, 44] eyebrow text overlap 0.00 px
+      seg1 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg2 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      seg3 hit rows (px from line center): left -22..21  center -22.5..21.5 (44.5 px)  right -21..20  other elements in +-30: {'div.tllst-bar': 15, 'form': 17}
+      under the hit area: {}
+      interactive elements within 60 px of the band: []
+      nearest interactive element above / below the band: {'above': {'el': 'a', 'gapPx': 589.58}, 'below': {'el': 'label.tll-pen-field', 'gapPx': 111.88}}
+before click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': 0.4, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 34, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [536, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 8 (e.g. [86, 'rgb(9, 27, 35)', 'rgb(40, 138, 135)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 2px | rgb(200, 50, 91) | 2px | none | 2px', 'line': '(no pseudo)', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 3px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave None
+      overflow start/end [1440, 1440, 1440] [1440, 1440, 1440] | cls 0 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+after  click 15 px above: {'moved': True, 'eb': 'Step 2 of 3 · The details'} center: None | scroll after go: {'barTop': 0.4, 'topEl': 'BUTTON.tllst-seg on'}
+      fade samples 33, first [0, 'rgb(6, 122, 121)', 'rgb(237, 230, 218)', 'rgb(237, 230, 218)'], last [521, 'rgb(10, 11, 20)', 'rgb(6, 122, 121)', 'rgb(237, 230, 218)'], in-between colors seen: 16 (e.g. [154, 'rgb(9, 33, 40)', 'rgb(52, 143, 140)', 'rgb(237, 230, 218)'])
+      focus {'fv': True, 'button': 'solid | 0px | rgb(200, 50, 91) | 2px | none | 2px', 'line': 'solid | 2px | rgb(200, 50, 91) | 2px | 6px', 'order': ['seg1', 'seg2', 'seg3']} | Enter on 3: {'moved': True, 'eb': 'Step 3 of 3 · Credit & photos'} | Space on 1: {'moved': True, 'eb': 'Step 1 of 3 · The story'} | after pointer click: {'el': 'tllst-seg on', 'fv': False, 'buttonOutline': 'none 3px', 'lineOutline': 'none 2px', 'eb': 'Step 2 of 3 · The details'}
+      local draft keys body,country,excerpt,invite-link,lounge-photo-pick,name,trip-code | autosave None
+      overflow start/end [1440, 1440, 1440] [1440, 1440, 1440] | cls 0 | page errors [] | console errors 7 | non-GET {} | hosts ['ajax.googleapis.com', 'cdn.jsdelivr.net', 'cdn.prod.website-files.com', 'challenges.cloudflare.com', 'd3e54v103j8qbb.cloudfront.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'fundingchoicesmessages.google.com', 'static.memberstack.com', 'tll-travel-wire.thatlayoverlife.workers.dev', 'www.thatlayover.life']
+pixels step1 before ['offset 0.0 thick 44.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 44.0 color (237, 230, 218) corner (253, 249, 243)', 'offset 0.0 thick 44.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step1 after  ['offset 0.0 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (237, 230, 218) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 before ['offset 0.0 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 44.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 44.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step2 after  ['offset 0.0 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (6, 122, 121) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (237, 230, 218) corner (253, 249, 243)']
+pixels step3 before ['offset 0.0 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 44.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 44.0 color (6, 122, 121) corner (253, 249, 243)']
+pixels step3 after  ['offset 0.0 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (10, 11, 20) corner (253, 249, 243)', 'offset 0.0 thick 6.0 color (6, 122, 121) corner (253, 249, 243)']
+crop step1: 109334 of 519520 device pixels differ; rows 112..199 (device px, crop (1528, 340))
+crop step2: 109336 of 519520 device pixels differ; rows 112..199 (device px, crop (1528, 340))
+crop step3: 114210 of 519520 device pixels differ; rows 104..207 (device px, crop (1528, 340))
+crop focus: 114210 of 519520 device pixels differ; rows 104..207 (device px, crop (1528, 340))
