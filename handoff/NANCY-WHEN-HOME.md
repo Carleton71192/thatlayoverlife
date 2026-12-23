@@ -183,3 +183,4 @@ Debug, code tidy-up, UX and design audits on www, each finding double-checked. 2
 - Library on phones: recommended fixing only the place tag that touches the stamp; waiting for her answer.
 - Test site (published 23 Dec 08:18 UTC, rl175) carries the expat switch plus three items staged by other sessions (hotspots layer on /the-map, Save and share on /account, three reworded home lines). Full check running (workflow wmf2lej64). Nothing goes to www without her "publish www".
 - Still to ask, one at a time: the 27 Nov 09:44 UTC tllformlabelsv2 publish; the guard rule and the Usage figure; C01 to C14; Ahrefs schedule; robots.txt; four CMS photos; confirm the three reworded home lines.
+- 23 Dec, answered: the 27 Nov 09:44 UTC tllformlabelsv2 publish was Nancy's own (closed). Library on phones: "Fix the overlap" (place tag touching the stamp); draft and before/after first (workflow launched 23 Dec).
